@@ -1,0 +1,918 @@
+<!doctype html><html><head><meta charset=utf8><meta name=viewport content="width=device-width,initial-scale=1,viewport-fit=cover"><style>:root{color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}html{scroll-padding-top:env(safe-area-inset-top,0px)}body{margin:0;padding:0;font:14px -apple-system,BlinkMacSystemFont,sans-serif;background:#fff;color:#000}img{max-width:100%}[hidden]:not([hidden=until-found i]){display:none!important}</style></head><body>
+<title>Nathan's SAT Practice</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@500;600&family=IBM+Plex+Sans:wght@400;500;600;700&family=Source+Serif+4:opsz,wght@8..60,400;8..60,600&display=swap">
+<style>
+/* Layout: exam-room calm. A slim header bar (section, timer, tools), a two-pane passage | question body, a footer bar for navigation. Home/results are a single centered column. */
+:root{
+  --bg:#f3f5f8; --surface:#ffffff; --ink:#18212f; --muted:#5b6678; --line:#d5dbe4;
+  --accent:#1f5fa8; --accent-ink:#ffffff; --accent-soft:#e3edf8;
+  --flag:#c27c0e; --flag-soft:#fbf0db; --good:#1d7a46; --good-soft:#e2f3e9; --bad:#b3352b; --bad-soft:#f9e3e1;
+  --shadow:0 1px 2px rgba(20,30,50,.06),0 4px 14px rgba(20,30,50,.06);
+  --f-ui:"IBM Plex Sans",system-ui,-apple-system,"Segoe UI",sans-serif;
+  --f-read:"Source Serif 4",Georgia,"Times New Roman",serif;
+  --f-num:"IBM Plex Mono",ui-monospace,Menlo,Consolas,monospace;
+}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]){
+  --bg:#10151d; --surface:#18202b; --ink:#e6ebf2; --muted:#9aa6b8; --line:#2c3746;
+  --accent:#6ea8ec; --accent-ink:#0c1420; --accent-soft:#1d2d43;
+  --flag:#e8a93d; --flag-soft:#3a2c12; --good:#5cc48a; --good-soft:#163323; --bad:#f07a6f; --bad-soft:#3c1c1a;
+  --shadow:0 1px 2px rgba(0,0,0,.3); color-scheme:dark}}
+:root[data-theme="dark"]{
+  --bg:#10151d; --surface:#18202b; --ink:#e6ebf2; --muted:#9aa6b8; --line:#2c3746;
+  --accent:#6ea8ec; --accent-ink:#0c1420; --accent-soft:#1d2d43;
+  --flag:#e8a93d; --flag-soft:#3a2c12; --good:#5cc48a; --good-soft:#163323; --bad:#f07a6f; --bad-soft:#3c1c1a;
+  --shadow:0 1px 2px rgba(0,0,0,.3); color-scheme:dark}
+*{box-sizing:border-box}
+html,body{height:100%}
+#app{height:100%}
+body{background:var(--bg);color:var(--ink);font-family:var(--f-ui);font-size:15px;line-height:1.5}
+button{font:inherit;color:inherit;cursor:pointer}
+button:focus-visible,input:focus-visible,a:focus-visible,select:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+h1,h2,h3{text-wrap:balance;margin:0;line-height:1.2}
+.wrap{max-width:860px;margin:0 auto;padding-block:28px 48px;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px));display:flex;flex-direction:column;gap:22px}
+.eyebrow{font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);font-weight:600}
+.btn{border:1px solid var(--line);background:var(--surface);border-radius:8px;padding:9px 16px;font-weight:500}
+.btn:hover{border-color:var(--accent)}
+.btn.primary{background:var(--accent);color:var(--accent-ink);border-color:var(--accent);font-weight:600}
+.btn.primary:hover{filter:brightness(1.08)}
+.btn.danger{border-color:var(--bad);color:var(--bad)}
+.btn.small{padding:5px 10px;font-size:13px}
+.btn[disabled]{opacity:.45;cursor:not-allowed}
+.panel{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:20px;box-shadow:var(--shadow)}
+.muted{color:var(--muted)}
+.note{font-size:13px;color:var(--muted)}
+.tag{display:inline-block;font-size:12px;font-weight:600;padding:2px 8px;border-radius:999px;background:var(--accent-soft);color:var(--accent)}
+.tag.flag{background:var(--flag-soft);color:var(--flag)}
+.tag.good{background:var(--good-soft);color:var(--good)}
+.tag.bad{background:var(--bad-soft);color:var(--bad)}
+.num{font-family:var(--f-num);font-variant-numeric:tabular-nums}
+
+/* Home */
+.hero h1{font-size:30px;font-weight:700;letter-spacing:-.01em}
+.hero p{margin:8px 0 0;max-width:62ch;color:var(--muted)}
+.choices{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:14px}
+.choice-card{text-align:left;display:flex;flex-direction:column;gap:6px;background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:18px;box-shadow:var(--shadow)}
+.choice-card:hover{border-color:var(--accent)}
+.choice-card h3{font-size:17px}
+.choice-card .meta{font-size:13px;color:var(--muted)}
+.struct{width:100%;border-collapse:collapse;font-size:14px}
+.struct th,.struct td{text-align:left;padding:8px 10px;border-bottom:1px solid var(--line)}
+.struct th{font-size:12px;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);font-weight:600}
+.tablebox{overflow-x:auto}
+.opt-row{display:flex;flex-wrap:wrap;gap:16px;align-items:center}
+.opt-row label{display:flex;gap:8px;align-items:center}
+.banner{border:1px solid var(--flag);background:var(--flag-soft);border-radius:10px;padding:12px 14px;font-size:14px}
+.history li{display:flex;justify-content:space-between;gap:12px;padding:8px 0;border-bottom:1px solid var(--line)}
+.history{list-style:none;margin:0;padding:0}
+
+/* Test shell */
+.shell{display:flex;flex-direction:column;height:100%}
+.topbar{display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap;background:var(--surface);border-bottom:1px solid var(--line);padding-block:10px;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
+.topbar .title{font-weight:600;font-size:14px;min-width:0}
+.topbar .title small{display:block;font-weight:400;color:var(--muted);font-size:12px}
+.timer{display:flex;align-items:center;gap:8px}
+.timer .clock{font-family:var(--f-num);font-size:20px;font-weight:600;min-width:4.2ch;text-align:center}
+.timer .clock.low{color:var(--bad)}
+.tools{display:flex;gap:6px;flex-wrap:wrap}
+.body{flex:1;display:grid;grid-template-columns:1fr 1fr;min-height:0}
+.body.single{grid-template-columns:minmax(0,760px);justify-content:center}
+@media (min-width:1000px){.body.with-tool{padding-right:360px}}
+.pane{overflow:auto;padding:24px max(16px,env(safe-area-inset-right,0px)) 24px max(16px,env(safe-area-inset-left,0px));min-width:0}
+.pane.left{border-right:1px solid var(--line);background:var(--surface)}
+.passage{font-family:var(--f-read);font-size:17px;line-height:1.65;max-width:62ch;white-space:pre-wrap}
+.passage .blank{display:inline-block;min-width:5em;border-bottom:2px solid var(--ink);margin:0 2px}
+.passage .tlabel{font-family:var(--f-ui);font-weight:700;font-size:14px}
+.qhead{display:flex;align-items:center;justify-content:space-between;gap:10px;background:var(--bg);border:1px solid var(--line);border-radius:8px;padding:6px 6px 6px 0;margin-bottom:16px}
+.qnum{background:var(--ink);color:var(--bg);font-weight:700;padding:6px 12px;border-radius:7px 0 0 7px;margin:-6px 0 -6px 0;font-family:var(--f-num)}
+.qhead .spacer{flex:1}
+.markbtn{border:none;background:none;display:flex;align-items:center;gap:6px;font-size:14px;padding:4px 8px;border-radius:6px}
+.markbtn[aria-pressed="true"]{color:var(--flag);font-weight:600}
+.markbtn svg{width:16px;height:16px}
+.elimbtn{border:1px solid var(--line);background:var(--surface);border-radius:6px;font-size:12px;padding:3px 8px;font-weight:600}
+.elimbtn[aria-pressed="true"]{background:var(--ink);color:var(--bg)}
+.stem{font-family:var(--f-read);font-size:17px;line-height:1.6;margin:0 0 16px;white-space:pre-wrap}
+.opts{display:flex;flex-direction:column;gap:10px}
+.opt{display:flex;align-items:stretch;gap:8px}
+.optbtn{flex:1;display:flex;gap:12px;align-items:flex-start;text-align:left;background:var(--surface);border:1.5px solid var(--line);border-radius:10px;padding:12px 14px;font-family:var(--f-read);font-size:16px;min-width:0}
+.optbtn:hover{border-color:var(--accent)}
+.optbtn .letter{flex:none;width:28px;height:28px;border-radius:50%;border:1.5px solid var(--ink);display:grid;place-items:center;font-family:var(--f-ui);font-weight:600;font-size:14px}
+.optbtn.sel{border-color:var(--accent);box-shadow:0 0 0 1px var(--accent);background:var(--accent-soft)}
+.optbtn.sel .letter{background:var(--accent);border-color:var(--accent);color:var(--accent-ink)}
+.optbtn.crossed{opacity:.5}
+.optbtn.crossed .otext{text-decoration:line-through}
+.xbtn{flex:none;width:34px;border:1px solid var(--line);background:var(--surface);border-radius:8px;font-size:12px;font-weight:600;color:var(--muted)}
+.spr{display:flex;flex-direction:column;gap:10px;max-width:320px}
+.spr input{font-family:var(--f-num);font-size:22px;padding:10px 12px;border:1.5px solid var(--line);border-radius:10px;background:var(--surface);color:var(--ink);width:100%}
+.spr input:focus{border-color:var(--accent)}
+.spr .preview{font-size:14px;color:var(--muted)}
+.dtable{border-collapse:collapse;margin:14px 0;font-family:var(--f-ui);font-size:14px}
+.dtable caption{text-align:left;font-weight:600;margin-bottom:6px}
+.dtable th,.dtable td{border:1px solid var(--line);padding:6px 10px;text-align:center}
+.dtable th{background:var(--bg)}
+.sprguide{font-size:13px;color:var(--muted);line-height:1.5}
+.sprguide ul{margin:6px 0 0;padding-left:18px}
+.bottombar{display:flex;align-items:center;justify-content:space-between;gap:10px;background:var(--surface);border-top:1px solid var(--line);padding-block:10px;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px));padding-bottom:max(10px,env(safe-area-inset-bottom,0px))}
+.navpill{border:1px solid var(--ink);background:var(--ink);color:var(--bg);border-radius:8px;padding:8px 14px;font-weight:600;font-size:14px}
+.nav-btns{display:flex;gap:8px}
+.who{font-weight:600;font-size:14px;min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+
+/* Overlays */
+.overlay{position:fixed;inset:0;background:rgba(10,15,25,.45);display:flex;align-items:flex-end;justify-content:center;z-index:30;padding:16px}
+.sheet{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:18px;width:min(560px,100%);max-height:80vh;overflow:auto;box-shadow:0 12px 40px rgba(0,0,0,.25);display:flex;flex-direction:column;gap:14px}
+.sheet header{display:flex;justify-content:space-between;align-items:center;gap:10px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(42px,1fr));gap:8px}
+.cell{position:relative;height:42px;border:1.5px dashed var(--muted);border-radius:8px;background:var(--surface);font-family:var(--f-num);font-weight:600}
+.cell.ans{border:1.5px solid var(--accent);background:var(--accent);color:var(--accent-ink)}
+.cell.cur{outline:2px solid var(--ink);outline-offset:2px}
+.cell .flagdot{position:absolute;top:-6px;right:-6px;width:14px;height:14px;border-radius:50%;background:var(--flag);border:2px solid var(--surface)}
+.legend{display:flex;gap:16px;flex-wrap:wrap;font-size:13px;color:var(--muted)}
+.legend span{display:flex;gap:6px;align-items:center}
+.sw{width:14px;height:14px;border-radius:4px;display:inline-block}
+.floating{position:fixed;right:max(16px,env(safe-area-inset-right,0px));top:calc(70px + env(safe-area-inset-top,0px));width:min(340px,calc(100% - 32px));z-index:25;background:var(--surface);border:1px solid var(--line);border-radius:12px;box-shadow:0 12px 40px rgba(0,0,0,.2);display:flex;flex-direction:column;max-height:calc(100% - 150px)}
+.floating header{display:flex;justify-content:space-between;align-items:center;padding:10px 12px;border-bottom:1px solid var(--line);font-weight:600}
+.floating .inner{padding:12px;overflow:auto;display:flex;flex-direction:column;gap:10px}
+.calc-in{font-family:var(--f-num);font-size:17px;padding:8px 10px;border:1.5px solid var(--line);border-radius:8px;background:var(--bg);color:var(--ink);width:100%}
+.calc-out{font-family:var(--f-num);font-size:20px;text-align:right;min-height:1.5em;word-break:break-all}
+.calc-keys{display:grid;grid-template-columns:repeat(5,1fr);gap:6px}
+.calc-keys button{border:1px solid var(--line);background:var(--bg);border-radius:6px;padding:8px 0;font-family:var(--f-num);font-size:14px}
+.calc-keys button.eq{background:var(--accent);color:var(--accent-ink);border-color:var(--accent)}
+.calc-hist{font-family:var(--f-num);font-size:12px;color:var(--muted);display:flex;flex-direction:column;gap:2px}
+.ref dl{display:grid;grid-template-columns:auto 1fr;gap:6px 12px;margin:0;font-size:14px}
+.ref dt{font-weight:600}
+.ref dd{margin:0;font-family:var(--f-num)}
+.toast{position:fixed;left:50%;transform:translateX(-50%);top:calc(70px + env(safe-area-inset-top,0px));background:var(--ink);color:var(--bg);padding:10px 16px;border-radius:10px;z-index:40;font-weight:600;font-size:14px;max-width:calc(100% - 32px)}
+
+/* Review & results */
+.bigscore{display:flex;gap:16px;flex-wrap:wrap}
+.scorebox{flex:1 1 180px;background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:16px}
+.scorebox .val{font-family:var(--f-num);font-size:40px;font-weight:600;line-height:1.1}
+.scorebox.total{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.scorebox.total .muted{color:inherit;opacity:.75}
+.bar{height:8px;border-radius:4px;background:var(--line);overflow:hidden}
+.bar i{display:block;height:100%;background:var(--accent)}
+.qreview{display:flex;flex-direction:column;gap:12px}
+.qitem{border:1px solid var(--line);border-radius:10px;background:var(--surface)}
+.qitem summary{list-style:none;display:flex;gap:10px;align-items:center;padding:10px 14px;cursor:pointer;flex-wrap:wrap}
+.qitem summary::-webkit-details-marker{display:none}
+.qitem .body2{padding:0 14px 14px;display:flex;flex-direction:column;gap:10px;border-top:1px solid var(--line);padding-top:12px}
+.qitem .exp{background:var(--bg);border-radius:8px;padding:10px 12px;font-size:14px}
+.filters{display:flex;gap:6px;flex-wrap:wrap}
+.filters button[aria-pressed="true"]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.breakclock{font-family:var(--f-num);font-size:64px;font-weight:600;text-align:center}
+
+@media (max-width:760px){
+  .body{grid-template-columns:1fr;overflow:auto}
+  .pane{overflow:visible}
+  .pane.left{border-right:none;border-bottom:1px solid var(--line)}
+  .hero h1{font-size:25px}
+  .timer .clock{font-size:17px}
+  .who{display:none}
+  .floating{top:auto;bottom:calc(70px + env(safe-area-inset-bottom,0px))}
+}
+@media (prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}
+</style>
+
+<div id="app"></div>
+
+<script>
+(function(){
+"use strict";
+
+/* ---------- Official structure (College Board, digital SAT) ---------- */
+const SECTIONS = {
+  rw:   {name:"Reading and Writing", short:"R&W", perModule:27, minutes:32},
+  math: {name:"Math", short:"Math", perModule:22, minutes:35}
+};
+const BREAK_MIN = 10;
+const MODULE_FILES = ["rw-m1","rw-m2-easy","rw-m2-hard","math-m1","math-m2-easy","math-m2-hard"];
+const RW_DOMAINS = ["Craft and Structure","Information and Ideas","Standard English Conventions","Expression of Ideas"];
+const MATH_DOMAINS = ["Algebra","Advanced Math","Problem-Solving and Data Analysis","Geometry and Trigonometry"];
+const WEIGHT = {easy:1, medium:2, hard:3};
+
+/* ---------- Placeholder sample set (same format as the full set) ---------- */
+function q(o){return Object.assign({passage:null,table:null,choices:null,review_note:null},o);}
+function mc(arr){return arr.map((t,i)=>({id:"ABCD"[i],text:t}));}
+const SAMPLE = {
+ manifest:{title:"Sample set",sample:true,routing:{threshold:0.6}},
+ "rw-m1":{section:"rw",module:"m1",time_minutes:32,questions:[
+  q({id:"rw-m1-01",number:1,domain:"Craft and Structure",skill:"Words in Context",difficulty:"easy",type:"mcq",
+    passage:"The new library branch was praised for its ______ design: every room had a clear purpose, and almost no floor space went unused.",
+    stem:"Which choice completes the text with the most logical and precise word or phrase?",
+    choices:mc(["ornamental","efficient","temporary","fragile"]),answer:"B",
+    explanation:"The colon introduces evidence that no space was wasted and every room had a purpose, which describes an efficient design."}),
+  q({id:"rw-m1-02",number:2,domain:"Information and Ideas",skill:"Central Ideas and Details",difficulty:"medium",type:"mcq",
+    passage:"Many people assume that urban parks mainly benefit residents who live right next to them. A study of several mid-sized cities, however, found that visitors traveled an average of three kilometers to reach large parks, and that parks with sports fields and trails drew people from across the entire city. The researchers concluded that city planners should treat large parks as regional resources rather than neighborhood amenities.",
+    stem:"Which choice best states the main idea of the text?",
+    choices:mc(["Residents who live near parks visit them more often than other residents do.","Large city parks serve people from a much wider area than is commonly assumed.","Sports fields are the most popular feature of urban parks.","City planners have built too many parks in mid-sized cities."]),answer:"B",
+    explanation:"The text challenges the assumption that parks serve only neighbors, citing travel distances and city-wide draw, and concludes parks are regional resources."}),
+  q({id:"rw-m1-03",number:3,domain:"Standard English Conventions",skill:"Form, Structure, and Sense",difficulty:"medium",type:"mcq",
+    passage:"The museum's newest exhibit, which features more than two hundred hand-drawn maps from the 1700s, ______ visitors from across the region since it opened in March.",
+    stem:"Which choice completes the text so that it conforms to the conventions of Standard English?",
+    choices:mc(["attract","have attracted","has attracted","are attracting"]),answer:"C",
+    explanation:"The subject is the singular \"exhibit\" (the clause about maps is interrupting material), and \"since it opened\" calls for the present perfect: \"has attracted.\""}),
+  q({id:"rw-m1-04",number:4,domain:"Expression of Ideas",skill:"Transitions",difficulty:"hard",type:"mcq",
+    passage:"Early telescopes produced blurry, distorted images of distant planets. ______ astronomers of the period often reached sharply different conclusions about what features, such as canals or seas, existed on the surface of Mars.",
+    stem:"Which choice completes the text with the most logical transition?",
+    choices:mc(["Nevertheless,","As a result,","Similarly,","In contrast,"]),answer:"B",
+    explanation:"The disagreements among astronomers are a consequence of the blurry images, so a cause-and-effect transition fits."})
+ ]},
+ "rw-m2-easy":{section:"rw",module:"m2-easy",time_minutes:32,questions:[
+  q({id:"rw-m2e-01",number:1,domain:"Craft and Structure",skill:"Words in Context",difficulty:"easy",type:"mcq",
+    passage:"After weeks of rain, the farmers were ______ to see the sun finally return, since their crops had begun to rot in the soaked fields.",
+    stem:"Which choice completes the text with the most logical and precise word or phrase?",
+    choices:mc(["relieved","puzzled","reluctant","indifferent"]),answer:"A",
+    explanation:"The sun ends a problem that was damaging the crops, so the farmers would feel relieved."}),
+  q({id:"rw-m2e-02",number:2,domain:"Information and Ideas",skill:"Command of Evidence (Quantitative)",difficulty:"medium",type:"mcq",
+    passage:"A student surveyed classmates about how they get to school. The student claims that walking is more common than taking the bus.",
+    table:{title:"How Students Get to School",headers:["Method","Number of students"],rows:[["Bus","42"],["Car","35"],["Walk","51"],["Bike","12"]]},
+    stem:"Which choice best describes data from the table that support the student's claim?",
+    choices:mc(["51 students walk, while 42 take the bus.","35 students ride in a car, while 12 bike.","More students take the bus than ride in a car.","Fewer students bike than use any other method."]),answer:"A",
+    explanation:"The claim compares walking and the bus. Only choice A gives those two numbers, and 51 is greater than 42."}),
+  q({id:"rw-m2e-03",number:3,domain:"Standard English Conventions",skill:"Boundaries",difficulty:"easy",type:"mcq",
+    passage:"The hikers reached the summit just before noon ______ they stopped to eat lunch and admire the view of the valley below.",
+    stem:"Which choice completes the text so that it conforms to the conventions of Standard English?",
+    choices:mc(["noon,","noon;","noon","noon, and,"]),answer:"B",
+    explanation:"Both parts are independent clauses. A semicolon can join them; a comma alone or no punctuation creates a run-on."}),
+  q({id:"rw-m2e-04",number:4,domain:"Expression of Ideas",skill:"Rhetorical Synthesis",difficulty:"medium",type:"mcq",
+    passage:"While researching a topic, a student has taken the following notes:\n• Maria Mitchell was an American astronomer.\n• In 1847 she discovered a comet using a telescope.\n• The comet became known as \"Miss Mitchell's Comet.\"\n• She later became a professor at Vassar College.",
+    stem:"The student wants to emphasize what Mitchell discovered. Which choice most effectively uses relevant information from the notes to accomplish this goal?",
+    choices:mc(["Maria Mitchell later became a professor at Vassar College.","In 1847, American astronomer Maria Mitchell discovered a comet, which became known as \"Miss Mitchell's Comet.\"","Maria Mitchell used a telescope.","Vassar College hired Maria Mitchell, an American astronomer."]),answer:"B",
+    explanation:"Only B names the discovery (the comet) and gives details about it."})
+ ]},
+ "rw-m2-hard":{section:"rw",module:"m2-hard",time_minutes:32,questions:[
+  q({id:"rw-m2h-01",number:1,domain:"Craft and Structure",skill:"Words in Context",difficulty:"hard",type:"mcq",
+    passage:"Critics who expected the composer's late works to be ______ were surprised: rather than repeating the lush style of his early symphonies, the pieces are spare, abrupt, and often deliberately unresolved.",
+    stem:"Which choice completes the text with the most logical and precise word or phrase?",
+    choices:mc(["austere","derivative","dissonant","fragmentary"]),answer:"B",
+    explanation:"Critics expected the late works to repeat the earlier style, which is what \"derivative\" means. The surprise is that the works are new and spare instead."}),
+  q({id:"rw-m2h-02",number:2,domain:"Information and Ideas",skill:"Inferences",difficulty:"hard",type:"mcq",
+    passage:"Ecologists studying a coastal marsh noticed that areas where crabs had been removed by predators had taller, denser grass than areas where crabs were abundant. Because the crabs feed on the grass's roots, the researchers suspected that predators indirectly help the marsh grass grow. If this explanation is correct, then a decline in the predator population would most likely ______",
+    stem:"Which choice most logically completes the text?",
+    choices:mc(["have no effect on the marsh grass, since the predators do not eat grass.","lead to shorter, sparser grass in the marsh.","cause the crabs to stop feeding on grass roots.","increase the height of the grass in areas with many crabs."]),answer:"B",
+    explanation:"Fewer predators means more crabs, and more crabs eat more roots, so the grass would become shorter and sparser."}),
+  q({id:"rw-m2h-03",number:3,domain:"Standard English Conventions",skill:"Boundaries",difficulty:"hard",type:"mcq",
+    passage:"The novelist drafted her books by hand in small notebooks ______ only after finishing an entire draft did she type the manuscript and begin revising.",
+    stem:"Which choice completes the text so that it conforms to the conventions of Standard English?",
+    choices:mc(["notebooks, and","notebooks,","notebooks and,","notebooks"]),answer:"A",
+    explanation:"Two independent clauses can be joined by a comma plus a coordinating conjunction. A comma alone is a comma splice."}),
+  q({id:"rw-m2h-04",number:4,domain:"Expression of Ideas",skill:"Transitions",difficulty:"medium",type:"mcq",
+    passage:"Most bird species build a new nest every breeding season. Bald eagles, ______ often return to the same nest year after year, adding new material each time until some nests weigh more than a ton.",
+    stem:"Which choice completes the text with the most logical transition?",
+    choices:mc(["for example,","however,","therefore,","in addition,"]),answer:"B",
+    explanation:"Bald eagles reuse nests, which contrasts with most birds building new ones."})
+ ]},
+ "math-m1":{section:"math",module:"m1",time_minutes:35,questions:[
+  q({id:"math-m1-01",number:1,domain:"Algebra",skill:"Linear equations in one variable",difficulty:"easy",type:"mcq",
+    stem:"If 3x + 5 = 20, what is the value of x?",choices:mc(["3","5","25/3","15"]),answer:"B",
+    explanation:"Subtract 5 from both sides: 3x = 15. Divide by 3: x = 5."}),
+  q({id:"math-m1-02",number:2,domain:"Algebra",skill:"Linear functions",difficulty:"medium",type:"spr",
+    stem:"A line in the xy-plane passes through the points (2, 3) and (6, 11). What is the slope of the line?",answer:["2"],
+    explanation:"Slope = (11 − 3)/(6 − 2) = 8/4 = 2."}),
+  q({id:"math-m1-03",number:3,domain:"Problem-Solving and Data Analysis",skill:"Percentages",difficulty:"medium",type:"mcq",
+    stem:"A store sold 250 jackets in October. 40% of them were sold during a weekend sale. How many jackets were sold during the sale?",choices:mc(["40","100","125","150"]),answer:"B",
+    explanation:"0.40 × 250 = 100."}),
+  q({id:"math-m1-04",number:4,domain:"Advanced Math",skill:"Nonlinear equations",difficulty:"hard",type:"spr",
+    stem:"The equation x² − 10x + c = 0, where c is a constant, has exactly one real solution. What is the value of c?",answer:["25"],
+    explanation:"A quadratic has exactly one real solution when its discriminant is 0: (−10)² − 4(1)(c) = 0, so 100 = 4c and c = 25."})
+ ]},
+ "math-m2-easy":{section:"math",module:"m2-easy",time_minutes:35,questions:[
+  q({id:"math-m2e-01",number:1,domain:"Advanced Math",skill:"Function notation",difficulty:"easy",type:"spr",
+    stem:"The function f is defined by f(x) = 2x − 7. What is the value of f(5)?",answer:["3"],
+    explanation:"f(5) = 2(5) − 7 = 10 − 7 = 3."}),
+  q({id:"math-m2e-02",number:2,domain:"Geometry and Trigonometry",skill:"Area and volume",difficulty:"easy",type:"mcq",
+    stem:"A rectangle has a length of 9 centimeters and a width of 6 centimeters. What is the area of the rectangle, in square centimeters?",choices:mc(["15","30","54","81"]),answer:"C",
+    explanation:"Area = length × width = 9 × 6 = 54."}),
+  q({id:"math-m2e-03",number:3,domain:"Algebra",skill:"Systems of linear equations",difficulty:"medium",type:"mcq",
+    stem:"x + y = 10\nx − y = 4\nWhat is the value of x in the solution (x, y) to the system of equations above?",choices:mc(["3","6","7","14"]),answer:"C",
+    explanation:"Add the equations: 2x = 14, so x = 7."}),
+  q({id:"math-m2e-04",number:4,domain:"Problem-Solving and Data Analysis",skill:"One-variable data",difficulty:"medium",type:"spr",
+    stem:"What is the mean of the data set 4, 8, 10, 14?",answer:["9"],
+    explanation:"(4 + 8 + 10 + 14)/4 = 36/4 = 9."})
+ ]},
+ "math-m2-hard":{section:"math",module:"m2-hard",time_minutes:35,questions:[
+  q({id:"math-m2h-01",number:1,domain:"Geometry and Trigonometry",skill:"Right triangles and trigonometry",difficulty:"medium",type:"mcq",
+    stem:"In right triangle ABC, angle C is the right angle, AC = 12, and BC = 5. What is the value of sin A?",choices:mc(["5/13","12/13","5/12","12/5"]),answer:"A",
+    explanation:"The hypotenuse AB = √(12² + 5²) = 13. The side opposite angle A is BC = 5, so sin A = 5/13."}),
+  q({id:"math-m2h-02",number:2,domain:"Advanced Math",skill:"Nonlinear functions",difficulty:"hard",type:"spr",
+    stem:"The graph of y = x² − 6x + 5 in the xy-plane is a parabola. What is the y-coordinate of the vertex of the parabola?",answer:["-4"],
+    explanation:"The vertex x-coordinate is −b/(2a) = 6/2 = 3. Then y = 9 − 18 + 5 = −4."}),
+  q({id:"math-m2h-03",number:3,domain:"Algebra",skill:"Systems of linear equations",difficulty:"hard",type:"mcq",
+    stem:"3x + ky = 7\n6x + 8y = 5\nIn the system of equations above, k is a constant. For what value of k does the system have no solution?",choices:mc(["2","4","8","16"]),answer:"B",
+    explanation:"No solution means the lines are parallel: the coefficients are proportional but the constants are not. 6/3 = 2, so 8/k = 2 and k = 4. Then 2 × 7 = 14 ≠ 5, so the lines are distinct."}),
+  q({id:"math-m2h-04",number:4,domain:"Advanced Math",skill:"Exponential functions",difficulty:"hard",type:"spr",
+    stem:"A population of 500 bacteria doubles every 3 hours. What will the population be after 9 hours?",answer:["4000"],
+    explanation:"9 hours is 3 doubling periods: 500 × 2³ = 4000."})
+ ]}
+};
+
+/* ---------- Storage helpers (convenience only) ---------- */
+const LS = {
+  get(k,d){try{const v=localStorage.getItem(k);return v?JSON.parse(v):d;}catch(e){return d;}},
+  set(k,v){try{localStorage.setItem(k,JSON.stringify(v));}catch(e){}},
+  del(k){try{localStorage.removeItem(k);}catch(e){}}
+};
+const K_RUN="satp-run-v1", K_HIST="satp-history-v1";
+
+/* ---------- Bank loading ---------- */
+let BANK=null, BANK_SOURCE="sample";
+async function loadBank(){
+  try{
+    const get=async p=>{const r=await fetch("questions/"+p+".json",{cache:"no-store"});if(!r.ok)throw new Error(p);return r.json();};
+    const out={};
+    out.manifest=await get("manifest").catch(()=>({}));
+    const mods=await Promise.all(MODULE_FILES.map(get));
+    MODULE_FILES.forEach((f,i)=>{out[f]=mods[i];});
+    for(const f of MODULE_FILES){if(!out[f]||!Array.isArray(out[f].questions)||!out[f].questions.length)throw new Error("empty "+f);}
+    BANK=out;BANK_SOURCE="full";
+  }catch(e){BANK=SAMPLE;BANK_SOURCE="sample";}
+}
+function routeThreshold(){
+  const m=BANK.manifest||{};
+  const cands=[m.routing&&m.routing.threshold_fraction_correct,m.routing&&m.routing.threshold,m.routing_threshold,m.route_threshold,m.routing&&m.routing.harder_if_at_least,m.suggested_routing&&m.suggested_routing.threshold];
+  for(let c of cands){if(typeof c==="number"){if(c>1)c=c/100;if(c>0&&c<1)return c;}}
+  return 0.6;
+}
+function modQuestions(key){return (BANK[key]&&BANK[key].questions)||[];}
+function modMinutes(key){
+  const sec=key.startsWith("rw")?"rw":"math";
+  const S=SECTIONS[sec];
+  const base=(BANK[key]&&BANK[key].time_minutes)||S.minutes;
+  const n=modQuestions(key).length;
+  if(n>=S.perModule) return base;
+  return Math.max(2,Math.round(base*n/S.perModule)); // shortened sets get proportional time
+}
+
+/* ---------- Answer checking ---------- */
+function toNum(s){
+  s=String(s).trim().replace(/−/g,"-");
+  if(!s) return NaN;
+  if(/^-?\d+\/\d+$/.test(s)){const [a,b]=s.split("/").map(Number);return b===0?NaN:a/b;}
+  if(/^-?(\d+\.?\d*|\.\d+)$/.test(s)) return Number(s);
+  return NaN;
+}
+function isCorrect(qq,resp){
+  if(resp==null||resp==="") return false;
+  if(qq.type==="mcq") return resp===qq.answer;
+  const accepted=Array.isArray(qq.answer)?qq.answer:[qq.answer];
+  const r=String(resp).trim().replace(/−/g,"-");
+  for(const a of accepted){
+    const as=String(a).trim().replace(/−/g,"-");
+    if(r===as) return true;
+    const rn=toNum(r), an=toNum(as);
+    if(isNaN(rn)||isNaN(an)) continue;
+    if(Math.abs(rn-an)<1e-9) return true;
+    // Long decimal entries that fill the answer space (rounded or truncated) count, as on the real test
+    if(/\./.test(r) && r.length>=(r.startsWith("-")?6:5) && Math.abs(rn-an)<0.001) return true;
+  }
+  return false;
+}
+
+/* ---------- Run state ---------- */
+let run=null; // persisted
+let ui={nav:false,calc:false,ref:false,dir:false,hideTimer:false,confirmSubmit:false,confirmQuit:false,filter:"all",toast:null};
+let tickH=null;
+
+function newRun(mode,timed){
+  const secs=mode==="full"?["rw","math"]:[mode];
+  return {mode,timed,secs,secIdx:0,modIdx:0,phase:"intro",route:{},mods:{},cur:0,startedAt:Date.now(),breakEndAt:null,bankSource:BANK_SOURCE};
+}
+function curSec(){return run.secs[run.secIdx];}
+function curModKey(){const s=curSec();return run.modIdx===0?s+"-m1":s+"-"+run.route[s];}
+function modState(key){
+  if(!run.mods[key]) run.mods[key]={answers:{},marked:{},crossed:{},elim:false,endAt:null,startAt:null,elapsed:0,submitted:false};
+  return run.mods[key];
+}
+function save(){if(run) LS.set(K_RUN,run); else LS.del(K_RUN);}
+
+function startModule(){
+  const key=curModKey(), ms=modState(key);
+  ms.startAt=Date.now();
+  if(run.timed) ms.endAt=Date.now()+modMinutes(key)*60000;
+  run.cur=0; run.phase="test"; ui.fiveWarned=false; save(); render();
+}
+function submitModule(){
+  const key=curModKey(), ms=modState(key);
+  ms.submitted=true; ms.elapsed=Date.now()-(ms.startAt||Date.now());
+  ui.confirmSubmit=false; ui.nav=false;
+  const s=curSec();
+  if(run.modIdx===0){
+    const qs=modQuestions(key);
+    const correct=qs.filter(x=>isCorrect(x,ms.answers[x.id])).length;
+    run.route[s]=(qs.length&&correct/qs.length>=routeThreshold())?"m2-hard":"m2-easy";
+    run.modIdx=1; run.phase="between";
+  }else if(run.secIdx<run.secs.length-1){
+    run.secIdx++; run.modIdx=0; run.phase="break"; run.breakEndAt=Date.now()+BREAK_MIN*60000;
+  }else{
+    finishRun();return;
+  }
+  save(); render();
+}
+function finishRun(){
+  run.phase="results"; run.finishedAt=Date.now();
+  const res=computeResults();
+  const hist=LS.get(K_HIST,[]);
+  hist.unshift({at:run.finishedAt,mode:run.mode,total:res.total,rw:res.sec.rw&&res.sec.rw.score,math:res.sec.math&&res.sec.math.score,sample:run.bankSource!=="full"});
+  LS.set(K_HIST,hist.slice(0,20));
+  save(); render();
+}
+
+/* ---------- Scoring (estimate) ---------- */
+function wsum(qs){return qs.reduce((a,x)=>a+(WEIGHT[x.difficulty]||2),0);}
+function computeResults(){
+  const out={sec:{},total:null};
+  for(const s of run.secs){
+    const k1=s+"-m1", k2=s+"-"+(run.route[s]||"m2-easy");
+    const q1=modQuestions(k1), q2=modQuestions(k2);
+    const a1=modState(k1).answers, a2=modState(k2).answers;
+    let earned=0,c1=0,c2=0;
+    q1.forEach(x=>{if(isCorrect(x,a1[x.id])){earned+=WEIGHT[x.difficulty]||2;c1++;}});
+    q2.forEach(x=>{if(isCorrect(x,a2[x.id])){earned+=WEIGHT[x.difficulty]||2;c2++;}});
+    const maxW=wsum(q1)+wsum(modQuestions(s+"-m2-hard"));
+    let score=200+600*(maxW?earned/maxW:0);
+    score=Math.max(200,Math.min(800,Math.round(score/10)*10));
+    const doms={};
+    [[q1,a1],[q2,a2]].forEach(([qs,ans])=>qs.forEach(x=>{const d=x.domain||"Other";doms[d]=doms[d]||{c:0,n:0};doms[d].n++;if(isCorrect(x,ans[x.id]))doms[d].c++;}));
+    out.sec[s]={score,c1,n1:q1.length,c2,n2:q2.length,route:run.route[s],doms};
+  }
+  if(run.secs.length===2) out.total=out.sec.rw.score+out.sec.math.score;
+  return out;
+}
+
+/* ---------- Utilities ---------- */
+const $=s=>document.querySelector(s);
+function esc(s){return String(s==null?"":s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;","\"":"&quot;","'":"&#39;"}[c]));}
+function richText(s){
+  let h=esc(s);
+  h=h.replace(/_{3,}/g,'<span class="blank" aria-label="blank"></span>');
+  h=h.replace(/(^|\n)(Text [12]:?)/g,'$1<span class="tlabel">$2</span>');
+  return h;
+}
+function fmtClock(ms){ms=Math.max(0,ms);const t=Math.ceil(ms/1000),m=Math.floor(t/60),s=t%60;return m+":"+String(s).padStart(2,"0");}
+function tableHTML(t){
+  if(!t) return "";
+  return '<div class="tablebox"><table class="dtable">'+(t.title?"<caption>"+esc(t.title)+"</caption>":"")+
+    "<thead><tr>"+(t.headers||[]).map(h=>"<th>"+esc(h)+"</th>").join("")+"</tr></thead><tbody>"+
+    (t.rows||[]).map(r=>"<tr>"+r.map(c=>"<td>"+esc(c)+"</td>").join("")+"</tr>").join("")+"</tbody></table></div>";
+}
+function toast(msg){ui.toast=msg;renderToast();setTimeout(()=>{if(ui.toast===msg){ui.toast=null;renderToast();}},4000);}
+function renderToast(){let el=$("#toast");if(!ui.toast){if(el)el.remove();return;}if(!el){el=document.createElement("div");el.id="toast";el.className="toast";el.setAttribute("role","status");document.body.appendChild(el);}el.textContent=ui.toast;}
+const FLAG_SVG='<svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3 1v14" stroke="currentColor" stroke-width="1.6" fill="none"/><path d="M3.8 2h9l-2.2 3.2L12.8 8.4h-9z" fill="currentColor" fill-opacity=".9"/></svg>';
+const FLAG_OPEN='<svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3 1v14" stroke="currentColor" stroke-width="1.6" fill="none"/><path d="M3.8 2h9l-2.2 3.2L12.8 8.4h-9z" fill="none" stroke="currentColor" stroke-width="1.3"/></svg>';
+
+/* ---------- Views ---------- */
+function render(){
+  clearInterval(tickH);
+  const app=$("#app");
+  if(!run){app.innerHTML=viewHome();bindHome();return;}
+  switch(run.phase){
+    case "intro": app.innerHTML=viewIntro(); bindIntro(); break;
+    case "test": app.innerHTML=viewTest(); bindTest(); startTick(); break;
+    case "review": app.innerHTML=viewReviewPage(); bindTest(); startTick(); break;
+    case "between": app.innerHTML=viewBetween(); bindSimple(); break;
+    case "break": app.innerHTML=viewBreak(); bindSimple(); startTick(); break;
+    case "results": app.innerHTML=viewResults(); bindResults(); break;
+  }
+}
+
+function structureTable(){
+  return '<div class="tablebox"><table class="struct"><thead><tr><th>Section</th><th>Modules</th><th>Questions</th><th>Time</th></tr></thead><tbody>'+
+  '<tr><td>Reading and Writing</td><td>2 × 32 min</td><td class="num">54</td><td class="num">64 min</td></tr>'+
+  '<tr><td colspan="4" class="muted">10-minute break</td></tr>'+
+  '<tr><td>Math</td><td>2 × 35 min</td><td class="num">44</td><td class="num">70 min</td></tr>'+
+  '<tr><td><b>Total</b></td><td></td><td class="num"><b>98</b></td><td class="num"><b>2 h 14 min</b></td></tr></tbody></table></div>';
+}
+
+function viewHome(){
+  const hist=LS.get(K_HIST,[]);
+  const sample=BANK_SOURCE!=="full";
+  const counts=MODULE_FILES.map(f=>modQuestions(f).length);
+  return `<div class="wrap">
+  <header class="hero">
+    <div class="eyebrow">Digital SAT practice</div>
+    <h1>Nathan's SAT practice test</h1>
+    <p>Two sections, each split into two timed modules. How you do on the first module decides whether the second module is easier or harder, just like the real test. You get a scaled score from 200 to 800 for each section at the end, plus every answer explained.</p>
+  </header>
+  ${sample?`<div class="banner"><b>Sample questions loaded.</b> The full question set (27 per Reading and Writing module, 22 per Math module) is still being written. For now each module has ${counts[0]} to ${Math.max(...counts)} questions and the timer is shortened to match.</div>`:""}
+  <div class="choices">
+    <button class="choice-card" data-start="full"><span class="eyebrow">Full test</span><h3>Both sections</h3><span class="meta">Reading and Writing, 10-minute break, then Math</span></button>
+    <button class="choice-card" data-start="rw"><span class="eyebrow">One section</span><h3>Reading and Writing</h3><span class="meta">2 modules, 32 minutes each</span></button>
+    <button class="choice-card" data-start="math"><span class="eyebrow">One section</span><h3>Math</h3><span class="meta">2 modules, 35 minutes each, calculator allowed</span></button>
+  </div>
+  <div class="opt-row"><label><input type="checkbox" id="opt-timed" checked> Timed, like test day</label><span class="note">Turn off to practice without the clock. The time you spend is still recorded.</span></div>
+  <section class="panel" style="display:flex;flex-direction:column;gap:12px">
+    <h2 style="font-size:18px">How the real test is laid out</h2>
+    ${structureTable()}
+    <p class="note" style="margin:0">Source: College Board's SAT structure page. Module 1 of each section mixes easy, medium, and hard questions; module 2 is easier or harder depending on module 1. A calculator is allowed for all of Math.</p>
+  </section>
+  ${hist.length?`<section class="panel"><h2 style="font-size:18px;margin-bottom:8px">Your recent scores</h2><ul class="history">${hist.map(h=>`<li><span>${new Date(h.at).toLocaleDateString(undefined,{month:"short",day:"numeric"})} · ${h.mode==="full"?"Full test":h.mode==="rw"?"Reading and Writing":"Math"}${h.sample?' <span class="tag flag">sample</span>':""}</span><span class="num">${h.total!=null?"<b>"+h.total+"</b> · ":""}${h.rw!=null?"R&W "+h.rw:""}${h.rw!=null&&h.math!=null?" · ":""}${h.math!=null?"Math "+h.math:""}</span></li>`).join("")}</ul><p class="note" style="margin:8px 0 0">Saved only in this browser.</p></section>`:""}
+  <p class="note">Scores here are estimates. The real SAT uses a scoring model College Board doesn't publish, so treat these as a guide to progress, not a prediction.</p>
+  </div>`;
+}
+function bindHome(){
+  document.querySelectorAll("[data-start]").forEach(b=>b.onclick=()=>{
+    const timed=$("#opt-timed").checked;
+    run=newRun(b.dataset.start,timed);save();render();window.scrollTo(0,0);
+  });
+}
+
+function viewIntro(){
+  const s=curSec(),S=SECTIONS[s],k=curModKey();
+  const n=modQuestions(k).length, min=modMinutes(k);
+  const rw=s==="rw";
+  return `<div class="wrap">
+  <div class="eyebrow">Section ${run.secIdx+1} of ${run.secs.length}</div>
+  <h1 style="font-size:28px">${S.name}</h1>
+  <section class="panel" style="display:flex;flex-direction:column;gap:10px">
+    <h2 style="font-size:17px">Directions</h2>
+    ${rw?`<p style="margin:0">The questions in this section cover a range of reading and writing skills. Each question has a short passage or a pair of passages, which may include a table or graph. Read each passage and question carefully, then choose the best answer. All questions are multiple choice with a single best answer.</p>`
+        :`<p style="margin:0">The questions in this section cover algebra, advanced math, problem-solving and data analysis, and geometry and trigonometry. A calculator is allowed for every question. Most questions are multiple choice. For the rest, you'll type your answer.</p>${sprGuide()}<p style="margin:0">Unless a question says otherwise, all variables represent real numbers, figures are drawn to scale, and the domain of a function is all real numbers for which f(x) is a real number. A reference sheet is in the toolbar.</p>`}
+  </section>
+  <div class="panel" style="display:flex;justify-content:space-between;align-items:center;gap:14px;flex-wrap:wrap">
+    <div><div class="eyebrow">Module 1</div><div style="font-weight:600"><span class="num">${n}</span> questions · ${run.timed?`<span class="num">${min}</span> minutes`:"untimed"}</div></div>
+    <button class="btn primary" id="go">Start module 1</button>
+  </div>
+  <button class="btn" id="quit" style="align-self:flex-start">Back to home</button>
+  </div>`;
+}
+function sprGuide(){
+  return `<div class="sprguide"><b>Entering your own answers</b><ul>
+  <li>If you find more than one correct answer, enter only one.</li>
+  <li>You can enter up to 5 characters for a positive answer and up to 6 (including the negative sign) for a negative answer.</li>
+  <li>If your answer is a fraction that doesn't fit, enter the decimal equivalent. If it's a decimal that doesn't fit, enter it rounded or cut off at the fourth digit.</li>
+  <li>Don't enter mixed numbers (like 3 1/2) as an answer. Use 7/2 or 3.5. Don't enter symbols like %, commas, or $.</li></ul></div>`;
+}
+function bindIntro(){$("#go").onclick=startModule;$("#quit").onclick=()=>{run=null;save();render();};}
+
+function topbar(){
+  const s=curSec(),S=SECTIONS[s],key=curModKey(),ms=modState(key);
+  const timeTxt=run.timed?fmtClock(ms.endAt-Date.now()):fmtClock(Date.now()-ms.startAt);
+  return `<div class="topbar">
+    <div class="title">Section ${run.secIdx+1}, Module ${run.modIdx+1}: ${S.name}<small>${run.timed?"Time remaining":"Untimed · elapsed"}</small></div>
+    <div class="timer"><span class="clock" id="clock" ${ui.hideTimer?"hidden":""}>${timeTxt}</span><button class="btn small" id="t-hide">${ui.hideTimer?"Show":"Hide"}</button></div>
+    <div class="tools">
+      <button class="btn small" id="t-dir">Directions</button>
+      ${s==="math"?`<button class="btn small" id="t-calc" aria-pressed="${ui.calc}">Calculator</button><button class="btn small" id="t-ref" aria-pressed="${ui.ref}">Reference</button>`:""}
+      <button class="btn small" id="t-quit">Exit</button>
+    </div>
+  </div>`;
+}
+function bottombar(){
+  const key=curModKey(),qs=modQuestions(key);
+  const onReview=run.phase==="review";
+  return `<div class="bottombar">
+    <div class="who">Nathan</div>
+    <button class="navpill" id="b-nav">${onReview?"Review":"Question "+(run.cur+1)+" of "+qs.length} ▴</button>
+    <div class="nav-btns">
+      <button class="btn" id="b-back" ${!onReview&&run.cur===0?"disabled":""}>Back</button>
+      ${onReview?`<button class="btn primary" id="b-submit">Submit module</button>`:`<button class="btn primary" id="b-next">Next</button>`}
+    </div>
+  </div>`;
+}
+function overlays(){
+  const key=curModKey(),qs=modQuestions(key),ms=modState(key);
+  let h="";
+  if(ui.nav){
+    h+=`<div class="overlay" id="ov-nav"><div class="sheet" role="dialog" aria-label="Question navigator">
+      <header><h3 style="font-size:16px">Section ${run.secIdx+1}, Module ${run.modIdx+1}: ${SECTIONS[curSec()].name}</h3><button class="btn small" id="nav-close">Close</button></header>
+      <div class="legend"><span><i class="sw" style="background:var(--accent)"></i>Answered</span><span><i class="sw" style="border:1.5px dashed var(--muted)"></i>Unanswered</span><span><i class="sw" style="background:var(--flag);border-radius:50%"></i>For review</span></div>
+      <div class="grid">${qs.map((x,i)=>`<button class="cell ${ms.answers[x.id]!=null&&ms.answers[x.id]!==""?"ans":""} ${run.phase==="test"&&i===run.cur?"cur":""}" data-go="${i}" aria-label="Question ${i+1}">${i+1}${ms.marked[x.id]?'<i class="flagdot"></i>':""}</button>`).join("")}</div>
+      <button class="btn" id="nav-review">Go to review page</button>
+    </div></div>`;
+  }
+  if(ui.dir){
+    h+=`<div class="overlay" id="ov-dir"><div class="sheet" role="dialog" aria-label="Directions"><header><h3 style="font-size:16px">Directions</h3><button class="btn small" id="dir-close">Close</button></header>
+    ${curSec()==="rw"?"<p style='margin:0'>Each question has a short passage or a pair of passages. Read each passage and question carefully, then choose the single best answer.</p>":"<p style='margin:0'>A calculator is allowed for every question. Choose the best answer, or type your answer where there are no choices.</p>"+sprGuide()}
+    </div></div>`;
+  }
+  if(ui.confirmSubmit){
+    const un=qs.filter(x=>ms.answers[x.id]==null||ms.answers[x.id]==="").length;
+    h+=`<div class="overlay"><div class="sheet" role="dialog" aria-label="Submit module"><h3 style="font-size:16px">Submit module ${run.modIdx+1}?</h3>
+      <p style="margin:0">${un?`You have <b>${un}</b> unanswered question${un>1?"s":""}. There's no penalty for guessing. `:""}After you submit, you can't come back to this module.</p>
+      <div style="display:flex;gap:8px;justify-content:flex-end;flex-wrap:wrap"><button class="btn" id="cs-no">Keep working</button><button class="btn primary" id="cs-yes">Submit</button></div></div></div>`;
+  }
+  if(ui.confirmQuit){
+    h+=`<div class="overlay"><div class="sheet" role="dialog" aria-label="Exit test"><h3 style="font-size:16px">Exit this test?</h3>
+      <p style="margin:0">Your answers so far will be discarded and nothing will be scored.</p>
+      <div style="display:flex;gap:8px;justify-content:flex-end;flex-wrap:wrap"><button class="btn" id="cq-no">Keep going</button><button class="btn danger" id="cq-yes">Exit and discard</button></div></div></div>`;
+  }
+  if(ui.calc) h+=calcPanel();
+  if(ui.ref) h+=refPanel();
+  return h;
+}
+
+function viewTest(){
+  const key=curModKey(),qs=modQuestions(key),x=qs[run.cur],ms=modState(key);
+  const hasLeft=!!(x.passage||x.table);
+  const resp=ms.answers[x.id];
+  const crossed=ms.crossed[x.id]||[];
+  let ans="";
+  if(x.type==="mcq"){
+    ans=`<div class="opts" role="radiogroup" aria-label="Answer choices">${(x.choices||[]).map(c=>{
+      const sel=resp===c.id, cr=crossed.includes(c.id);
+      return `<div class="opt"><button class="optbtn ${sel?"sel":""} ${cr?"crossed":""}" role="radio" aria-checked="${sel}" data-pick="${esc(c.id)}"><span class="letter">${esc(c.id)}</span><span class="otext">${richText(c.text)}</span></button>${ms.elim?`<button class="xbtn" data-cross="${esc(c.id)}" aria-label="${cr?"Undo cross out":"Cross out"} ${esc(c.id)}">${cr?"Undo":esc(c.id)+"̶"}</button>`:""}</div>`;
+    }).join("")}</div>`;
+  }else{
+    ans=`<div class="spr"><label for="spr-in" class="note">Your answer</label><input id="spr-in" inputmode="text" autocomplete="off" maxlength="6" value="${esc(resp||"")}" aria-describedby="spr-prev"><div class="preview" id="spr-prev">${sprPreview(resp)}</div></div>`;
+  }
+  const qhead=`<div class="qhead"><span class="qnum">${run.cur+1}</span><button class="markbtn" id="q-mark" aria-pressed="${!!ms.marked[x.id]}">${ms.marked[x.id]?FLAG_SVG:FLAG_OPEN} Mark for review</button><span class="spacer"></span>${x.type==="mcq"?`<button class="elimbtn" id="q-elim" aria-pressed="${ms.elim}" title="Cross out answer choices">ABC̶</button>`:""}</div>`;
+  const right=`${qhead}${!hasLeft&&x.table?tableHTML(x.table):""}<p class="stem">${richText(x.stem)}</p>${ans}${x.review_note?``:""}`;
+  const body=hasLeft
+    ?`<div class="body${ui.calc||ui.ref?" with-tool":""}"><div class="pane left">${x.passage?`<div class="passage">${richText(x.passage)}</div>`:""}${tableHTML(x.table)}</div><div class="pane">${right}</div></div>`
+    :`<div class="body single${ui.calc||ui.ref?" with-tool":""}"><div class="pane">${right}</div></div>`;
+  return `<div class="shell">${topbar()}${body}${bottombar()}</div>${overlays()}`;
+}
+function sprPreview(v){
+  if(v==null||v==="") return "Answer preview: —";
+  const n=toNum(v);
+  return "Answer preview: <b class='num'>"+esc(v)+"</b>"+(isNaN(n)?" <span style='color:var(--bad)'>(not a number we can read)</span>":"");
+}
+
+function viewReviewPage(){
+  const key=curModKey(),qs=modQuestions(key),ms=modState(key);
+  const un=qs.filter(x=>ms.answers[x.id]==null||ms.answers[x.id]==="").length;
+  const mk=qs.filter(x=>ms.marked[x.id]).length;
+  return `<div class="shell">${topbar()}<div class="body single"><div class="pane"><div style="display:flex;flex-direction:column;gap:16px">
+    <h2 style="font-size:22px">Check your work</h2>
+    <p style="margin:0">On test day you can't move to the next module until time runs out, but here you can submit whenever you're ready. Select a question number to go back to it.</p>
+    <div class="panel" style="display:flex;flex-direction:column;gap:12px">
+      <div style="display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px"><b>Section ${run.secIdx+1}, Module ${run.modIdx+1}: ${SECTIONS[curSec()].name}</b><span class="note"><span class="num">${un}</span> unanswered · <span class="num">${mk}</span> marked</span></div>
+      <div class="legend"><span><i class="sw" style="background:var(--accent)"></i>Answered</span><span><i class="sw" style="border:1.5px dashed var(--muted)"></i>Unanswered</span><span><i class="sw" style="background:var(--flag);border-radius:50%"></i>For review</span></div>
+      <div class="grid">${qs.map((x,i)=>`<button class="cell ${ms.answers[x.id]!=null&&ms.answers[x.id]!==""?"ans":""}" data-go="${i}" aria-label="Question ${i+1}">${i+1}${ms.marked[x.id]?'<i class="flagdot"></i>':""}</button>`).join("")}</div>
+    </div></div></div></div>${bottombar()}</div>${overlays()}`;
+}
+
+function bindTest(){
+  const key=curModKey(),qs=modQuestions(key),ms=modState(key);
+  const x=qs[run.cur];
+  const on=(id,fn)=>{const el=$(id);if(el)el.onclick=fn;};
+  on("#t-hide",()=>{ui.hideTimer=!ui.hideTimer;render();});
+  on("#t-dir",()=>{ui.dir=true;render();});
+  on("#dir-close",()=>{ui.dir=false;render();});
+  on("#t-calc",()=>{ui.calc=!ui.calc;render();});
+  on("#t-ref",()=>{ui.ref=!ui.ref;render();});
+  on("#t-quit",()=>{ui.confirmQuit=true;render();});
+  on("#cq-no",()=>{ui.confirmQuit=false;render();});
+  on("#cq-yes",()=>{ui.confirmQuit=false;ui.calc=false;ui.ref=false;run=null;save();render();});
+  on("#b-nav",()=>{ui.nav=!ui.nav;render();});
+  on("#nav-close",()=>{ui.nav=false;render();});
+  on("#nav-review",()=>{ui.nav=false;run.phase="review";save();render();});
+  on("#b-back",()=>{if(run.phase==="review"){run.phase="test";run.cur=qs.length-1;}else if(run.cur>0)run.cur--;save();render();});
+  on("#b-next",()=>{if(run.cur<qs.length-1)run.cur++;else run.phase="review";save();render();});
+  on("#b-submit",()=>{ui.confirmSubmit=true;render();});
+  on("#cs-no",()=>{ui.confirmSubmit=false;render();});
+  on("#cs-yes",submitModule);
+  const ovn=$("#ov-nav");if(ovn)ovn.onclick=e=>{if(e.target===ovn){ui.nav=false;render();}};
+  const ovd=$("#ov-dir");if(ovd)ovd.onclick=e=>{if(e.target===ovd){ui.dir=false;render();}};
+  document.querySelectorAll("[data-go]").forEach(b=>b.onclick=()=>{run.cur=+b.dataset.go;run.phase="test";ui.nav=false;save();render();});
+  if(run.phase==="test"&&x){
+    on("#q-mark",()=>{ms.marked[x.id]=!ms.marked[x.id];save();render();});
+    on("#q-elim",()=>{ms.elim=!ms.elim;save();render();});
+    document.querySelectorAll("[data-pick]").forEach(b=>b.onclick=()=>{
+      const id=b.dataset.pick;
+      ms.answers[x.id]=ms.answers[x.id]===id?null:id;
+      if(ms.crossed[x.id])ms.crossed[x.id]=ms.crossed[x.id].filter(c=>c!==id);
+      save();render();
+    });
+    document.querySelectorAll("[data-cross]").forEach(b=>b.onclick=()=>{
+      const id=b.dataset.cross,arr=ms.crossed[x.id]||[];
+      ms.crossed[x.id]=arr.includes(id)?arr.filter(c=>c!==id):arr.concat(id);
+      if(ms.answers[x.id]===id&&ms.crossed[x.id].includes(id))ms.answers[x.id]=null;
+      save();render();
+    });
+    const inp=$("#spr-in");
+    if(inp){
+      inp.oninput=()=>{
+        let v=inp.value.replace(/−/g,"-").replace(/[^0-9.\/-]/g,"");
+        const neg=v.startsWith("-");v=(neg?"-":"")+v.replace(/-/g,"");
+        v=v.slice(0,neg?6:5);
+        if(v!==inp.value)inp.value=v;
+        ms.answers[x.id]=v;save();$("#spr-prev").innerHTML=sprPreview(v);
+      };
+    }
+  }
+  bindCalc();
+  on("#ref-close",()=>{ui.ref=false;render();});
+}
+
+function startTick(){
+  tickH=setInterval(()=>{
+    if(!run) return;
+    if(run.phase==="break"){
+      const left=run.breakEndAt-Date.now();const el=$("#bclock");if(el)el.textContent=fmtClock(left);
+      if(left<=0){run.phase="intro";save();render();}
+      return;
+    }
+    const ms=modState(curModKey());
+    const el=$("#clock");
+    if(run.timed){
+      const left=ms.endAt-Date.now();
+      if(el){el.textContent=fmtClock(left);el.classList.toggle("low",left<5*60000);}
+      if(left<=5*60000&&left>4*60000&&!ui.fiveWarned){ui.fiveWarned=true;toast("5 minutes left in this module");}
+      if(left<=0){toast("Time's up. Module submitted.");submitModule();}
+    }else if(el){el.textContent=fmtClock(Date.now()-ms.startAt);}
+  },500);
+}
+
+function viewBetween(){
+  const s=curSec(),k=curModKey();
+  return `<div class="wrap">
+    <div class="eyebrow">${SECTIONS[s].name}</div>
+    <h1 style="font-size:28px">Module 1 submitted</h1>
+    <div class="panel" style="display:flex;flex-direction:column;gap:10px">
+      <p style="margin:0">Module 2 is ready. On the real test, it's chosen from your module 1 results, and you won't be told which version you got. You'll see which one it was on your score report here.</p>
+      <div style="display:flex;justify-content:space-between;align-items:center;gap:14px;flex-wrap:wrap">
+        <div style="font-weight:600"><span class="num">${modQuestions(k).length}</span> questions · ${run.timed?`<span class="num">${modMinutes(k)}</span> minutes`:"untimed"}</div>
+        <button class="btn primary" id="go">Start module 2</button>
+      </div>
+    </div></div>`;
+}
+function viewBreak(){
+  return `<div class="wrap" style="max-width:560px;text-align:center">
+    <div class="eyebrow">Reading and Writing complete</div>
+    <h1 style="font-size:28px">Take a 10-minute break</h1>
+    <div class="breakclock" id="bclock">${fmtClock(run.breakEndAt-Date.now())}</div>
+    <p class="muted" style="margin:0">Stand up, drink some water, rest your eyes. Math starts automatically when the break ends, or you can start now.</p>
+    <button class="btn primary" id="go" style="align-self:center">Start Math now</button></div>`;
+}
+function bindSimple(){
+  const g=$("#go");
+  if(!g) return;
+  g.onclick=()=>{if(run.phase==="break"){run.phase="intro";save();render();}else startModule();};
+}
+
+/* ---------- Results ---------- */
+function viewResults(){
+  const R=computeResults();
+  const boxes=[];
+  if(R.total!=null) boxes.push(`<div class="scorebox total"><div class="eyebrow muted">Total score</div><div class="val">${R.total}</div><div class="muted" style="font-size:13px">400 to 1600</div></div>`);
+  for(const s of run.secs){const r=R.sec[s];boxes.push(`<div class="scorebox"><div class="eyebrow">${SECTIONS[s].name}</div><div class="val">${r.score}</div><div class="muted" style="font-size:13px">200 to 800</div></div>`);}
+  const detail=run.secs.map(s=>{
+    const r=R.sec[s];const doms=s==="rw"?RW_DOMAINS:MATH_DOMAINS;
+    const extra=Object.keys(r.doms).filter(d=>!doms.includes(d));
+    const all=doms.concat(extra).filter(d=>r.doms[d]);
+    return `<section class="panel" style="display:flex;flex-direction:column;gap:12px">
+      <div style="display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap;align-items:baseline"><h2 style="font-size:18px">${SECTIONS[s].name}</h2>
+      <span class="tag ${r.route==="m2-hard"?"good":"flag"}">Module 2: ${r.route==="m2-hard"?"harder":"easier"} version</span></div>
+      <div class="note">Module 1: <span class="num">${r.c1}/${r.n1}</span> correct · Module 2: <span class="num">${r.c2}/${r.n2}</span> correct${r.route!=="m2-hard"?" · The easier module 2 limits the top score you can reach, so module 1 accuracy matters most.":""}</div>
+      <div class="tablebox"><table class="struct"><thead><tr><th>Content domain</th><th>Correct</th><th style="width:40%"></th></tr></thead><tbody>
+      ${all.map(d=>{const v=r.doms[d];return `<tr><td>${esc(d)}</td><td class="num">${v.c}/${v.n}</td><td><div class="bar"><i style="width:${Math.round(100*v.c/v.n)}%"></i></div></td></tr>`;}).join("")}
+      </tbody></table></div></section>`;
+  }).join("");
+  return `<div class="wrap">
+    <div><div class="eyebrow">${run.bankSource!=="full"?"Sample set · ":""}${new Date(run.finishedAt||Date.now()).toLocaleDateString(undefined,{weekday:"long",month:"long",day:"numeric"})}</div><h1 style="font-size:28px;margin-top:4px">Your results</h1></div>
+    <div class="bigscore">${boxes.join("")}</div>
+    <p class="note" style="margin:0">Estimated score. Each correct answer earns points by difficulty (easy 1, medium 2, hard 3), scaled so a perfect run through the harder module 2 gives 800. College Board's real model isn't public.</p>
+    ${detail}
+    <section style="display:flex;flex-direction:column;gap:12px">
+      <div style="display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap;align-items:center"><h2 style="font-size:18px">Review every question</h2>
+      <div class="filters">${["all","missed","marked"].map(f=>`<button class="btn small" data-filter="${f}" aria-pressed="${ui.filter===f}">${f==="all"?"All":f==="missed"?"Missed":"Marked"}</button>`).join("")}</div></div>
+      <div class="qreview">${reviewList()}</div>
+    </section>
+    <div style="display:flex;gap:10px;flex-wrap:wrap"><button class="btn primary" id="home">Back to home</button></div>
+  </div>`;
+}
+function reviewList(){
+  let h="";
+  for(const s of run.secs){
+    for(const k of [s+"-m1",s+"-"+(run.route[s]||"m2-easy")]){
+      const qs=modQuestions(k),ms=modState(k);
+      const items=qs.map((x,i)=>{
+        const r=ms.answers[x.id],ok=isCorrect(x,r),blank=r==null||r==="";
+        if(ui.filter==="missed"&&ok) return "";
+        if(ui.filter==="marked"&&!ms.marked[x.id]) return "";
+        const correct=x.type==="mcq"?x.answer:(Array.isArray(x.answer)?x.answer[0]:x.answer);
+        const choiceTxt=id=>{const c=(x.choices||[]).find(c=>c.id===id);return c?id+". "+c.text:id;};
+        return `<details class="qitem"><summary><span class="tag ${ok?"good":"bad"}">${ok?"Correct":blank?"Blank":"Missed"}</span><b class="num">Q${i+1}</b><span class="muted" style="font-size:13px">${esc(x.skill||x.domain||"")} · ${esc(x.difficulty||"")}</span>${ms.marked[x.id]?'<span class="tag flag">Marked</span>':""}</summary>
+          <div class="body2">
+            ${x.passage?`<div class="passage" style="font-size:15px">${richText(x.passage)}</div>`:""}${tableHTML(x.table)}
+            <p class="stem" style="font-size:15px;margin:0">${richText(x.stem)}</p>
+            ${x.type==="mcq"?`<ul style="margin:0;padding-left:18px;font-size:14px">${x.choices.map(c=>`<li${c.id===x.answer?' style="color:var(--good);font-weight:600"':c.id===r?' style="color:var(--bad)"':""}>${esc(c.id)}. ${richText(c.text)}</li>`).join("")}</ul>`:""}
+            <div style="font-size:14px">Your answer: <b>${blank?"(none)":esc(x.type==="mcq"?choiceTxt(r):r)}</b> · Correct: <b>${esc(correct)}</b>${x.type==="spr"&&Array.isArray(x.answer)&&x.answer.length>1?` <span class="muted">(also accepted: ${esc(x.answer.slice(1).join(", "))})</span>`:""}</div>
+            <div class="exp">${richText(x.explanation||"")}</div>
+          </div></details>`;
+      }).join("");
+      if(items.trim()) h+=`<div class="eyebrow" style="margin-top:6px">${SECTIONS[s].name} · Module ${k.endsWith("m1")?"1":"2 ("+(k.endsWith("hard")?"harder":"easier")+")"}</div>`+items;
+    }
+  }
+  return h||`<p class="muted">Nothing to show for this filter.</p>`;
+}
+function bindResults(){
+  document.querySelectorAll("[data-filter]").forEach(b=>b.onclick=()=>{ui.filter=b.dataset.filter;render();});
+  $("#home").onclick=()=>{run=null;save();ui.filter="all";render();window.scrollTo(0,0);};
+}
+
+/* ---------- Calculator ---------- */
+let calc={expr:"",out:"",hist:[],deg:true};
+function calcPanel(){
+  const keys=["7","8","9","÷","(","4","5","6","×",")","1","2","3","−","^","0",".","π","+","√(","sin(","cos(","tan(","ans","⌫","C"];
+  return `<div class="floating" role="dialog" aria-label="Calculator"><header>Calculator<button class="btn small" id="calc-close">Close</button></header><div class="inner">
+    <input class="calc-in" id="calc-in" value="${esc(calc.expr)}" placeholder="Type, e.g. 3*(4+5)^2" autocomplete="off" aria-label="Expression">
+    <div class="calc-out" id="calc-out" aria-live="polite">${esc(calc.out)}</div>
+    <div class="calc-keys">${keys.map(k=>`<button data-k="${esc(k)}">${esc(k)}</button>`).join("")}<button class="eq" data-k="=" style="grid-column:span 4">=</button></div>
+    <label class="note" style="display:flex;gap:6px;align-items:center"><input type="checkbox" id="calc-deg" ${calc.deg?"checked":""}> Trig in degrees</label>
+    ${calc.hist.length?`<div class="calc-hist">${calc.hist.slice(0,5).map(h=>`<span>${esc(h)}</span>`).join("")}</div>`:""}
+    <p class="note" style="margin:0">The real test has the Desmos graphing calculator built in. To practice graphing, open <a href="https://www.desmos.com/calculator" target="_blank" rel="noopener" style="color:var(--accent)">desmos.com/calculator</a> in another tab.</p>
+  </div></div>`;
+}
+function bindCalc(){
+  const inp=$("#calc-in");if(!inp) return;
+  $("#calc-close").onclick=()=>{ui.calc=false;render();};
+  $("#calc-deg").onchange=e=>{calc.deg=e.target.checked;};
+  inp.oninput=()=>{calc.expr=inp.value;};
+  inp.onkeydown=e=>{if(e.key==="Enter"){e.preventDefault();doCalc();}};
+  document.querySelectorAll("[data-k]").forEach(b=>b.onclick=()=>{
+    const k=b.dataset.k;
+    if(k==="=") return doCalc();
+    if(k==="C"){calc.expr="";calc.out="";}
+    else if(k==="⌫") calc.expr=calc.expr.slice(0,-1);
+    else calc.expr+=k;
+    inp.value=calc.expr;$("#calc-out").textContent=calc.out;inp.focus();
+  });
+}
+function doCalc(){
+  try{
+    const v=evalExpr(calc.expr,calc.deg,calc.last);
+    const s=fmtNum(v);calc.out="= "+s;calc.last=v;calc.hist.unshift(calc.expr+" = "+s);
+  }catch(e){calc.out="Check the expression";}
+  const o=$("#calc-out");if(o)o.textContent=calc.out;
+  const hEl=document.querySelector(".calc-hist");if(!hEl)render();else hEl.innerHTML=calc.hist.slice(0,5).map(h=>`<span>${esc(h)}</span>`).join("");
+}
+function fmtNum(v){if(!isFinite(v))throw 0;if(Number.isInteger(v))return String(v);return String(parseFloat(v.toPrecision(10)));}
+function evalExpr(src,deg,last){
+  const s=src.replace(/×/g,"*").replace(/÷/g,"/").replace(/−/g,"-").replace(/π/g,"pi").replace(/√/g,"sqrt").replace(/\s+/g,"").toLowerCase();
+  let i=0;
+  const peek=()=>s[i];
+  function num(){const m=/^(\d+\.?\d*|\.\d+)(e[+-]?\d+)?/.exec(s.slice(i));if(!m)throw 0;i+=m[0].length;return parseFloat(m[0]);}
+  function primary(){
+    const c=peek();
+    if(c==="("){i++;const v=expr();if(peek()!==")")throw 0;i++;return v;}
+    if(/[\d.]/.test(c)) return num();
+    const m=/^[a-z]+/.exec(s.slice(i));
+    if(m){
+      const w=m[0];i+=w.length;
+      if(w==="pi") return Math.PI;
+      if(w==="e") return Math.E;
+      if(w==="ans") return last||0;
+      const fns={sqrt:Math.sqrt,abs:Math.abs,ln:Math.log,log:Math.log10,
+        sin:x=>Math.sin(deg?x*Math.PI/180:x),cos:x=>Math.cos(deg?x*Math.PI/180:x),tan:x=>Math.tan(deg?x*Math.PI/180:x)};
+      if(!fns[w]||peek()!=="(")throw 0;
+      i++;const v=expr();if(peek()!==")")throw 0;i++;return fns[w](v);
+    }
+    throw 0;
+  }
+  function power(){let b=primary();if(peek()==="^"){i++;const e=unary();return Math.pow(b,e);}return b;}
+  function unary(){if(peek()==="-"){i++;return -unary();}if(peek()==="+"){i++;return unary();}return power();}
+  function term(){
+    let v=unary();
+    for(;;){
+      const c=peek();
+      if(c==="*"){i++;v*=unary();}
+      else if(c==="/"){i++;v/=unary();}
+      else if(c==="("||(c&&/[a-z]/.test(c))){v*=unary();} // implicit multiply: 2(3), 2pi
+      else break;
+    }
+    return v;
+  }
+  function expr(){let v=term();for(;;){const c=peek();if(c==="+"){i++;v+=term();}else if(c==="-"){i++;v-=term();}else break;}return v;}
+  if(!s) throw 0;
+  const v=expr(); if(i!==s.length) throw 0; return v;
+}
+
+function refPanel(){
+  return `<div class="floating ref" role="dialog" aria-label="Reference sheet"><header>Reference<button class="btn small" id="ref-close">Close</button></header><div class="inner">
+  <dl>
+   <dt>Circle</dt><dd>A = πr², C = 2πr</dd>
+   <dt>Rectangle</dt><dd>A = ℓw</dd>
+   <dt>Triangle</dt><dd>A = ½bh</dd>
+   <dt>Pythagorean</dt><dd>c² = a² + b²</dd>
+   <dt>30°-60°-90°</dt><dd>sides x, x√3, 2x</dd>
+   <dt>45°-45°-90°</dt><dd>sides s, s, s√2</dd>
+   <dt>Box</dt><dd>V = ℓwh</dd>
+   <dt>Cylinder</dt><dd>V = πr²h</dd>
+   <dt>Sphere</dt><dd>V = (4/3)πr³</dd>
+   <dt>Cone</dt><dd>V = (1/3)πr²h</dd>
+   <dt>Pyramid</dt><dd>V = (1/3)ℓwh</dd>
+  </dl>
+  <p class="note" style="margin:0">The number of degrees of arc in a circle is 360. The number of radians of arc in a circle is 2π. The sum of the measures in degrees of the angles of a triangle is 180.</p>
+  </div></div>`;
+}
+
+/* ---------- Boot ---------- */
+function snapshot(){return {run,calc};}
+async function start(data){
+  await loadBank();
+  const saved=(data&&data.run)||LS.get(K_RUN,null);
+  if(saved&&saved.bankSource===BANK_SOURCE&&saved.phase){run=saved;}
+  if(data&&data.calc)calc=data.calc;
+  // If a timed module expired while the page was closed, submit it now.
+  if(run&&run.phase==="test"&&run.timed){const ms=modState(curModKey());if(ms.endAt&&ms.endAt<Date.now()){submitModule();return;}}
+  render();
+}
+window.claude?.hot?.snapshot?.(snapshot);
+window.claude?.hot?.ready ? window.claude.hot.ready(start) : start(window.claude?.hot?.data ?? {});
+})();
+</script>
+
+</body></html>
