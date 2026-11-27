@@ -1,0 +1,186 @@
+{
+ "title": "Original Digital SAT Practice Test 1",
+ "version": "1.0-draft",
+ "created": "2026-11-27",
+ "source_note": "All questions are original practice items written to match the published digital SAT structure. None are copied from College Board materials.",
+ "sections": [
+  {
+   "id": "rw",
+   "name": "Reading and Writing",
+   "modules": [
+    "rw-m1",
+    "rw-m2-easy",
+    "rw-m2-hard"
+   ],
+   "time_minutes_per_module": 32,
+   "questions_per_module": 27
+  },
+  {
+   "id": "math",
+   "name": "Math",
+   "modules": [
+    "math-m1",
+    "math-m2-easy",
+    "math-m2-hard"
+   ],
+   "time_minutes_per_module": 35,
+   "questions_per_module": 22,
+   "calculator_allowed": true
+  }
+ ],
+ "break_minutes_between_sections": 10,
+ "routing": {
+  "rule": "After module 1 of a section, route to m2-hard if the student answered at least 60% of module 1 correctly; otherwise route to m2-easy.",
+  "threshold_fraction_correct": 0.6,
+  "review_note": "College Board does not publish its routing cutoff; 60% is an estimate."
+ },
+ "pretest_note": "The real test includes a few unscored pretest questions in each module. In this set every question counts.",
+ "modules": [
+  {
+   "file": "rw-m1.json",
+   "section": "rw",
+   "module": "m1",
+   "time_minutes": 32,
+   "question_count": 27,
+   "domain_counts": {
+    "Craft and Structure": 8,
+    "Information and Ideas": 7,
+    "Standard English Conventions": 7,
+    "Expression of Ideas": 5
+   },
+   "difficulty_counts": {
+    "easy": 7,
+    "medium": 12,
+    "hard": 8
+   },
+   "spr_count": 0,
+   "answer_letter_counts": {
+    "A": 7,
+    "B": 7,
+    "C": 7,
+    "D": 6
+   }
+  },
+  {
+   "file": "rw-m2-easy.json",
+   "section": "rw",
+   "module": "m2-easy",
+   "time_minutes": 32,
+   "question_count": 27,
+   "domain_counts": {
+    "Craft and Structure": 8,
+    "Information and Ideas": 7,
+    "Standard English Conventions": 7,
+    "Expression of Ideas": 5
+   },
+   "difficulty_counts": {
+    "easy": 16,
+    "medium": 11
+   },
+   "spr_count": 0,
+   "answer_letter_counts": {
+    "A": 7,
+    "B": 7,
+    "C": 7,
+    "D": 6
+   }
+  },
+  {
+   "file": "rw-m2-hard.json",
+   "section": "rw",
+   "module": "m2-hard",
+   "time_minutes": 32,
+   "question_count": 27,
+   "domain_counts": {
+    "Craft and Structure": 8,
+    "Information and Ideas": 7,
+    "Standard English Conventions": 7,
+    "Expression of Ideas": 5
+   },
+   "difficulty_counts": {
+    "medium": 3,
+    "hard": 24
+   },
+   "spr_count": 0,
+   "answer_letter_counts": {
+    "A": 7,
+    "B": 7,
+    "C": 7,
+    "D": 6
+   }
+  },
+  {
+   "file": "math-m1.json",
+   "section": "math",
+   "module": "m1",
+   "time_minutes": 35,
+   "question_count": 22,
+   "domain_counts": {
+    "Algebra": 7,
+    "Problem-Solving and Data Analysis": 4,
+    "Geometry and Trigonometry": 4,
+    "Advanced Math": 7
+   },
+   "difficulty_counts": {
+    "easy": 6,
+    "medium": 11,
+    "hard": 5
+   },
+   "spr_count": 6,
+   "answer_letter_counts": {
+    "A": 4,
+    "B": 3,
+    "C": 4,
+    "D": 5
+   }
+  },
+  {
+   "file": "math-m2-easy.json",
+   "section": "math",
+   "module": "m2-easy",
+   "time_minutes": 35,
+   "question_count": 22,
+   "domain_counts": {
+    "Algebra": 7,
+    "Problem-Solving and Data Analysis": 5,
+    "Geometry and Trigonometry": 4,
+    "Advanced Math": 6
+   },
+   "difficulty_counts": {
+    "easy": 9,
+    "medium": 13
+   },
+   "spr_count": 6,
+   "answer_letter_counts": {
+    "A": 4,
+    "B": 3,
+    "C": 5,
+    "D": 4
+   }
+  },
+  {
+   "file": "math-m2-hard.json",
+   "section": "math",
+   "module": "m2-hard",
+   "time_minutes": 35,
+   "question_count": 22,
+   "domain_counts": {
+    "Algebra": 6,
+    "Problem-Solving and Data Analysis": 5,
+    "Advanced Math": 7,
+    "Geometry and Trigonometry": 4
+   },
+   "difficulty_counts": {
+    "medium": 7,
+    "hard": 15
+   },
+   "spr_count": 6,
+   "answer_letter_counts": {
+    "A": 4,
+    "B": 4,
+    "C": 4,
+    "D": 4
+   }
+  }
+ ]
+}

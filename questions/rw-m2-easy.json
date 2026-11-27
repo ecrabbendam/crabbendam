@@ -1,0 +1,921 @@
+{
+ "section": "rw",
+ "module": "m2-easy",
+ "time_minutes": 32,
+ "questions": [
+  {
+   "id": "rw-m2-easy-01",
+   "number": 1,
+   "domain": "Craft and Structure",
+   "skill": "Words in Context",
+   "difficulty": "easy",
+   "type": "mcq",
+   "passage": "The new bus route has been ______ by commuters: within its first month, ridership was nearly 40 percent higher than the city had projected.",
+   "table": null,
+   "stem": "Which choice completes the text with the most logical and precise word or phrase?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "ignored"
+    },
+    {
+     "id": "B",
+     "text": "delayed"
+    },
+    {
+     "id": "C",
+     "text": "embraced"
+    },
+    {
+     "id": "D",
+     "text": "redesigned"
+    }
+   ],
+   "answer": "C",
+   "explanation": "Ridership far above projections shows that commuters welcomed the route, so “embraced” fits. “Ignored” is the opposite, and nothing suggests the route was delayed or redesigned by commuters.",
+   "review_note": null
+  },
+  {
+   "id": "rw-m2-easy-02",
+   "number": 2,
+   "domain": "Craft and Structure",
+   "skill": "Words in Context",
+   "difficulty": "easy",
+   "type": "mcq",
+   "passage": "Unlike her earlier paintings, which used only shades of gray, Mara Lin's recent work is ______, filled with bright oranges, deep blues, and vivid greens.",
+   "table": null,
+   "stem": "Which choice completes the text with the most logical and precise word or phrase?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "vibrant"
+    },
+    {
+     "id": "B",
+     "text": "muted"
+    },
+    {
+     "id": "C",
+     "text": "miniature"
+    },
+    {
+     "id": "D",
+     "text": "incomplete"
+    }
+   ],
+   "answer": "A",
+   "explanation": "“Unlike” sets up a contrast with gray paintings, and the bright colors show that the new work is lively and colorful: “vibrant.” “Muted” would describe the gray work, and size or completeness is not discussed.",
+   "review_note": null
+  },
+  {
+   "id": "rw-m2-easy-03",
+   "number": 3,
+   "domain": "Craft and Structure",
+   "skill": "Words in Context",
+   "difficulty": "easy",
+   "type": "mcq",
+   "passage": "Volunteers at the wildlife center must be ______ when handling injured owls, moving slowly and speaking softly so that the birds do not become frightened.",
+   "table": null,
+   "stem": "Which choice completes the text with the most logical and precise word or phrase?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "gentle"
+    },
+    {
+     "id": "B",
+     "text": "forceful"
+    },
+    {
+     "id": "C",
+     "text": "hasty"
+    },
+    {
+     "id": "D",
+     "text": "indifferent"
+    }
+   ],
+   "answer": "A",
+   "explanation": "Moving slowly and speaking softly describe gentle handling. “Forceful” and “hasty” are the opposite, and “indifferent” (not caring) does not fit volunteers taking such care.",
+   "review_note": null
+  },
+  {
+   "id": "rw-m2-easy-04",
+   "number": 4,
+   "domain": "Craft and Structure",
+   "skill": "Words in Context",
+   "difficulty": "medium",
+   "type": "mcq",
+   "passage": "Before agreeing to invest, the board asked an independent firm to review the company's finances. The firm's report concluded that the company was financially sound, with little debt and steady profits.",
+   "table": null,
+   "stem": "As used in the text, what does the word “sound” most nearly mean?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "stable"
+    },
+    {
+     "id": "B",
+     "text": "noisy"
+    },
+    {
+     "id": "C",
+     "text": "deep"
+    },
+    {
+     "id": "D",
+     "text": "asleep"
+    }
+   ],
+   "answer": "A",
+   "explanation": "Little debt and steady profits describe a company in good, stable condition. The other choices are meanings of “sound” in other contexts (a noise, “sound asleep”) that do not apply to finances.",
+   "review_note": null
+  },
+  {
+   "id": "rw-m2-easy-05",
+   "number": 5,
+   "domain": "Craft and Structure",
+   "skill": "Words in Context",
+   "difficulty": "medium",
+   "type": "mcq",
+   "passage": "Early critics ______ the novel as a simple adventure story, but later readers recognized its sharp commentary on the politics of its time.",
+   "table": null,
+   "stem": "Which choice completes the text with the most logical and precise word or phrase?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "published"
+    },
+    {
+     "id": "B",
+     "text": "dismissed"
+    },
+    {
+     "id": "C",
+     "text": "imitated"
+    },
+    {
+     "id": "D",
+     "text": "rewrote"
+    }
+   ],
+   "answer": "B",
+   "explanation": "“But” contrasts the early critics with later readers who saw the book's depth, so the early critics must have treated it as unimportant: they “dismissed” it. Critics do not publish, imitate, or rewrite the novels they review.",
+   "review_note": null
+  },
+  {
+   "id": "rw-m2-easy-06",
+   "number": 6,
+   "domain": "Craft and Structure",
+   "skill": "Text Structure and Purpose",
+   "difficulty": "easy",
+   "type": "mcq",
+   "passage": "Every December, the city of Lyon, France, holds the Festival of Lights. For four nights, artists project colorful light displays onto buildings throughout the city, and many residents place candles in their windows. The candle tradition dates back to 1852, when residents lit their windows to celebrate the unveiling of a statue overlooking the city.",
+   "table": null,
+   "stem": "Which choice best states the main purpose of the text?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "To argue that the Festival of Lights should last longer than four nights"
+    },
+    {
+     "id": "B",
+     "text": "To describe a festival and explain how one of its traditions began"
+    },
+    {
+     "id": "C",
+     "text": "To compare Lyon's Festival of Lights with festivals in other cities"
+    },
+    {
+     "id": "D",
+     "text": "To explain how artists project light displays onto buildings"
+    }
+   ],
+   "answer": "B",
+   "explanation": "The text describes the festival's events and then explains the 1852 origin of the candle tradition. It makes no argument, mentions no other cities, and does not explain projection technology.",
+   "review_note": null
+  },
+  {
+   "id": "rw-m2-easy-07",
+   "number": 7,
+   "domain": "Craft and Structure",
+   "skill": "Text Structure and Purpose",
+   "difficulty": "medium",
+   "type": "mcq",
+   "passage": "Sea otters often float on their backs while eating, using their chests as tables for clams and sea urchins. Some otters even carry a favorite rock, which they use to crack open hard shells. Researchers have observed individual otters keeping the same rock for weeks, tucking it into a loose pouch of skin under one arm between meals.",
+   "table": null,
+   "stem": "Which choice best describes the function of the second sentence in the overall structure of the text?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "It challenges the claim made in the first sentence."
+    },
+    {
+     "id": "B",
+     "text": "It explains why sea otters float on their backs while eating."
+    },
+    {
+     "id": "C",
+     "text": "It introduces a tool-using behavior that the final sentence describes in more detail."
+    },
+    {
+     "id": "D",
+     "text": "It summarizes research findings that were presented earlier in the text."
+    }
+   ],
+   "answer": "C",
+   "explanation": "The second sentence introduces the otters' use of a rock as a tool, and the last sentence adds detail about how they keep that rock. It does not contradict the first sentence, explain floating, or summarize earlier findings.",
+   "review_note": null
+  },
+  {
+   "id": "rw-m2-easy-08",
+   "number": 8,
+   "domain": "Craft and Structure",
+   "skill": "Cross-Text Connections",
+   "difficulty": "medium",
+   "type": "mcq",
+   "passage": "Text 1\nMany nutrition guides recommend eating breakfast every day. They point to studies showing that people who regularly skip breakfast tend to weigh more than people who eat it.\n\nText 2\nIn a controlled trial, researchers randomly assigned adults to either eat breakfast or skip it for 16 weeks. At the end of the trial, the two groups showed no meaningful difference in weight change. The researchers note that earlier studies only observed people's existing habits, so they could not rule out that breakfast skippers differed in other ways, such as in their sleep or exercise routines.",
+   "table": null,
+   "stem": "Based on the texts, how would the researchers in Text 2 most likely respond to the studies mentioned in Text 1?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "They would argue that the link between skipping breakfast and higher weight may be explained by other habits rather than by breakfast itself."
+    },
+    {
+     "id": "B",
+     "text": "They would agree that skipping breakfast causes people to gain weight."
+    },
+    {
+     "id": "C",
+     "text": "They would argue that breakfast should be the largest meal of the day."
+    },
+    {
+     "id": "D",
+     "text": "They would claim that people who skip breakfast actually weigh less than people who eat it."
+    }
+   ],
+   "answer": "A",
+   "explanation": "The researchers found no weight difference when breakfast was assigned randomly, and they say observational studies could not rule out other differences between groups. So they would attribute the link to other habits. They did not find that skipping causes weight gain or loss, and they say nothing about meal size.",
+   "review_note": null
+  },
+  {
+   "id": "rw-m2-easy-09",
+   "number": 9,
+   "domain": "Information and Ideas",
+   "skill": "Central Ideas and Details",
+   "difficulty": "easy",
+   "type": "mcq",
+   "passage": "Honeybees perform a “waggle dance” to tell other bees in the hive where to find food. The angle of the dance shows the direction of the food relative to the Sun, and the length of each waggle shows how far away the food is.",
+   "table": null,
+   "stem": "Which choice best states the main idea of the text?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "Honeybees can find food only when the Sun is visible."
+    },
+    {
+     "id": "B",
+     "text": "Honeybees use a dance to communicate the location of food to other bees."
+    },
+    {
+     "id": "C",
+     "text": "Honeybees prefer food sources that are close to the hive."
+    },
+    {
+     "id": "D",
+     "text": "Honeybees dance to warn other bees about danger."
+    }
+   ],
+   "answer": "B",
+   "explanation": "The whole text explains how the dance shows the direction and distance of food. It does not say bees need the Sun to find food, prefer nearby food, or dance to warn of danger.",
+   "review_note": null
+  },
+  {
+   "id": "rw-m2-easy-10",
+   "number": 10,
+   "domain": "Information and Ideas",
+   "skill": "Central Ideas and Details",
+   "difficulty": "easy",
+   "type": "mcq",
+   "passage": "Every Saturday, Grandpa Teo opened his repair shop at seven, though customers rarely came before ten. He spent those first hours oiling hinges, sorting screws into labeled jars, and humming songs from his youth. “A shop should be ready,” he told me once, “even when nobody is watching.”",
+   "table": null,
+   "stem": "Based on the text, what is true about Grandpa Teo?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "He wishes that more customers would arrive early in the morning."
+    },
+    {
+     "id": "B",
+     "text": "He is planning to close his shop in the near future."
+    },
+    {
+     "id": "C",
+     "text": "He finds the work of sorting screws tiresome."
+    },
+    {
+     "id": "D",
+     "text": "He takes pride in keeping his shop prepared whether or not customers are present."
+    }
+   ],
+   "answer": "D",
+   "explanation": "Teo arrives early to prepare the shop and says a shop should be ready “even when nobody is watching.” The text gives no sign that he wants earlier customers, plans to close, or dislikes his tasks (he hums while working).",
+   "review_note": null
+  },
+  {
+   "id": "rw-m2-easy-11",
+   "number": 11,
+   "domain": "Information and Ideas",
+   "skill": "Command of Evidence (Textual)",
+   "difficulty": "easy",
+   "type": "mcq",
+   "passage": "In the short story “The Long Way Home,” the narrator describes her younger brother, Sam, as someone who is easily distracted.",
+   "table": null,
+   "stem": "Which quotation from the story most effectively illustrates the claim?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "“Sam always finished his homework before dinner, without anyone reminding him.”"
+    },
+    {
+     "id": "B",
+     "text": "“Halfway through telling me about his day, Sam stopped to watch a beetle cross the sidewalk and never finished the story.”"
+    },
+    {
+     "id": "C",
+     "text": "“At eleven, Sam was already the tallest boy in his class.”"
+    },
+    {
+     "id": "D",
+     "text": "“Sam spoke quietly, as if every word cost him something.”"
+    }
+   ],
+   "answer": "B",
+   "explanation": "Only the first quotation shows Sam losing track of what he was doing because something else caught his attention. Finishing homework without reminders suggests focus, and height and speaking style are unrelated to distraction.",
+   "review_note": null
+  },
+  {
+   "id": "rw-m2-easy-12",
+   "number": 12,
+   "domain": "Information and Ideas",
+   "skill": "Command of Evidence (Quantitative)",
+   "difficulty": "easy",
+   "type": "mcq",
+   "passage": "A student is studying weather patterns in the town of Millbrook and claims that July was the wettest month in the table.",
+   "table": {
+    "title": "Average Monthly Rainfall in Millbrook (inches)",
+    "headers": [
+     "Month",
+     "Rainfall"
+    ],
+    "rows": [
+     [
+      "April",
+      "3.1"
+     ],
+     [
+      "May",
+      "3.8"
+     ],
+     [
+      "June",
+      "4.2"
+     ],
+     [
+      "July",
+      "5.0"
+     ],
+     [
+      "August",
+      "4.6"
+     ]
+    ]
+   },
+   "stem": "Which choice best uses data from the table to support the student's claim?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "April had an average of 3.1 inches of rainfall, the least of any month in the table."
+    },
+    {
+     "id": "B",
+     "text": "June had more average rainfall than May did."
+    },
+    {
+     "id": "C",
+     "text": "August had an average of 4.6 inches of rainfall."
+    },
+    {
+     "id": "D",
+     "text": "July had an average of 5.0 inches of rainfall, more than any other month in the table."
+    }
+   ],
+   "answer": "D",
+   "explanation": "To show July was wettest, July's rainfall must be compared with the others. Only the first choice does this. The others are accurate but say nothing about July.",
+   "review_note": null
+  },
+  {
+   "id": "rw-m2-easy-13",
+   "number": 13,
+   "domain": "Information and Ideas",
+   "skill": "Command of Evidence (Quantitative)",
+   "difficulty": "medium",
+   "type": "mcq",
+   "passage": "A student surveyed ninth and twelfth graders at her school about where they prefer to study. She concludes that twelfth graders are more likely than ninth graders to prefer studying in the library.",
+   "table": {
+    "title": "Preferred Study Location (percent of students)",
+    "headers": [
+     "Grade",
+     "Library",
+     "Home",
+     "Coffee shop"
+    ],
+    "rows": [
+     [
+      "9th grade",
+      "20%",
+      "65%",
+      "15%"
+     ],
+     [
+      "12th grade",
+      "35%",
+      "45%",
+      "20%"
+     ]
+    ]
+   },
+   "stem": "Which choice best describes data from the table that support the student's conclusion?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "35% of twelfth graders preferred the library, compared with 20% of ninth graders."
+    },
+    {
+     "id": "B",
+     "text": "Home was the most popular study location for both grades."
+    },
+    {
+     "id": "C",
+     "text": "20% of twelfth graders preferred a coffee shop."
+    },
+    {
+     "id": "D",
+     "text": "65% of ninth graders preferred studying at home."
+    }
+   ],
+   "answer": "A",
+   "explanation": "The conclusion compares the two grades on the library. Only the first choice gives the library percentages for both grades (35% vs. 20%). The other choices are accurate but concern other locations.",
+   "review_note": null
+  },
+  {
+   "id": "rw-m2-easy-14",
+   "number": 14,
+   "domain": "Information and Ideas",
+   "skill": "Inferences",
+   "difficulty": "easy",
+   "type": "mcq",
+   "passage": "In a greenhouse experiment, tomato plants produced much more fruit when bumblebees were released inside than when no bees were present. In the greenhouse without bees, many of the plants' flowers fell off without ever forming fruit. These results suggest that ______",
+   "table": null,
+   "stem": "Which choice most logically completes the text?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "tomato plants grow taller when no bees are present."
+    },
+    {
+     "id": "B",
+     "text": "bumblebees damage the flowers of tomato plants."
+    },
+    {
+     "id": "C",
+     "text": "greenhouses are unsuitable for growing tomatoes."
+    },
+    {
+     "id": "D",
+     "text": "bumblebees help tomato flowers develop into fruit."
+    }
+   ],
+   "answer": "D",
+   "explanation": "With bees, plants made more fruit; without bees, flowers fell off without fruiting. So bees help flowers become fruit. Plant height is never mentioned, the bees did not cause damage, and tomatoes grew fruit in the greenhouse with bees.",
+   "review_note": null
+  },
+  {
+   "id": "rw-m2-easy-15",
+   "number": 15,
+   "domain": "Information and Ideas",
+   "skill": "Inferences",
+   "difficulty": "medium",
+   "type": "mcq",
+   "passage": "A public library tracked how often its books were borrowed. Books displayed on tables near the entrance were borrowed about three times as often as identical copies shelved in the main stacks. When the library placed different titles on the entrance tables each month, those newly displayed titles quickly became the most borrowed. These findings suggest that ______",
+   "table": null,
+   "stem": "Which choice most logically completes the text?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "the books placed near the entrance were better written than other books."
+    },
+    {
+     "id": "B",
+     "text": "changing the displayed titles each month reduced the library's total borrowing."
+    },
+    {
+     "id": "C",
+     "text": "most library visitors prefer older books to newly published ones."
+    },
+    {
+     "id": "D",
+     "text": "where a book is placed in the library strongly affects how often it is borrowed."
+    }
+   ],
+   "answer": "D",
+   "explanation": "Identical copies were borrowed more near the entrance, and whatever titles were moved there became popular, so placement drives borrowing. The same books did differently in different places, so quality is not the explanation, and the text gives no data on total borrowing or book age.",
+   "review_note": null
+  },
+  {
+   "id": "rw-m2-easy-16",
+   "number": 16,
+   "domain": "Standard English Conventions",
+   "skill": "Boundaries",
+   "difficulty": "easy",
+   "type": "mcq",
+   "passage": "The city's oldest ______ opened in 1858, still welcomes thousands of shoppers every weekend.",
+   "table": null,
+   "stem": "Which choice completes the text so that it conforms to the conventions of Standard English?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "market which"
+    },
+    {
+     "id": "B",
+     "text": "market; which"
+    },
+    {
+     "id": "C",
+     "text": "market, which"
+    },
+    {
+     "id": "D",
+     "text": "market. Which"
+    }
+   ],
+   "answer": "C",
+   "explanation": "“Which opened in 1858” adds extra information about the market and is closed by the comma after “1858,” so it must also begin with a comma. A semicolon or period would cut the subject “market” off from its verb “welcomes.”",
+   "review_note": null
+  },
+  {
+   "id": "rw-m2-easy-17",
+   "number": 17,
+   "domain": "Standard English Conventions",
+   "skill": "Boundaries",
+   "difficulty": "easy",
+   "type": "mcq",
+   "passage": "Maya Angelou published her first autobiography, I Know Why the Caged Bird Sings, in ______ became one of the most widely read memoirs in American literature.",
+   "table": null,
+   "stem": "Which choice completes the text so that it conforms to the conventions of Standard English?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "1969 and, it"
+    },
+    {
+     "id": "B",
+     "text": "1969 it"
+    },
+    {
+     "id": "C",
+     "text": "1969, and it"
+    },
+    {
+     "id": "D",
+     "text": "1969, it"
+    }
+   ],
+   "answer": "C",
+   "explanation": "Two complete sentences joined by “and” need a comma before “and.” No punctuation creates a run-on, a comma alone creates a comma splice, and a comma after “and” is misplaced.",
+   "review_note": null
+  },
+  {
+   "id": "rw-m2-easy-18",
+   "number": 18,
+   "domain": "Standard English Conventions",
+   "skill": "Boundaries",
+   "difficulty": "medium",
+   "type": "mcq",
+   "passage": "To prepare for the hike, Dev packed a water ______ a flashlight, and a printed map of the trail.",
+   "table": null,
+   "stem": "Which choice completes the text so that it conforms to the conventions of Standard English?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "bottle; a first-aid kit,"
+    },
+    {
+     "id": "B",
+     "text": "bottle, a first-aid kit,"
+    },
+    {
+     "id": "C",
+     "text": "bottle a first-aid kit,"
+    },
+    {
+     "id": "D",
+     "text": "bottle, a first-aid kit;"
+    }
+   ],
+   "answer": "B",
+   "explanation": "This is a simple list of four items, so the items are separated by commas. Semicolons are used in lists only when the items themselves contain commas, and leaving out a comma runs two items together.",
+   "review_note": null
+  },
+  {
+   "id": "rw-m2-easy-19",
+   "number": 19,
+   "domain": "Standard English Conventions",
+   "skill": "Boundaries",
+   "difficulty": "medium",
+   "type": "mcq",
+   "passage": "The chef's philosophy can be summed up in a single ______ fresh ingredients and let them speak for themselves.",
+   "table": null,
+   "stem": "Which choice completes the text so that it conforms to the conventions of Standard English?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "sentence, use"
+    },
+    {
+     "id": "B",
+     "text": "sentence use"
+    },
+    {
+     "id": "C",
+     "text": "sentence, which is use"
+    },
+    {
+     "id": "D",
+     "text": "sentence: use"
+    }
+   ],
+   "answer": "D",
+   "explanation": "The second part spells out the “single sentence,” and a colon after a complete clause introduces exactly that kind of explanation. A comma creates a comma splice, no punctuation is a run-on, and “which is use” is ungrammatical.",
+   "review_note": null
+  },
+  {
+   "id": "rw-m2-easy-20",
+   "number": 20,
+   "domain": "Standard English Conventions",
+   "skill": "Form, Structure, and Sense",
+   "difficulty": "easy",
+   "type": "mcq",
+   "passage": "Each of the three bridges in the park has ______ own history, which is described on a small sign near the entrance.",
+   "table": null,
+   "stem": "Which choice completes the text so that it conforms to the conventions of Standard English?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "their"
+    },
+    {
+     "id": "B",
+     "text": "its"
+    },
+    {
+     "id": "C",
+     "text": "it's"
+    },
+    {
+     "id": "D",
+     "text": "they're"
+    }
+   ],
+   "answer": "B",
+   "explanation": "The pronoun refers to “each,” which is singular, and shows possession, so “its” is correct. “Their” is plural, and “it's” and “they're” are contractions (it is, they are).",
+   "review_note": null
+  },
+  {
+   "id": "rw-m2-easy-21",
+   "number": 21,
+   "domain": "Standard English Conventions",
+   "skill": "Form, Structure, and Sense",
+   "difficulty": "easy",
+   "type": "mcq",
+   "passage": "Hundreds of ______ nests, built from mud and saliva, cling to the cliffs high above the river.",
+   "table": null,
+   "stem": "Which choice completes the text so that it conforms to the conventions of Standard English?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "swallow's"
+    },
+    {
+     "id": "B",
+     "text": "swallows"
+    },
+    {
+     "id": "C",
+     "text": "swallows's"
+    },
+    {
+     "id": "D",
+     "text": "swallows'"
+    }
+   ],
+   "answer": "D",
+   "explanation": "The nests belong to many swallows, so the plural possessive “swallows'” is needed. “Swallow's” refers to a single bird, “swallows” shows no possession, and “swallows's” is not a standard form.",
+   "review_note": null
+  },
+  {
+   "id": "rw-m2-easy-22",
+   "number": 22,
+   "domain": "Standard English Conventions",
+   "skill": "Form, Structure, and Sense",
+   "difficulty": "medium",
+   "type": "mcq",
+   "passage": "In 1928, the scientist Alexander Fleming returned from a vacation and ______ that mold had killed the bacteria in one of his culture dishes.",
+   "table": null,
+   "stem": "Which choice completes the text so that it conforms to the conventions of Standard English?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "notices"
+    },
+    {
+     "id": "B",
+     "text": "will notice"
+    },
+    {
+     "id": "C",
+     "text": "noticed"
+    },
+    {
+     "id": "D",
+     "text": "has noticed"
+    }
+   ],
+   "answer": "C",
+   "explanation": "The sentence describes a past event (1928) and the other verb, “returned,” is in the past tense, so “noticed” keeps the tenses consistent.",
+   "review_note": null
+  },
+  {
+   "id": "rw-m2-easy-23",
+   "number": 23,
+   "domain": "Expression of Ideas",
+   "skill": "Transitions",
+   "difficulty": "easy",
+   "type": "mcq",
+   "passage": "Cheetahs are the fastest land animals, reaching speeds of about 100 kilometers per hour. ______ they can keep up that speed only for short bursts, usually less than 30 seconds.",
+   "table": null,
+   "stem": "Which choice completes the text with the most logical transition?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "However,"
+    },
+    {
+     "id": "B",
+     "text": "For example,"
+    },
+    {
+     "id": "C",
+     "text": "Similarly,"
+    },
+    {
+     "id": "D",
+     "text": "Therefore,"
+    }
+   ],
+   "answer": "A",
+   "explanation": "The second sentence limits the impressive fact in the first, so a contrast is needed: “However.” The second sentence is not an example, a similar point, or a result of the first.",
+   "review_note": null
+  },
+  {
+   "id": "rw-m2-easy-24",
+   "number": 24,
+   "domain": "Expression of Ideas",
+   "skill": "Transitions",
+   "difficulty": "medium",
+   "type": "mcq",
+   "passage": "The town council wanted to reduce traffic on Main Street. ______ it added a protected bike lane and extended the hours of the downtown shuttle bus.",
+   "table": null,
+   "stem": "Which choice completes the text with the most logical transition?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "Nevertheless,"
+    },
+    {
+     "id": "B",
+     "text": "In contrast,"
+    },
+    {
+     "id": "C",
+     "text": "To that end,"
+    },
+    {
+     "id": "D",
+     "text": "Even so,"
+    }
+   ],
+   "answer": "C",
+   "explanation": "The bike lane and shuttle hours are steps taken to reach the goal named in the first sentence, so “To that end” (in order to achieve that) fits. The other choices signal contrast.",
+   "review_note": null
+  },
+  {
+   "id": "rw-m2-easy-25",
+   "number": 25,
+   "domain": "Expression of Ideas",
+   "skill": "Rhetorical Synthesis",
+   "difficulty": "easy",
+   "type": "mcq",
+   "passage": "While researching a topic, a student has taken the following notes:\n• Frida Kahlo was a Mexican painter.\n• She was born in 1907.\n• She is best known for her self-portraits.\n• About 55 of her roughly 140 paintings are self-portraits.\n• Her work often draws on Mexican folk art.",
+   "table": null,
+   "stem": "The student wants to identify what Frida Kahlo is best known for. Which choice most effectively uses relevant information from the notes to accomplish this goal?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "Frida Kahlo was born in 1907."
+    },
+    {
+     "id": "B",
+     "text": "Frida Kahlo's work often draws on Mexican folk art."
+    },
+    {
+     "id": "C",
+     "text": "Mexican painter Frida Kahlo is best known for her self-portraits."
+    },
+    {
+     "id": "D",
+     "text": "Frida Kahlo was a painter from Mexico."
+    }
+   ],
+   "answer": "C",
+   "explanation": "Only the first choice states what Kahlo is best known for. The others give her birth year, an influence, or her nationality.",
+   "review_note": null
+  },
+  {
+   "id": "rw-m2-easy-26",
+   "number": 26,
+   "domain": "Expression of Ideas",
+   "skill": "Rhetorical Synthesis",
+   "difficulty": "easy",
+   "type": "mcq",
+   "passage": "While researching a topic, a student has taken the following notes:\n• The Nile and the Amazon are the two longest rivers in the world.\n• The Nile is about 6,650 kilometers long.\n• The Amazon is about 6,400 kilometers long.\n• The Amazon carries more water than any other river in the world.",
+   "table": null,
+   "stem": "The student wants to contrast the Nile and the Amazon. Which choice most effectively uses relevant information from the notes to accomplish this goal?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "While the Nile is slightly longer than the Amazon, the Amazon carries more water than any other river."
+    },
+    {
+     "id": "B",
+     "text": "The Nile is about 6,650 kilometers long."
+    },
+    {
+     "id": "C",
+     "text": "The Amazon is about 6,400 kilometers long."
+    },
+    {
+     "id": "D",
+     "text": "The Nile and the Amazon are the two longest rivers in the world."
+    }
+   ],
+   "answer": "A",
+   "explanation": "A contrast needs to show a difference between the two rivers. The first choice shows that each river leads in a different way. The second and third mention only one river, and the last shows a similarity.",
+   "review_note": null
+  },
+  {
+   "id": "rw-m2-easy-27",
+   "number": 27,
+   "domain": "Expression of Ideas",
+   "skill": "Rhetorical Synthesis",
+   "difficulty": "medium",
+   "type": "mcq",
+   "passage": "While researching a topic, a student has taken the following notes:\n• A team of university researchers studied the sleep habits of 2,000 teenagers.\n• Participants recorded how many hours they slept each night for one month.\n• At the end of the month, they took a memory test.\n• Participants who slept at least eight hours a night scored higher on the test than those who slept less.",
+   "table": null,
+   "stem": "The student wants to present the study's main finding. Which choice most effectively uses relevant information from the notes to accomplish this goal?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "University researchers studied the sleep habits of 2,000 teenagers."
+    },
+    {
+     "id": "B",
+     "text": "In a study of 2,000 teenagers, those who slept at least eight hours a night scored higher on a memory test than those who slept less."
+    },
+    {
+     "id": "C",
+     "text": "Participants in a sleep study recorded their hours of sleep each night for one month."
+    },
+    {
+     "id": "D",
+     "text": "At the end of a month-long study, 2,000 teenagers took a memory test."
+    }
+   ],
+   "answer": "B",
+   "explanation": "The main finding is the link between sleep and memory scores, which only the first choice states. The others describe who was studied or how, not what was found.",
+   "review_note": "The study in these notes is invented for practice."
+  }
+ ]
+}

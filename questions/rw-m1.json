@@ -1,0 +1,924 @@
+{
+ "section": "rw",
+ "module": "m1",
+ "time_minutes": 32,
+ "questions": [
+  {
+   "id": "rw-m1-01",
+   "number": 1,
+   "domain": "Craft and Structure",
+   "skill": "Words in Context",
+   "difficulty": "easy",
+   "type": "mcq",
+   "passage": "Marine biologist Ana Ortiz has found that some coral species can ______ brief periods of unusually warm water, regaining their normal color within weeks once temperatures return to normal.",
+   "table": null,
+   "stem": "Which choice completes the text with the most logical and precise word or phrase?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "predict"
+    },
+    {
+     "id": "B",
+     "text": "withstand"
+    },
+    {
+     "id": "C",
+     "text": "produce"
+    },
+    {
+     "id": "D",
+     "text": "avoid"
+    }
+   ],
+   "answer": "B",
+   "explanation": "The corals survive the warm periods and then recover, so “withstand” (endure without being destroyed) fits. Corals do not “predict” or “produce” warm water, and they cannot “avoid” it, since the text says they recover afterward, which means they experienced it.",
+   "review_note": null
+  },
+  {
+   "id": "rw-m1-02",
+   "number": 2,
+   "domain": "Craft and Structure",
+   "skill": "Words in Context",
+   "difficulty": "medium",
+   "type": "mcq",
+   "passage": "In her 2019 novel, the author ______ the conventions of the detective story: the crime is solved in the first chapter, and the remaining three hundred pages follow the detective's struggle to decide whether to report what she has learned.",
+   "table": null,
+   "stem": "Which choice completes the text with the most logical and precise word or phrase?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "upends"
+    },
+    {
+     "id": "B",
+     "text": "restores"
+    },
+    {
+     "id": "C",
+     "text": "imitates"
+    },
+    {
+     "id": "D",
+     "text": "catalogs"
+    }
+   ],
+   "answer": "A",
+   "explanation": "Detective stories normally save the solution for the end. Solving the crime in chapter one turns that convention upside down, so “upends” fits. “Restores” and “imitates” suggest following the convention, and “catalogs” (lists) does not describe what the novel does.",
+   "review_note": null
+  },
+  {
+   "id": "rw-m1-03",
+   "number": 3,
+   "domain": "Craft and Structure",
+   "skill": "Words in Context",
+   "difficulty": "medium",
+   "type": "mcq",
+   "passage": "Mr. Hale received the news without a word. His face, usually so quick to brighten at the smallest joke, remained grave throughout supper, and the children, sensing the change, ate in silence.",
+   "table": null,
+   "stem": "As used in the text, what does the word “grave” most nearly mean?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "heavy"
+    },
+    {
+     "id": "B",
+     "text": "serious"
+    },
+    {
+     "id": "C",
+     "text": "buried"
+    },
+    {
+     "id": "D",
+     "text": "carved"
+    }
+   ],
+   "answer": "B",
+   "explanation": "Mr. Hale's face did not brighten, and the children sensed a change and went quiet, so “grave” means serious or solemn. The other choices are meanings of “grave” (or related words) that do not describe a facial expression.",
+   "review_note": null
+  },
+  {
+   "id": "rw-m1-04",
+   "number": 4,
+   "domain": "Craft and Structure",
+   "skill": "Words in Context",
+   "difficulty": "hard",
+   "type": "mcq",
+   "passage": "Critics have long described the composer's late works as ______, yet a new recording reveals passages of startling simplicity that complicate this view: several movements consist of little more than a single melody repeated over one sustained note.",
+   "table": null,
+   "stem": "Which choice completes the text with the most logical and precise word or phrase?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "derivative"
+    },
+    {
+     "id": "B",
+     "text": "sparse"
+    },
+    {
+     "id": "C",
+     "text": "unfinished"
+    },
+    {
+     "id": "D",
+     "text": "labyrinthine"
+    }
+   ],
+   "answer": "D",
+   "explanation": "The word “yet” signals that the simple passages contradict the critics' view, so the critics must have seen the works as complicated. “Labyrinthine” (intricate, maze-like) fits. “Sparse” is the opposite of what is needed. Nothing in the text concerns whether the works copy others (“derivative”) or are incomplete (“unfinished”).",
+   "review_note": null
+  },
+  {
+   "id": "rw-m1-05",
+   "number": 5,
+   "domain": "Craft and Structure",
+   "skill": "Words in Context",
+   "difficulty": "medium",
+   "type": "mcq",
+   "passage": "Because the town's records from the 1890s are ______, historians must piece together its early economy from scattered letters, receipts, and newspaper advertisements.",
+   "table": null,
+   "stem": "Which choice completes the text with the most logical and precise word or phrase?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "exhaustive"
+    },
+    {
+     "id": "B",
+     "text": "fragmentary"
+    },
+    {
+     "id": "C",
+     "text": "recent"
+    },
+    {
+     "id": "D",
+     "text": "disputed"
+    }
+   ],
+   "answer": "B",
+   "explanation": "Historians must rely on scattered sources because the records are incomplete, so “fragmentary” fits. “Exhaustive” is the opposite, “recent” contradicts “1890s,” and “disputed” does not explain why historians need other sources.",
+   "review_note": null
+  },
+  {
+   "id": "rw-m1-06",
+   "number": 6,
+   "domain": "Craft and Structure",
+   "skill": "Text Structure and Purpose",
+   "difficulty": "medium",
+   "type": "mcq",
+   "passage": "Many people assume that bees find flowers mainly by sight, using color and shape. Researchers studying bumblebees, however, have shown that the insects can also detect the weak electric fields surrounding flowers. When a bee visits a flower, the flower's electric field changes briefly, and other bees appear to sense this change and skip recently visited flowers, which are likely to hold less nectar.",
+   "table": null,
+   "stem": "Which choice best describes the function of the first sentence in the overall structure of the text?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "It introduces a hypothesis that the researchers set out to disprove."
+    },
+    {
+     "id": "B",
+     "text": "It presents a common belief that the rest of the text adds to with additional findings."
+    },
+    {
+     "id": "C",
+     "text": "It summarizes the main results of the bumblebee study."
+    },
+    {
+     "id": "D",
+     "text": "It describes the method the researchers used to study bees."
+    }
+   ],
+   "answer": "B",
+   "explanation": "The first sentence states what “many people assume.” The rest of the text, introduced by “however,” shows that bees also use electric fields, adding to that view rather than disproving it. The first sentence does not describe the researchers' goal, results, or methods.",
+   "review_note": null
+  },
+  {
+   "id": "rw-m1-07",
+   "number": 7,
+   "domain": "Craft and Structure",
+   "skill": "Text Structure and Purpose",
+   "difficulty": "hard",
+   "type": "mcq",
+   "passage": "In designing a new public library, architect Lena Moritz faced a problem: the only available site sat beside a busy highway, yet the library needed quiet reading rooms. Surrounding the rooms with thick concrete walls would have blocked the noise but also made the building dark, so Moritz set that idea aside. Instead, she placed the book stacks along the highway side of the building, where the shelves absorb much of the traffic noise, and set the reading rooms behind them around a sunlit courtyard.",
+   "table": null,
+   "stem": "Which choice best describes the overall structure of the text?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "It describes a building, criticizes one of its features, and then proposes an improvement."
+    },
+    {
+     "id": "B",
+     "text": "It compares two architects' approaches to the same problem and explains which was more successful."
+    },
+    {
+     "id": "C",
+     "text": "It identifies a design challenge, mentions a solution that was rejected, and then explains the approach that was used."
+    },
+    {
+     "id": "D",
+     "text": "It presents a common view about library design and then offers evidence that contradicts it."
+    }
+   ],
+   "answer": "C",
+   "explanation": "The text states a problem (noise beside a highway), a rejected solution (thick walls that would make it dark), and the solution Moritz used (stacks as a sound buffer). Only one architect appears, nothing is criticized, and no common view is challenged.",
+   "review_note": null
+  },
+  {
+   "id": "rw-m1-08",
+   "number": 8,
+   "domain": "Craft and Structure",
+   "skill": "Cross-Text Connections",
+   "difficulty": "hard",
+   "type": "mcq",
+   "passage": "Text 1\nSome economists argue that remote work reduces innovation. They point out that spontaneous conversations among coworkers, such as chats in a hallway or at lunch, often spark new ideas, and these conversations become rare when employees work from home.\n\nText 2\nEconomist Rafael Soto tracked software teams for two years after they switched to remote work. Soto found that unplanned conversations did decline sharply. However, the teams began scheduling short, frequent video calls, and the number of new product ideas each team proposed per month did not fall.",
+   "table": null,
+   "stem": "Based on the texts, how would Soto (Text 2) most likely respond to the economists in Text 1?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "He would argue that spontaneous conversations actually increase when employees work from home."
+    },
+    {
+     "id": "B",
+     "text": "He would claim that spontaneous conversations have never been an important source of new ideas."
+    },
+    {
+     "id": "C",
+     "text": "He would agree that remote work reduces innovation but argue that the decline is smaller than they suggest."
+    },
+    {
+     "id": "D",
+     "text": "He would agree that spontaneous conversations decrease with remote work but question whether this necessarily reduces the generation of new ideas."
+    }
+   ],
+   "answer": "D",
+   "explanation": "Soto found that unplanned conversations did decline (agreeing with Text 1) but that idea generation did not fall (challenging Text 1's conclusion). He found no increase in conversations, made no claim that they never matter, and found no decline in innovation at all.",
+   "review_note": null
+  },
+  {
+   "id": "rw-m1-09",
+   "number": 9,
+   "domain": "Information and Ideas",
+   "skill": "Central Ideas and Details",
+   "difficulty": "easy",
+   "type": "mcq",
+   "passage": "Researchers studying birds in several European cities found that great tits living near loud roads sing at a higher pitch than great tits living in quieter parks. Low-pitched sounds are easily drowned out by the rumble of traffic, so higher-pitched songs are more likely to be heard by other birds.",
+   "table": null,
+   "stem": "Which choice best states the main idea of the text?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "Great tits prefer to live in quiet parks rather than near loud roads."
+    },
+    {
+     "id": "B",
+     "text": "Traffic noise in European cities has grown louder over time."
+    },
+    {
+     "id": "C",
+     "text": "Some birds in noisy urban areas sing at a higher pitch, apparently so that their songs can be heard over traffic."
+    },
+    {
+     "id": "D",
+     "text": "Birds that sing at a low pitch are more successful at attracting mates."
+    }
+   ],
+   "answer": "C",
+   "explanation": "The text reports that great tits near loud roads sing higher and explains that higher songs carry better over low traffic noise. It says nothing about the birds' preferences, changes in noise over time, or mating success.",
+   "review_note": null
+  },
+  {
+   "id": "rw-m1-10",
+   "number": 10,
+   "domain": "Information and Ideas",
+   "skill": "Central Ideas and Details",
+   "difficulty": "medium",
+   "type": "mcq",
+   "passage": "Inés had rehearsed the speech for weeks, reciting it to the mirror, to her cat, and to the empty kitchen at midnight. But when she stepped onto the stage and saw the rows of faces, the words she had memorized seemed to belong to someone else. She set her note cards down, found her grandmother in the third row, and began to talk simply about the summer the two of them had spent repairing an old wooden boat.",
+   "table": null,
+   "stem": "Which choice best states the main idea of the text?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "Inés regrets that she did not practice her speech more often before the event."
+    },
+    {
+     "id": "B",
+     "text": "Inés's grandmother helps her remember the words of the speech she memorized."
+    },
+    {
+     "id": "C",
+     "text": "When her prepared speech no longer feels like her own, Inés sets it aside and speaks from personal experience."
+    },
+    {
+     "id": "D",
+     "text": "Inés decides not to speak at all after she sees the size of the audience."
+    }
+   ],
+   "answer": "C",
+   "explanation": "Inés did practice a lot, so she has no reason for regret. Her memorized words “seemed to belong to someone else,” so she puts down the cards and talks about her summer with her grandmother. Her grandmother does not prompt the memorized words, and Inés does speak.",
+   "review_note": null
+  },
+  {
+   "id": "rw-m1-11",
+   "number": 11,
+   "domain": "Information and Ideas",
+   "skill": "Command of Evidence (Textual)",
+   "difficulty": "medium",
+   "type": "mcq",
+   "passage": "Biologist Yuki Tanaka hypothesizes that a species of desert beetle collects drinking water from fog: on foggy mornings, the beetle tilts its body so that droplets form on its back and roll down toward its mouth.",
+   "table": null,
+   "stem": "Which finding, if true, would most directly support Tanaka's hypothesis?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "On foggy mornings, the beetles stand with their backs angled into the wind, and the water content of their bodies rises during that time."
+    },
+    {
+     "id": "B",
+     "text": "The beetles are found in large numbers in parts of the desert where fog never occurs."
+    },
+    {
+     "id": "C",
+     "text": "The beetles are much less active on foggy mornings than on clear mornings."
+    },
+    {
+     "id": "D",
+     "text": "The color of the beetles' shells closely matches the color of the surrounding sand."
+    }
+   ],
+   "answer": "A",
+   "explanation": "The hypothesis has two parts: the beetles position their bodies in fog, and they gain water this way. Only the first choice shows both the posture and a rise in water content. Beetles thriving where there is no fog, or being inactive in fog, would weaken the hypothesis, and shell color is irrelevant.",
+   "review_note": null
+  },
+  {
+   "id": "rw-m1-12",
+   "number": 12,
+   "domain": "Information and Ideas",
+   "skill": "Command of Evidence (Quantitative)",
+   "difficulty": "easy",
+   "type": "mcq",
+   "passage": "A student is writing a report on recycling. The student claims that between 2015 and 2020, Corwin's recycling rate increased more than the rate of any other town shown in the table.",
+   "table": {
+    "title": "Recycling Rates in Four Towns",
+    "headers": [
+     "Town",
+     "2015",
+     "2020"
+    ],
+    "rows": [
+     [
+      "Avon",
+      "22%",
+      "35%"
+     ],
+     [
+      "Bexley",
+      "30%",
+      "31%"
+     ],
+     [
+      "Corwin",
+      "18%",
+      "40%"
+     ],
+     [
+      "Dale",
+      "27%",
+      "26%"
+     ]
+    ]
+   },
+   "stem": "Which choice best uses data from the table to support the student's claim?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "Corwin's rate rose from 18% to 40%, an increase of 22 percentage points, while no other town's rate rose by more than 13 points."
+    },
+    {
+     "id": "B",
+     "text": "In 2015, Corwin had the lowest recycling rate of the four towns."
+    },
+    {
+     "id": "C",
+     "text": "In 2015, Bexley had the highest recycling rate of the four towns."
+    },
+    {
+     "id": "D",
+     "text": "Dale's recycling rate decreased slightly between 2015 and 2020."
+    }
+   ],
+   "answer": "A",
+   "explanation": "The claim is about which town's rate increased most. Corwin rose 22 points (18% to 40%), compared with 13 for Avon, 1 for Bexley, and −1 for Dale. The other choices are accurate but do not compare increases.",
+   "review_note": null
+  },
+  {
+   "id": "rw-m1-13",
+   "number": 13,
+   "domain": "Information and Ideas",
+   "skill": "Command of Evidence (Quantitative)",
+   "difficulty": "hard",
+   "type": "mcq",
+   "passage": "Researchers asked two age groups to memorize a list of 30 words under one of three conditions and then measured the percentage of words each group recalled. The researchers concluded that music with lyrics disrupts memorization for both age groups, but that the effect of instrumental music depends on the listener's age.",
+   "table": {
+    "title": "Percentage of Words Recalled",
+    "headers": [
+     "Condition",
+     "Ages 14–17",
+     "Ages 18–25"
+    ],
+    "rows": [
+     [
+      "Silence",
+      "72%",
+      "74%"
+     ],
+     [
+      "Instrumental music",
+      "71%",
+      "63%"
+     ],
+     [
+      "Music with lyrics",
+      "55%",
+      "54%"
+     ]
+    ]
+   },
+   "stem": "Which choice best describes data from the table that support the second part of the researchers' conclusion?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "In both age groups, participants recalled the fewest words while listening to music with lyrics."
+    },
+    {
+     "id": "B",
+     "text": "Participants aged 18–25 recalled slightly more words in silence (74%) than participants aged 14–17 did (72%)."
+    },
+    {
+     "id": "C",
+     "text": "Participants aged 14–17 recalled nearly as many words with instrumental music (71%) as in silence (72%), whereas participants aged 18–25 recalled noticeably fewer with instrumental music (63%) than in silence (74%)."
+    },
+    {
+     "id": "D",
+     "text": "In both age groups, participants recalled more words with instrumental music than with music with lyrics."
+    }
+   ],
+   "answer": "C",
+   "explanation": "The second part of the conclusion is that instrumental music's effect differs by age. Only the first choice compares instrumental music with silence for each group and shows a difference (1 point vs. 11 points). The second choice supports the first part of the conclusion, and the others do not address how instrumental music's effect varies with age.",
+   "review_note": null
+  },
+  {
+   "id": "rw-m1-14",
+   "number": 14,
+   "domain": "Information and Ideas",
+   "skill": "Inferences",
+   "difficulty": "medium",
+   "type": "mcq",
+   "passage": "Archaeologists excavating a 4,000-year-old settlement found that grinding stones from the site's earliest layers carry residue only from wild grasses, not from cultivated grains. Pollen samples tell a similar story: the lower layers contain no pollen from cultivated grain species, while the upper, more recent layers contain a great deal. These findings suggest that ______",
+   "table": null,
+   "stem": "Which choice most logically completes the text?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "the settlement's inhabitants never ate wild grasses."
+    },
+    {
+     "id": "B",
+     "text": "grinding stones at the settlement were used only for processing cultivated grains."
+    },
+    {
+     "id": "C",
+     "text": "the settlement's inhabitants began cultivating grain at some point after the settlement was first occupied."
+    },
+    {
+     "id": "D",
+     "text": "the settlement was abandoned before grain cultivation reached the region."
+    }
+   ],
+   "answer": "C",
+   "explanation": "Early layers show only wild grasses, and later layers show cultivated grain pollen, so cultivation began after the settlement was founded. The residue shows that people did process wild grasses, and the upper layers show cultivated grain was present, ruling out the other choices.",
+   "review_note": null
+  },
+  {
+   "id": "rw-m1-15",
+   "number": 15,
+   "domain": "Information and Ideas",
+   "skill": "Inferences",
+   "difficulty": "hard",
+   "type": "mcq",
+   "passage": "Mantis shrimp have between 12 and 16 types of light-sensing cells in their eyes, while humans have only 3, so researchers long assumed that mantis shrimp could tell similar colors apart far more precisely than humans can. In one experiment, however, mantis shrimp trained to choose a particular color could not reliably distinguish it from colors whose wavelengths differed by less than about 25 nanometers, differences that humans detect easily. This result suggests that ______",
+   "table": null,
+   "stem": "Which choice most logically completes the text?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "having more types of light-sensing cells does not necessarily allow an animal to distinguish between similar colors more precisely."
+    },
+    {
+     "id": "B",
+     "text": "mantis shrimp are unable to perceive differences in color."
+    },
+    {
+     "id": "C",
+     "text": "humans have more types of light-sensing cells than researchers previously believed."
+    },
+    {
+     "id": "D",
+     "text": "mantis shrimp distinguish closely related colors more precisely than humans do."
+    }
+   ],
+   "answer": "A",
+   "explanation": "Despite having many more cell types, mantis shrimp did worse than humans at telling similar colors apart, which undercuts the assumption that more cell types means finer discrimination. The shrimp could tell colors apart when the difference was large, so they do perceive color, and the text says nothing new about human eyes.",
+   "review_note": null
+  },
+  {
+   "id": "rw-m1-16",
+   "number": 16,
+   "domain": "Standard English Conventions",
+   "skill": "Boundaries",
+   "difficulty": "easy",
+   "type": "mcq",
+   "passage": "In 1960, oceanographer Jacques Piccard and naval officer Don Walsh descended nearly 11 kilometers to the bottom of the Challenger ______ deepest known point in Earth's oceans.",
+   "table": null,
+   "stem": "Which choice completes the text so that it conforms to the conventions of Standard English?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "Deep, the"
+    },
+    {
+     "id": "B",
+     "text": "Deep; the"
+    },
+    {
+     "id": "C",
+     "text": "Deep. The"
+    },
+    {
+     "id": "D",
+     "text": "Deep the"
+    }
+   ],
+   "answer": "A",
+   "explanation": "“The deepest known point in Earth's oceans” is a phrase that renames the Challenger Deep, so it should be set off with a comma. A semicolon or period would leave that phrase as a fragment, and no punctuation runs the two together.",
+   "review_note": null
+  },
+  {
+   "id": "rw-m1-17",
+   "number": 17,
+   "domain": "Standard English Conventions",
+   "skill": "Boundaries",
+   "difficulty": "medium",
+   "type": "mcq",
+   "passage": "Some species of bamboo can grow nearly a meter in a single ______ remarkable speed has made the plant a favorite subject for time-lapse photographers.",
+   "table": null,
+   "stem": "Which choice completes the text so that it conforms to the conventions of Standard English?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "day, this"
+    },
+    {
+     "id": "B",
+     "text": "day this"
+    },
+    {
+     "id": "C",
+     "text": "day: and this"
+    },
+    {
+     "id": "D",
+     "text": "day; this"
+    }
+   ],
+   "answer": "D",
+   "explanation": "Both parts are complete sentences, so they can be joined with a semicolon. A comma alone creates a comma splice, no punctuation creates a run-on, and “: and” is not a standard way to join two clauses.",
+   "review_note": null
+  },
+  {
+   "id": "rw-m1-18",
+   "number": 18,
+   "domain": "Standard English Conventions",
+   "skill": "Boundaries",
+   "difficulty": "medium",
+   "type": "mcq",
+   "passage": "Many astronomers in the 1500s believed that comets were weather events in Earth's upper atmosphere. Tycho Brahe's careful measurements of the comet of 1577, ______ showed that it was far more distant than the Moon.",
+   "table": null,
+   "stem": "Which choice completes the text so that it conforms to the conventions of Standard English?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "however;"
+    },
+    {
+     "id": "B",
+     "text": "however,"
+    },
+    {
+     "id": "C",
+     "text": "however"
+    },
+    {
+     "id": "D",
+     "text": "however."
+    }
+   ],
+   "answer": "B",
+   "explanation": "“However” interrupts the sentence between the subject (“measurements”) and the verb (“showed”), so it must be set off by a pair of commas. The comma before it is already there, so a comma is needed after it. A semicolon or period would split the subject from its verb.",
+   "review_note": null
+  },
+  {
+   "id": "rw-m1-19",
+   "number": 19,
+   "domain": "Standard English Conventions",
+   "skill": "Boundaries",
+   "difficulty": "hard",
+   "type": "mcq",
+   "passage": "The novelist's first ______ slim collection of stories set in her hometown—sold fewer than five hundred copies, yet it is now taught in universities across the country.",
+   "table": null,
+   "stem": "Which choice completes the text so that it conforms to the conventions of Standard English?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "book, a"
+    },
+    {
+     "id": "B",
+     "text": "book; a"
+    },
+    {
+     "id": "C",
+     "text": "book—a"
+    },
+    {
+     "id": "D",
+     "text": "book a"
+    }
+   ],
+   "answer": "C",
+   "explanation": "The phrase “a slim collection of stories set in her hometown” interrupts the sentence and ends with a dash, so it must begin with a dash too. Punctuation around an interrupting phrase must match on both sides.",
+   "review_note": null
+  },
+  {
+   "id": "rw-m1-20",
+   "number": 20,
+   "domain": "Standard English Conventions",
+   "skill": "Form, Structure, and Sense",
+   "difficulty": "easy",
+   "type": "mcq",
+   "passage": "The collection of letters written by the poet's younger sister ______ new light on the poet's childhood in rural Ohio.",
+   "table": null,
+   "stem": "Which choice completes the text so that it conforms to the conventions of Standard English?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "shed"
+    },
+    {
+     "id": "B",
+     "text": "are shedding"
+    },
+    {
+     "id": "C",
+     "text": "sheds"
+    },
+    {
+     "id": "D",
+     "text": "have shed"
+    }
+   ],
+   "answer": "C",
+   "explanation": "The subject is “collection,” which is singular (the letters are part of a phrase describing it), so the singular verb “sheds” is needed. The other choices are plural verb forms.",
+   "review_note": null
+  },
+  {
+   "id": "rw-m1-21",
+   "number": 21,
+   "domain": "Standard English Conventions",
+   "skill": "Form, Structure, and Sense",
+   "difficulty": "medium",
+   "type": "mcq",
+   "passage": "By the time the Golden Gate Bridge opened to the public in 1937, workers ______ on it for more than four years.",
+   "table": null,
+   "stem": "Which choice completes the text so that it conforms to the conventions of Standard English?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "will have worked"
+    },
+    {
+     "id": "B",
+     "text": "are working"
+    },
+    {
+     "id": "C",
+     "text": "work"
+    },
+    {
+     "id": "D",
+     "text": "had been working"
+    }
+   ],
+   "answer": "D",
+   "explanation": "The work happened over a period that ended at a past moment (the opening in 1937), so the past perfect progressive “had been working” is correct. The other tenses do not place the action before a point in the past.",
+   "review_note": null
+  },
+  {
+   "id": "rw-m1-22",
+   "number": 22,
+   "domain": "Standard English Conventions",
+   "skill": "Form, Structure, and Sense",
+   "difficulty": "hard",
+   "type": "mcq",
+   "passage": "Having studied the migration of monarch butterflies for more than a decade, ______ that changes in the availability of milkweed affect how far the insects travel each fall.",
+   "table": null,
+   "stem": "Which choice completes the text so that it conforms to the conventions of Standard English?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "entomologist Rosa Medina concluded"
+    },
+    {
+     "id": "B",
+     "text": "entomologist Rosa Medina's conclusion was"
+    },
+    {
+     "id": "C",
+     "text": "the conclusion of entomologist Rosa Medina was"
+    },
+    {
+     "id": "D",
+     "text": "it was concluded by entomologist Rosa Medina"
+    }
+   ],
+   "answer": "A",
+   "explanation": "The opening phrase “Having studied…” must describe the noun that immediately follows it. Medina did the studying, so she must come right after the comma. The other choices make “conclusion” or “it” the thing that studied the butterflies.",
+   "review_note": null
+  },
+  {
+   "id": "rw-m1-23",
+   "number": 23,
+   "domain": "Expression of Ideas",
+   "skill": "Transitions",
+   "difficulty": "easy",
+   "type": "mcq",
+   "passage": "Octopuses can change the color of their skin in a fraction of a second. ______ some species can also change the texture of their skin, raising small bumps that mimic the surface of nearby rocks or coral.",
+   "table": null,
+   "stem": "Which choice completes the text with the most logical transition?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "Moreover,"
+    },
+    {
+     "id": "B",
+     "text": "However,"
+    },
+    {
+     "id": "C",
+     "text": "Therefore,"
+    },
+    {
+     "id": "D",
+     "text": "For instance,"
+    }
+   ],
+   "answer": "A",
+   "explanation": "The second sentence adds another ability (texture) to the first (color), so “Moreover” fits. Nothing contrasts, nothing is a result of the first sentence, and texture is not an example of color change.",
+   "review_note": null
+  },
+  {
+   "id": "rw-m1-24",
+   "number": 24,
+   "domain": "Expression of Ideas",
+   "skill": "Transitions",
+   "difficulty": "medium",
+   "type": "mcq",
+   "passage": "For centuries, scientists assumed that the deep ocean floor was nearly lifeless, since sunlight cannot reach it. ______ the 1977 discovery of hydrothermal vents near the Galápagos Islands revealed entire communities of organisms thriving in total darkness, powered by chemicals rather than light.",
+   "table": null,
+   "stem": "Which choice completes the text with the most logical transition?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "Similarly,"
+    },
+    {
+     "id": "B",
+     "text": "In other words,"
+    },
+    {
+     "id": "C",
+     "text": "As a result,"
+    },
+    {
+     "id": "D",
+     "text": "However,"
+    }
+   ],
+   "answer": "D",
+   "explanation": "The discovery of thriving communities contradicts the old assumption that the deep floor was lifeless, so a contrasting transition, “However,” is needed. The other choices signal similarity, restatement, or cause and effect.",
+   "review_note": null
+  },
+  {
+   "id": "rw-m1-25",
+   "number": 25,
+   "domain": "Expression of Ideas",
+   "skill": "Rhetorical Synthesis",
+   "difficulty": "easy",
+   "type": "mcq",
+   "passage": "While researching a topic, a student has taken the following notes:\n• The Pacific Crest Trail (PCT) is a long-distance hiking trail in the western United States.\n• It is about 2,650 miles long.\n• It runs from the US–Mexico border to the US–Canada border.\n• It passes through California, Oregon, and Washington.\n• The Appalachian Trail, in the eastern United States, is about 2,190 miles long.",
+   "table": null,
+   "stem": "The student wants to emphasize the length of the Pacific Crest Trail compared with the Appalachian Trail. Which choice most effectively uses relevant information from the notes to accomplish this goal?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "The Pacific Crest Trail passes through three states: California, Oregon, and Washington."
+    },
+    {
+     "id": "B",
+     "text": "At about 2,650 miles, the Pacific Crest Trail is roughly 460 miles longer than the 2,190-mile Appalachian Trail."
+    },
+    {
+     "id": "C",
+     "text": "The Pacific Crest Trail runs all the way from the US–Mexico border to the US–Canada border."
+    },
+    {
+     "id": "D",
+     "text": "The Appalachian Trail is a long-distance hiking trail in the eastern United States."
+    }
+   ],
+   "answer": "B",
+   "explanation": "Only the first choice gives both trails' lengths and compares them. The others mention one trail without any comparison of length.",
+   "review_note": null
+  },
+  {
+   "id": "rw-m1-26",
+   "number": 26,
+   "domain": "Expression of Ideas",
+   "skill": "Rhetorical Synthesis",
+   "difficulty": "medium",
+   "type": "mcq",
+   "passage": "While researching a topic, a student has taken the following notes:\n• Wangari Maathai was a Kenyan environmental activist.\n• In 1977, she founded the Green Belt Movement.\n• The movement organizes communities, especially women, to plant trees.\n• It has planted more than 51 million trees in Kenya.\n• In 2004, Maathai became the first African woman to win the Nobel Peace Prize.",
+   "table": null,
+   "stem": "The student wants to emphasize the scale of the Green Belt Movement's work. Which choice most effectively uses relevant information from the notes to accomplish this goal?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "Wangari Maathai, a Kenyan environmental activist, founded the Green Belt Movement in 1977."
+    },
+    {
+     "id": "B",
+     "text": "In 2004, Wangari Maathai became the first African woman to win the Nobel Peace Prize."
+    },
+    {
+     "id": "C",
+     "text": "The Green Belt Movement organizes communities, especially women, to plant trees."
+    },
+    {
+     "id": "D",
+     "text": "Since its founding in 1977, the Green Belt Movement has planted more than 51 million trees in Kenya."
+    }
+   ],
+   "answer": "D",
+   "explanation": "“Scale” refers to how large the work is. The figure of more than 51 million trees shows this directly. The other choices describe the founder, an award, or the method, not the size of the work.",
+   "review_note": null
+  },
+  {
+   "id": "rw-m1-27",
+   "number": 27,
+   "domain": "Expression of Ideas",
+   "skill": "Rhetorical Synthesis",
+   "difficulty": "hard",
+   "type": "mcq",
+   "passage": "While researching a topic, a student has taken the following notes:\n• Refracting telescopes gather light with a lens; reflecting telescopes use a mirror.\n• A lens can be supported only around its edges, so a very large lens sags under its own weight and distorts the image.\n• A mirror can be supported across its entire back surface, so it does not sag.\n• The largest refracting telescope ever used for research, at Yerkes Observatory, has a lens 40 inches across.\n• Several modern reflecting telescopes have mirrors more than 300 inches across.",
+   "table": null,
+   "stem": "The student wants to explain why the largest telescopes today are reflecting telescopes. Which choice most effectively uses relevant information from the notes to accomplish this goal?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "Refracting telescopes gather light with a lens, while reflecting telescopes gather light with a mirror."
+    },
+    {
+     "id": "B",
+     "text": "Because a mirror can be supported across its entire back while a lens can be held only at its edges and sags, reflecting telescopes can be built far larger, with mirrors more than 300 inches across."
+    },
+    {
+     "id": "C",
+     "text": "The largest refracting telescope used for research, at Yerkes Observatory, has a lens 40 inches across."
+    },
+    {
+     "id": "D",
+     "text": "Several modern reflecting telescopes have mirrors more than 300 inches across, far larger than the 40-inch lens at Yerkes Observatory."
+    }
+   ],
+   "answer": "B",
+   "explanation": "The goal is to explain why, so the sentence must give the reason: mirrors can be supported from behind and lenses sag. The last choice shows that reflectors are larger but does not say why. The other two give definitions or a single fact.",
+   "review_note": null
+  }
+ ]
+}

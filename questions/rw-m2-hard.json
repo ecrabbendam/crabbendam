@@ -1,0 +1,919 @@
+{
+ "section": "rw",
+ "module": "m2-hard",
+ "time_minutes": 32,
+ "questions": [
+  {
+   "id": "rw-m2-hard-01",
+   "number": 1,
+   "domain": "Craft and Structure",
+   "skill": "Words in Context",
+   "difficulty": "medium",
+   "type": "mcq",
+   "passage": "The senator's speech was notably ______: rather than repeating the attacks on her opponent that had marked her earlier campaign, she spoke of shared goals and praised several of his proposals.",
+   "table": null,
+   "stem": "Which choice completes the text with the most logical and precise word or phrase?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "combative"
+    },
+    {
+     "id": "B",
+     "text": "evasive"
+    },
+    {
+     "id": "C",
+     "text": "conciliatory"
+    },
+    {
+     "id": "D",
+     "text": "verbose"
+    }
+   ],
+   "answer": "C",
+   "explanation": "Dropping attacks and praising the opponent's ideas is an effort to make peace, so “conciliatory” fits. “Combative” is the opposite, and nothing suggests she avoided questions (“evasive”) or spoke too long (“verbose”).",
+   "review_note": null
+  },
+  {
+   "id": "rw-m2-hard-02",
+   "number": 2,
+   "domain": "Craft and Structure",
+   "skill": "Words in Context",
+   "difficulty": "hard",
+   "type": "mcq",
+   "passage": "Though the historian's account of the treaty negotiations is carefully researched, some reviewers find her conclusions ______, noting that she rarely acknowledges evidence that might complicate her interpretation.",
+   "table": null,
+   "stem": "Which choice completes the text with the most logical and precise word or phrase?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "exhaustive"
+    },
+    {
+     "id": "B",
+     "text": "tendentious"
+    },
+    {
+     "id": "C",
+     "text": "tentative"
+    },
+    {
+     "id": "D",
+     "text": "ambivalent"
+    }
+   ],
+   "answer": "B",
+   "explanation": "Ignoring evidence that complicates one's view makes an argument one-sided, which is what “tendentious” means. “Exhaustive” is praise, while “tentative” and “ambivalent” describe uncertainty, the opposite of a historian who pushes one interpretation.",
+   "review_note": null
+  },
+  {
+   "id": "rw-m2-hard-03",
+   "number": 3,
+   "domain": "Craft and Structure",
+   "skill": "Words in Context",
+   "difficulty": "medium",
+   "type": "mcq",
+   "passage": "The physician hoped that the new treatment would arrest the spread of the infection before it reached the patient's lungs.",
+   "table": null,
+   "stem": "As used in the text, what does the word “arrest” most nearly mean?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "capture"
+    },
+    {
+     "id": "B",
+     "text": "attract"
+    },
+    {
+     "id": "C",
+     "text": "notice"
+    },
+    {
+     "id": "D",
+     "text": "halt"
+    }
+   ],
+   "answer": "D",
+   "explanation": "The physician wants to stop the infection from spreading, so “arrest” means halt. “Capture” is the police sense of the word, and “attract” and “notice” do not describe what a treatment does to an infection.",
+   "review_note": null
+  },
+  {
+   "id": "rw-m2-hard-04",
+   "number": 4,
+   "domain": "Craft and Structure",
+   "skill": "Words in Context",
+   "difficulty": "hard",
+   "type": "mcq",
+   "passage": "Ecologist Priya Raman cautions that the recovery of the lake's fish populations, though encouraging, may prove ______: the reductions in fertilizer runoff that made the recovery possible are voluntary, and several nearby farms have already signaled that they may return to their former practices.",
+   "table": null,
+   "stem": "Which choice completes the text with the most logical and precise word or phrase?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "inevitable"
+    },
+    {
+     "id": "B",
+     "text": "unprecedented"
+    },
+    {
+     "id": "C",
+     "text": "exaggerated"
+    },
+    {
+     "id": "D",
+     "text": "ephemeral"
+    }
+   ],
+   "answer": "D",
+   "explanation": "Raman's reason is that the cause of the recovery may be reversed, which means the recovery may not last: “ephemeral.” “Exaggerated” is tempting, but she does not question whether the recovery is real, only whether it will continue.",
+   "review_note": null
+  },
+  {
+   "id": "rw-m2-hard-05",
+   "number": 5,
+   "domain": "Craft and Structure",
+   "skill": "Words in Context",
+   "difficulty": "hard",
+   "type": "mcq",
+   "passage": "The playwright's dialogue is famously ______: characters often say the opposite of what they mean, and audiences must pay close attention to pauses and gestures to grasp what is actually being communicated.",
+   "table": null,
+   "stem": "Which choice completes the text with the most logical and precise word or phrase?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "candid"
+    },
+    {
+     "id": "B",
+     "text": "prosaic"
+    },
+    {
+     "id": "C",
+     "text": "oblique"
+    },
+    {
+     "id": "D",
+     "text": "didactic"
+    }
+   ],
+   "answer": "C",
+   "explanation": "Meaning conveyed indirectly, through pauses and gestures rather than words, is “oblique.” “Candid” (frank) is the opposite, “prosaic” means dull or ordinary, and “didactic” means intended to teach.",
+   "review_note": null
+  },
+  {
+   "id": "rw-m2-hard-06",
+   "number": 6,
+   "domain": "Craft and Structure",
+   "skill": "Text Structure and Purpose",
+   "difficulty": "hard",
+   "type": "mcq",
+   "passage": "The house on Alder Street had stood empty for eleven years when the Okafors bought it. Neighbors who had walked past it every day without a glance began to slow down: first there was a ladder against the porch, then fresh paint on the shutters, then, one morning in May, a row of red tulips along the walk. By midsummer, people who had never spoken to one another were stopping at the gate to compare notes on what the new family had done.",
+   "table": null,
+   "stem": "Which choice best states the main purpose of the text?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "To explain why the house on Alder Street had been empty for so long"
+    },
+    {
+     "id": "B",
+     "text": "To describe the Okafors' reasons for choosing to buy the house"
+    },
+    {
+     "id": "C",
+     "text": "To show how the restoration of a neglected house draws the neighborhood's attention and brings neighbors together"
+    },
+    {
+     "id": "D",
+     "text": "To criticize the neighbors for having ignored the house for many years"
+    }
+   ],
+   "answer": "C",
+   "explanation": "The text traces the neighbors' growing interest as the house is repaired, ending with strangers talking to one another. It gives no reason for the vacancy or the purchase, and it describes the neighbors without judging them.",
+   "review_note": null
+  },
+  {
+   "id": "rw-m2-hard-07",
+   "number": 7,
+   "domain": "Craft and Structure",
+   "skill": "Text Structure and Purpose",
+   "difficulty": "hard",
+   "type": "mcq",
+   "passage": "Many plants respond to being eaten by producing chemicals that make their leaves less appetizing. For decades, researchers assumed that a plant could detect an attack only after an insect had begun to chew. A 2014 study of the small flowering plant Arabidopsis, however, found that plants exposed to a recording of the vibrations made by chewing caterpillars later produced more defensive chemicals when actually attacked than plants that had been kept in silence. The finding suggests that plants may, in a sense, “listen” for threats.",
+   "table": null,
+   "stem": "Which choice best describes the function of the second sentence in the overall structure of the text?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "It provides evidence that supports the conclusion in the final sentence."
+    },
+    {
+     "id": "B",
+     "text": "It explains the method that researchers used in the 2014 study."
+    },
+    {
+     "id": "C",
+     "text": "It presents a conclusion that the third sentence goes on to confirm."
+    },
+    {
+     "id": "D",
+     "text": "It describes a long-held assumption that the study discussed in the third sentence calls into question."
+    }
+   ],
+   "answer": "D",
+   "explanation": "The second sentence gives what researchers “assumed for decades,” and the third, starting with “however,” reports a study showing plants respond to vibrations before being chewed, challenging that assumption. The second sentence is not evidence, a method, or a conclusion the study confirms.",
+   "review_note": null
+  },
+  {
+   "id": "rw-m2-hard-08",
+   "number": 8,
+   "domain": "Craft and Structure",
+   "skill": "Cross-Text Connections",
+   "difficulty": "hard",
+   "type": "mcq",
+   "passage": "Text 1\nHistorians often celebrate the printing press as a source of new ideas in fifteenth-century Europe. But most books printed in the first fifty years after its arrival were religious texts and works by ancient Greek and Roman authors. The press's early effect, then, was mainly to spread existing ideas more quickly, not to generate new ones.\n\nText 2\nEven when early printers reproduced old texts, they changed how scholars worked. For the first time, scholars in different cities could consult identical copies of the same book. By comparing these copies with older handwritten manuscripts, scholars spotted errors that had crept in over centuries of hand copying, and their corrections produced new understandings of ancient works.",
+   "table": null,
+   "stem": "Based on the texts, how would the author of Text 2 most likely respond to the claim in Text 1 that the printing press's early effect was mainly to spread existing ideas?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "By denying that most early printed books were religious texts or ancient works"
+    },
+    {
+     "id": "B",
+     "text": "By arguing that the printing press spread more slowly through Europe than Text 1 suggests"
+    },
+    {
+     "id": "C",
+     "text": "By claiming that printed copies introduced more errors into ancient texts than hand copying did"
+    },
+    {
+     "id": "D",
+     "text": "By agreeing that early printers largely reproduced older works but arguing that this reproduction itself made new kinds of scholarship possible"
+    }
+   ],
+   "answer": "D",
+   "explanation": "Text 2 accepts that printers reproduced old texts (“Even when early printers reproduced old texts”) but argues that identical copies let scholars find errors and reach new understandings, which challenges the idea that printing only spread existing ideas. Text 2 says printing helped remove errors, not add them.",
+   "review_note": null
+  },
+  {
+   "id": "rw-m2-hard-09",
+   "number": 9,
+   "domain": "Information and Ideas",
+   "skill": "Central Ideas and Details",
+   "difficulty": "hard",
+   "type": "mcq",
+   "passage": "Margaret praised the garden at length: the symmetry of the hedges, the precision of the flower borders, the marble fountain that had been brought, she was told, all the way from Italy. Only on the drive home did she admit to her sister that she had found the whole place unbearable. “Not a single weed,” she said. “Not a single thing allowed to happen on its own.”",
+   "table": null,
+   "stem": "Which choice best states the main idea of the text?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "Although Margaret outwardly admires the garden, she privately dislikes it for being too tightly controlled."
+    },
+    {
+     "id": "B",
+     "text": "Margaret hopes to make her own garden as orderly as the one she visited."
+    },
+    {
+     "id": "C",
+     "text": "Margaret's sister disagrees with Margaret's opinion of the garden."
+    },
+    {
+     "id": "D",
+     "text": "Margaret is surprised to learn that the fountain came from Italy."
+    }
+   ],
+   "answer": "A",
+   "explanation": "Margaret praises the garden in public but tells her sister it was “unbearable” because nothing was “allowed to happen on its own.” She does not want a garden like it, her sister's view is never given, and the fountain's origin is a detail, not her focus.",
+   "review_note": null
+  },
+  {
+   "id": "rw-m2-hard-10",
+   "number": 10,
+   "domain": "Information and Ideas",
+   "skill": "Central Ideas and Details",
+   "difficulty": "hard",
+   "type": "mcq",
+   "passage": "Glaciologists have long used the thickness of the yearly layers in ice cores to estimate how much snow fell in the past: a thick layer, they reasoned, meant a snowy year. Recent fieldwork in Antarctica, however, shows that strong winds can strip snow from one area and pile it up in another, so a thick layer may record a shift in wind patterns rather than heavy snowfall. Researchers now check layer thickness against chemical markers that more directly reflect past precipitation.",
+   "table": null,
+   "stem": "Which choice best states the main idea of the text?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "Antarctica receives less snowfall today than it did in the past."
+    },
+    {
+     "id": "B",
+     "text": "Because wind can move snow around, the thickness of ice-core layers is not always a reliable measure of past snowfall, so researchers now rely on additional evidence."
+    },
+    {
+     "id": "C",
+     "text": "Chemical markers in ice cores have replaced the study of layer thickness entirely."
+    },
+    {
+     "id": "D",
+     "text": "Strong winds in Antarctica have made it impossible to collect ice cores there."
+    }
+   ],
+   "answer": "B",
+   "explanation": "The text explains that wind can make a layer thick without heavy snowfall, so researchers now cross-check thickness with chemical markers. It says nothing about changes in snowfall, and researchers “check” thickness against markers rather than abandoning it.",
+   "review_note": null
+  },
+  {
+   "id": "rw-m2-hard-11",
+   "number": 11,
+   "domain": "Information and Ideas",
+   "skill": "Command of Evidence (Textual)",
+   "difficulty": "hard",
+   "type": "mcq",
+   "passage": "A political scientist hypothesizes that when a county's local newspaper shuts down, voter turnout in that county's local elections declines because residents have less information about local candidates.",
+   "table": null,
+   "stem": "Which finding, if true, would most directly weaken the political scientist's hypothesis?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "Local newspapers were more likely to close in rural counties than in urban counties."
+    },
+    {
+     "id": "B",
+     "text": "In counties where the local newspaper closed, turnout in national elections did not change."
+    },
+    {
+     "id": "C",
+     "text": "In counties where the local newspaper closed, turnout in local elections changed by the same amount as in otherwise similar counties where the newspaper remained open."
+    },
+    {
+     "id": "D",
+     "text": "Residents of counties where the local newspaper closed reported reading fewer stories about local candidates."
+    }
+   ],
+   "answer": "C",
+   "explanation": "If turnout changed the same way whether or not the paper closed, the closure is not driving a decline, which undercuts the hypothesis. Rural-urban patterns are irrelevant, the hypothesis is only about local elections, and reading fewer local stories would support the proposed reason.",
+   "review_note": null
+  },
+  {
+   "id": "rw-m2-hard-12",
+   "number": 12,
+   "domain": "Information and Ideas",
+   "skill": "Command of Evidence (Quantitative)",
+   "difficulty": "hard",
+   "type": "mcq",
+   "passage": "A biologist compared the average number of eggs laid per nest (clutch size) by southern and northern populations of three songbird species. The biologist claims that clutch size tends to be larger in northern populations, though the size of that difference varies considerably from species to species.",
+   "table": {
+    "title": "Average Clutch Size (eggs per nest)",
+    "headers": [
+     "Species",
+     "Southern population",
+     "Northern population"
+    ],
+    "rows": [
+     [
+      "Species A",
+      "3.1",
+      "4.8"
+     ],
+     [
+      "Species B",
+      "2.9",
+      "3.2"
+     ],
+     [
+      "Species C",
+      "4.0",
+      "6.1"
+     ]
+    ]
+   },
+   "stem": "Which choice best describes data from the table that support the biologist's claim?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "Species C has the largest average clutch size in both its southern and northern populations."
+    },
+    {
+     "id": "B",
+     "text": "The northern population of Species A has a larger average clutch than the northern population of Species B."
+    },
+    {
+     "id": "C",
+     "text": "All three species have larger average clutches in their northern populations, but the difference ranges from 0.3 eggs for Species B to 2.1 eggs for Species C."
+    },
+    {
+     "id": "D",
+     "text": "In the southern populations, Species B has the smallest average clutch size."
+    }
+   ],
+   "answer": "C",
+   "explanation": "The claim has two parts: northern clutches are larger, and the difference varies by species. Only the first choice addresses both (differences of 1.7, 0.3, and 2.1 eggs). The other choices compare species with one another, not northern with southern populations.",
+   "review_note": null
+  },
+  {
+   "id": "rw-m2-hard-13",
+   "number": 13,
+   "domain": "Information and Ideas",
+   "skill": "Command of Evidence (Quantitative)",
+   "difficulty": "hard",
+   "type": "mcq",
+   "passage": "According to an energy analyst, Country Y's recent investment in solar power has been especially effective. Between 2015 and 2023, ______",
+   "table": {
+    "title": "Share of Electricity Generated from Solar Power",
+    "headers": [
+     "Year",
+     "Country X",
+     "Country Y"
+    ],
+    "rows": [
+     [
+      "2015",
+      "4%",
+      "1%"
+     ],
+     [
+      "2019",
+      "7%",
+      "5%"
+     ],
+     [
+      "2023",
+      "10%",
+      "12%"
+     ]
+    ]
+   },
+   "stem": "Which choice most effectively uses data from the table to complete the statement?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "Country Y's share of electricity from solar power rose from 1% to 12%, overtaking Country X, whose share rose from 4% to 10%."
+    },
+    {
+     "id": "B",
+     "text": "Country X's share of electricity from solar power rose from 4% to 10%."
+    },
+    {
+     "id": "C",
+     "text": "both countries generated a larger share of their electricity from solar power in 2019 than in 2015."
+    },
+    {
+     "id": "D",
+     "text": "Country Y's share of electricity from solar power remained below Country X's in both 2015 and 2019."
+    }
+   ],
+   "answer": "A",
+   "explanation": "To show that Country Y's investment was especially effective, the statement should show Country Y's growth, ideally compared with another country. Y rose 11 points and passed X. The second choice is only about X, the third does not single out Y, and the fourth highlights Y trailing X.",
+   "review_note": null
+  },
+  {
+   "id": "rw-m2-hard-14",
+   "number": 14,
+   "domain": "Information and Ideas",
+   "skill": "Inferences",
+   "difficulty": "hard",
+   "type": "mcq",
+   "passage": "In many bird species, males with more brightly colored feathers attract more mates. Biologists studying house finches found that the red color of a male's feathers comes from pigments in the foods he eats, and that males who find more of these foods grow redder feathers. Since a male's color depends on his success at finding food, ______",
+   "table": null,
+   "stem": "Which choice most logically completes the text?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "a female that chooses a redder male may be choosing a mate who is better at finding food."
+    },
+    {
+     "id": "B",
+     "text": "males that eat less tend to have redder feathers than males that eat more."
+    },
+    {
+     "id": "C",
+     "text": "female house finches tend to prefer males with dull feathers."
+    },
+    {
+     "id": "D",
+     "text": "the color of a male house finch's feathers is unrelated to his diet."
+    }
+   ],
+   "answer": "A",
+   "explanation": "If redness reflects foraging success, then picking a redder male means picking a better forager. The text says males that find more food are redder (not less), and color comes directly from diet. Nothing suggests females prefer dull males.",
+   "review_note": null
+  },
+  {
+   "id": "rw-m2-hard-15",
+   "number": 15,
+   "domain": "Information and Ideas",
+   "skill": "Inferences",
+   "difficulty": "hard",
+   "type": "mcq",
+   "passage": "Scholars have long debated whether an anonymous fourteenth-century poem was written by one author or by several. A recent analysis found that the frequency of very common words, such as “and,” “of,” and “but,” is remarkably consistent across every section of the poem, a pattern typical of texts written by a single person. The analysis also found that the poem's final section, which describes a sea voyage, contains many nautical terms that appear nowhere else in the poem. Taken together, these findings suggest that ______",
+   "table": null,
+   "stem": "Which choice most logically completes the text?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "the final section of the poem was certainly written by a different author than the rest."
+    },
+    {
+     "id": "B",
+     "text": "the frequency of common words is not useful for determining who wrote a text."
+    },
+    {
+     "id": "C",
+     "text": "the poem was written by several authors who carefully imitated one another's style."
+    },
+    {
+     "id": "D",
+     "text": "the unusual vocabulary in the final section does not necessarily indicate a different author, since it may simply reflect that section's subject."
+    }
+   ],
+   "answer": "D",
+   "explanation": "The common-word pattern points to one author, and the nautical terms are explained by the section's topic (a sea voyage), so the unusual words need not mean a second author. “Certainly” overstates the evidence, the analysis relies on common-word frequency, and nothing suggests imitation.",
+   "review_note": null
+  },
+  {
+   "id": "rw-m2-hard-16",
+   "number": 16,
+   "domain": "Standard English Conventions",
+   "skill": "Boundaries",
+   "difficulty": "hard",
+   "type": "mcq",
+   "passage": "The experiment, conducted by physicist Chien-Shiung Wu and her ______ showed that the conservation of parity, long assumed to be a universal law of physics, does not hold in certain radioactive decays.",
+   "table": null,
+   "stem": "Which choice completes the text so that it conforms to the conventions of Standard English?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "colleagues in 1956"
+    },
+    {
+     "id": "B",
+     "text": "colleagues in 1956,"
+    },
+    {
+     "id": "C",
+     "text": "colleagues, in 1956"
+    },
+    {
+     "id": "D",
+     "text": "colleagues in 1956;"
+    }
+   ],
+   "answer": "B",
+   "explanation": "The phrase “conducted by … in 1956” interrupts the subject (“experiment”) and its verb (“showed”). It opens with a comma after “experiment,” so it must close with a comma after “1956.” A semicolon would split the subject from the verb.",
+   "review_note": null
+  },
+  {
+   "id": "rw-m2-hard-17",
+   "number": 17,
+   "domain": "Standard English Conventions",
+   "skill": "Boundaries",
+   "difficulty": "hard",
+   "type": "mcq",
+   "passage": "The poet drafted most of her early work in ______ she translated only a handful of those poems into English herself.",
+   "table": null,
+   "stem": "Which choice completes the text so that it conforms to the conventions of Standard English?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "Portuguese; however,"
+    },
+    {
+     "id": "B",
+     "text": "Portuguese, however,"
+    },
+    {
+     "id": "C",
+     "text": "Portuguese; however"
+    },
+    {
+     "id": "D",
+     "text": "Portuguese however,"
+    }
+   ],
+   "answer": "A",
+   "explanation": "Two complete sentences are joined, with “however” beginning the second. That requires a semicolon before “however” and a comma after it. A comma before “however” creates a comma splice.",
+   "review_note": null
+  },
+  {
+   "id": "rw-m2-hard-18",
+   "number": 18,
+   "domain": "Standard English Conventions",
+   "skill": "Boundaries",
+   "difficulty": "hard",
+   "type": "mcq",
+   "passage": "The cooking tour includes stops in Lisbon, Portugal; Seville, ______ Morocco.",
+   "table": null,
+   "stem": "Which choice completes the text so that it conforms to the conventions of Standard English?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "Spain, and Marrakesh,"
+    },
+    {
+     "id": "B",
+     "text": "Spain; and Marrakesh"
+    },
+    {
+     "id": "C",
+     "text": "Spain and Marrakesh,"
+    },
+    {
+     "id": "D",
+     "text": "Spain; and Marrakesh,"
+    }
+   ],
+   "answer": "D",
+   "explanation": "Each item in the list contains a comma (city, country), so the items are separated by semicolons, as the semicolon after “Portugal” shows. A semicolon is needed after “Spain,” and the comma between “Marrakesh” and “Morocco” keeps the city-country pattern.",
+   "review_note": null
+  },
+  {
+   "id": "rw-m2-hard-19",
+   "number": 19,
+   "domain": "Standard English Conventions",
+   "skill": "Boundaries",
+   "difficulty": "hard",
+   "type": "mcq",
+   "passage": "The looped-wire sculptures for which artist Ruth Asawa is best ______ often hung from ceilings so that they cast intricate shadows on the surrounding walls.",
+   "table": null,
+   "stem": "Which choice completes the text so that it conforms to the conventions of Standard English?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "known are"
+    },
+    {
+     "id": "B",
+     "text": "known, are"
+    },
+    {
+     "id": "C",
+     "text": "known—are"
+    },
+    {
+     "id": "D",
+     "text": "known; are"
+    }
+   ],
+   "answer": "A",
+   "explanation": "The subject is “sculptures for which artist Ruth Asawa is best known,” and its verb is “are.” No punctuation belongs between a subject and its verb, and the phrase “for which … known” is essential to identifying which sculptures are meant.",
+   "review_note": null
+  },
+  {
+   "id": "rw-m2-hard-20",
+   "number": 20,
+   "domain": "Standard English Conventions",
+   "skill": "Form, Structure, and Sense",
+   "difficulty": "hard",
+   "type": "mcq",
+   "passage": "Among the artifacts recovered from the shipwreck ______ a bronze astrolabe, a navigational instrument that sailors used to determine latitude.",
+   "table": null,
+   "stem": "Which choice completes the text so that it conforms to the conventions of Standard English?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "were"
+    },
+    {
+     "id": "B",
+     "text": "have been"
+    },
+    {
+     "id": "C",
+     "text": "was"
+    },
+    {
+     "id": "D",
+     "text": "are being"
+    }
+   ],
+   "answer": "C",
+   "explanation": "The sentence is inverted: the subject comes after the verb. The subject is “a bronze astrolabe,” which is singular, so the verb is “was.” “Artifacts” is part of the introductory phrase, not the subject.",
+   "review_note": null
+  },
+  {
+   "id": "rw-m2-hard-21",
+   "number": 21,
+   "domain": "Standard English Conventions",
+   "skill": "Form, Structure, and Sense",
+   "difficulty": "medium",
+   "type": "mcq",
+   "passage": "When the research team published its findings, several critics questioned whether ______ sample size was large enough to support the conclusions.",
+   "table": null,
+   "stem": "Which choice completes the text so that it conforms to the conventions of Standard English?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "their"
+    },
+    {
+     "id": "B",
+     "text": "its"
+    },
+    {
+     "id": "C",
+     "text": "it's"
+    },
+    {
+     "id": "D",
+     "text": "they're"
+    }
+   ],
+   "answer": "B",
+   "explanation": "The pronoun refers to “the research team,” which the sentence already treats as singular (“its findings”), so “its” keeps the reference consistent. “It's” and “they're” are contractions.",
+   "review_note": null
+  },
+  {
+   "id": "rw-m2-hard-22",
+   "number": 22,
+   "domain": "Standard English Conventions",
+   "skill": "Form, Structure, and Sense",
+   "difficulty": "hard",
+   "type": "mcq",
+   "passage": "Unlike most bats, which find their way primarily by echolocation, ______ mainly on its large eyes and keen sense of smell.",
+   "table": null,
+   "stem": "Which choice completes the text so that it conforms to the conventions of Standard English?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "the flying fox relies"
+    },
+    {
+     "id": "B",
+     "text": "the flying fox's navigation relies"
+    },
+    {
+     "id": "C",
+     "text": "the eyes of the flying fox are relied on"
+    },
+    {
+     "id": "D",
+     "text": "navigation by the flying fox relies"
+    }
+   ],
+   "answer": "A",
+   "explanation": "The phrase “Unlike most bats” must be followed by the thing being compared with bats, which is another bat, the flying fox. The other choices compare bats with “navigation” or “eyes,” which is illogical.",
+   "review_note": null
+  },
+  {
+   "id": "rw-m2-hard-23",
+   "number": 23,
+   "domain": "Expression of Ideas",
+   "skill": "Transitions",
+   "difficulty": "hard",
+   "type": "mcq",
+   "passage": "The Roman historian Tacitus is widely admired for his vivid, compact prose. His reliability as a historian, ______ has been questioned by modern scholars, who note that he sometimes composed speeches for historical figures and presented them as if they were real.",
+   "table": null,
+   "stem": "Which choice completes the text with the most logical transition?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "however,"
+    },
+    {
+     "id": "B",
+     "text": "for example,"
+    },
+    {
+     "id": "C",
+     "text": "therefore,"
+    },
+    {
+     "id": "D",
+     "text": "in addition,"
+    }
+   ],
+   "answer": "A",
+   "explanation": "The first sentence praises Tacitus's writing, and the second raises doubts about his reliability, so a contrasting transition is needed. The second sentence is not an example, a result, or an added point of praise.",
+   "review_note": null
+  },
+  {
+   "id": "rw-m2-hard-24",
+   "number": 24,
+   "domain": "Expression of Ideas",
+   "skill": "Transitions",
+   "difficulty": "hard",
+   "type": "mcq",
+   "passage": "Some critics argue that the narrator of Ana Ruiz's novel cannot be trusted. ______ several of the narrator's claims about her own childhood are directly contradicted by letters that appear in the novel's final chapter.",
+   "table": null,
+   "stem": "Which choice completes the text with the most logical transition?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "Nevertheless,"
+    },
+    {
+     "id": "B",
+     "text": "Instead,"
+    },
+    {
+     "id": "C",
+     "text": "Indeed,"
+    },
+    {
+     "id": "D",
+     "text": "Similarly,"
+    }
+   ],
+   "answer": "C",
+   "explanation": "The second sentence gives evidence that strengthens the critics' claim, so “Indeed” (which confirms and builds on a previous statement) fits. “Nevertheless” and “Instead” signal contrast, and “Similarly” would introduce a separate but parallel point.",
+   "review_note": null
+  },
+  {
+   "id": "rw-m2-hard-25",
+   "number": 25,
+   "domain": "Expression of Ideas",
+   "skill": "Rhetorical Synthesis",
+   "difficulty": "hard",
+   "type": "mcq",
+   "passage": "While researching a topic, a student has taken the following notes:\n• Ecologists often estimate the size of animal populations using one of two methods.\n• In a mark-recapture study, researchers capture animals, tag them, release them, and later capture a second group to see how many are already tagged.\n• In a camera-trap study, researchers set up motion-activated cameras and identify individual animals from their markings in the photos.\n• Camera-trap studies do not require researchers to handle the animals.\n• Both methods can produce reliable population estimates.",
+   "table": null,
+   "stem": "The student wants to emphasize an advantage of camera-trap studies over mark-recapture studies. Which choice most effectively uses relevant information from the notes to accomplish this goal?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "Both mark-recapture studies and camera-trap studies can produce reliable estimates of population size."
+    },
+    {
+     "id": "B",
+     "text": "Unlike mark-recapture studies, which require researchers to capture and tag animals, camera-trap studies estimate population size without handling the animals at all."
+    },
+    {
+     "id": "C",
+     "text": "In a mark-recapture study, researchers capture, tag, and release animals, then capture a second group."
+    },
+    {
+     "id": "D",
+     "text": "Camera-trap studies use motion-activated cameras to photograph animals and identify them by their markings."
+    }
+   ],
+   "answer": "B",
+   "explanation": "An advantage must be shown by comparison. Only the first choice contrasts the two methods and shows what camera traps avoid (handling animals). The second shows a similarity, and the last two describe one method each.",
+   "review_note": null
+  },
+  {
+   "id": "rw-m2-hard-26",
+   "number": 26,
+   "domain": "Expression of Ideas",
+   "skill": "Rhetorical Synthesis",
+   "difficulty": "hard",
+   "type": "mcq",
+   "passage": "While researching a topic, a student has taken the following notes:\n• Things Fall Apart is a novel by Chinua Achebe.\n• Achebe was a Nigerian writer.\n• The novel was published in 1958.\n• It tells the story of Okonkwo, a leader in an Igbo village, and the effects of British colonialism on his community.\n• It has been translated into more than 50 languages.",
+   "table": null,
+   "stem": "The student wants to introduce the novel and its author to an audience unfamiliar with both. Which choice most effectively uses relevant information from the notes to accomplish this goal?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "Things Fall Apart has been translated into more than 50 languages."
+    },
+    {
+     "id": "B",
+     "text": "Nigerian writer Chinua Achebe's 1958 novel Things Fall Apart tells the story of Okonkwo, a leader in an Igbo village, and the effects of British colonialism on his community."
+    },
+    {
+     "id": "C",
+     "text": "Chinua Achebe published Things Fall Apart in 1958."
+    },
+    {
+     "id": "D",
+     "text": "In Things Fall Apart, Okonkwo is a leader in an Igbo village."
+    }
+   ],
+   "answer": "B",
+   "explanation": "An unfamiliar audience needs to learn who the author is and what the novel is about. Only the first choice identifies Achebe as a Nigerian writer and summarizes the novel. The others assume the reader already knows the book or its author.",
+   "review_note": null
+  },
+  {
+   "id": "rw-m2-hard-27",
+   "number": 27,
+   "domain": "Expression of Ideas",
+   "skill": "Rhetorical Synthesis",
+   "difficulty": "hard",
+   "type": "mcq",
+   "passage": "While researching a topic, a student has taken the following notes:\n• Tardigrades are microscopic animals about half a millimeter long.\n• They can survive extreme conditions by drying out and entering a dormant state.\n• In 2007, scientists sent dormant tardigrades into orbit and exposed them to the vacuum of space for ten days.\n• Many survived, and some later produced healthy offspring.\n• This was the first time any animal was shown to survive direct exposure to space.",
+   "table": null,
+   "stem": "The student wants to emphasize the significance of the 2007 experiment. Which choice most effectively uses relevant information from the notes to accomplish this goal?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "Tardigrades are microscopic animals that survive extreme conditions by drying out and entering a dormant state."
+    },
+    {
+     "id": "B",
+     "text": "In 2007, tardigrades became the first animals shown to survive direct exposure to space, with many enduring ten days in a vacuum and some later producing healthy offspring."
+    },
+    {
+     "id": "C",
+     "text": "In 2007, scientists exposed dormant tardigrades to the vacuum of space for ten days."
+    },
+    {
+     "id": "D",
+     "text": "Tardigrades are only about half a millimeter long."
+    }
+   ],
+   "answer": "B",
+   "explanation": "Significance means why the experiment mattered. Only the first choice says it was the first time any animal was shown to survive exposure to space. The third choice describes the experiment but not why it was important.",
+   "review_note": null
+  }
+ ]
+}

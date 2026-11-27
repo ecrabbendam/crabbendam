@@ -1,0 +1,622 @@
+{
+ "section": "math",
+ "module": "m2-hard",
+ "time_minutes": 35,
+ "questions": [
+  {
+   "id": "math-m2-hard-01",
+   "number": 1,
+   "domain": "Algebra",
+   "skill": "Linear equations in one variable",
+   "difficulty": "medium",
+   "type": "mcq",
+   "passage": null,
+   "table": null,
+   "stem": "If x/3 + x/6 = 5, what is the value of x?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "2"
+    },
+    {
+     "id": "B",
+     "text": "5"
+    },
+    {
+     "id": "C",
+     "text": "7.5"
+    },
+    {
+     "id": "D",
+     "text": "10"
+    }
+   ],
+   "answer": "D",
+   "explanation": "Write with a common denominator: 2x/6 + x/6 = 3x/6 = x/2. So x/2 = 5 and x = 10.",
+   "review_note": null
+  },
+  {
+   "id": "math-m2-hard-02",
+   "number": 2,
+   "domain": "Problem-Solving and Data Analysis",
+   "skill": "Percentages",
+   "difficulty": "medium",
+   "type": "spr",
+   "passage": null,
+   "table": null,
+   "stem": "The price of a jacket was increased by 20%. Later, the new price was decreased by 20%. The final price is what percent of the original price?",
+   "choices": null,
+   "answer": [
+    "96"
+   ],
+   "explanation": "Multiply by 1.20 and then by 0.80: 1.20 × 0.80 = 0.96. The final price is 96% of the original. (The changes do not cancel, because the 20% decrease is taken from a larger amount.)",
+   "review_note": null
+  },
+  {
+   "id": "math-m2-hard-03",
+   "number": 3,
+   "domain": "Algebra",
+   "skill": "Linear equations in two variables",
+   "difficulty": "medium",
+   "type": "mcq",
+   "passage": null,
+   "table": null,
+   "stem": "Line ℓ is perpendicular to the line y = −(2/3)x + 1 and passes through the point (0, −4). Which equation represents line ℓ?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "y = −(3/2)x − 4"
+    },
+    {
+     "id": "B",
+     "text": "y = (3/2)x − 4"
+    },
+    {
+     "id": "C",
+     "text": "y = (2/3)x − 4"
+    },
+    {
+     "id": "D",
+     "text": "y = −(2/3)x − 4"
+    }
+   ],
+   "answer": "B",
+   "explanation": "Perpendicular slopes are negative reciprocals. The negative reciprocal of −2/3 is 3/2. The line passes through (0, −4), so its y-intercept is −4: y = (3/2)x − 4.",
+   "review_note": null
+  },
+  {
+   "id": "math-m2-hard-04",
+   "number": 4,
+   "domain": "Advanced Math",
+   "skill": "Equivalent expressions",
+   "difficulty": "medium",
+   "type": "mcq",
+   "passage": null,
+   "table": null,
+   "stem": "Which expression is equivalent to (4x²)(3x³)² / (6x⁴), for x ≠ 0?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "6x⁴"
+    },
+    {
+     "id": "B",
+     "text": "2x⁴"
+    },
+    {
+     "id": "C",
+     "text": "6x⁵"
+    },
+    {
+     "id": "D",
+     "text": "12x⁸"
+    }
+   ],
+   "answer": "A",
+   "explanation": "(3x³)² = 9x⁶. Then 4x² · 9x⁶ = 36x⁸. Dividing by 6x⁴ gives (36 ÷ 6)x⁸⁻⁴ = 6x⁴.",
+   "review_note": null
+  },
+  {
+   "id": "math-m2-hard-05",
+   "number": 5,
+   "domain": "Geometry and Trigonometry",
+   "skill": "Area and volume",
+   "difficulty": "medium",
+   "type": "mcq",
+   "passage": null,
+   "table": null,
+   "stem": "A right circular cylinder has a radius of 3 centimeters and a height of 8 centimeters. What is the volume of the cylinder, in cubic centimeters?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "24π"
+    },
+    {
+     "id": "B",
+     "text": "36π"
+    },
+    {
+     "id": "C",
+     "text": "48π"
+    },
+    {
+     "id": "D",
+     "text": "72π"
+    }
+   ],
+   "answer": "D",
+   "explanation": "Volume = πr²h = π(3²)(8) = π(9)(8) = 72π cubic centimeters. (48π comes from using 2πrh, which is the lateral surface area.)",
+   "review_note": null
+  },
+  {
+   "id": "math-m2-hard-06",
+   "number": 6,
+   "domain": "Algebra",
+   "skill": "Systems of two linear equations in two variables",
+   "difficulty": "medium",
+   "type": "mcq",
+   "passage": null,
+   "table": null,
+   "stem": "3x + 2y = 16\nx − 2y = 0\nIf (x, y) is the solution to the system of equations above, what is the value of x + y?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "6"
+    },
+    {
+     "id": "B",
+     "text": "8"
+    },
+    {
+     "id": "C",
+     "text": "10"
+    },
+    {
+     "id": "D",
+     "text": "12"
+    }
+   ],
+   "answer": "A",
+   "explanation": "Add the equations to eliminate y: 4x = 16, so x = 4. From x − 2y = 0, y = 2. So x + y = 6.",
+   "review_note": null
+  },
+  {
+   "id": "math-m2-hard-07",
+   "number": 7,
+   "domain": "Problem-Solving and Data Analysis",
+   "skill": "Ratios, rates, proportional relationships, and units",
+   "difficulty": "medium",
+   "type": "mcq",
+   "passage": null,
+   "table": null,
+   "stem": "A cheetah runs at a speed of 30 meters per second. What is this speed in kilometers per hour? (1 kilometer = 1,000 meters)",
+   "choices": [
+    {
+     "id": "A",
+     "text": "0.108"
+    },
+    {
+     "id": "B",
+     "text": "8.3"
+    },
+    {
+     "id": "C",
+     "text": "50"
+    },
+    {
+     "id": "D",
+     "text": "108"
+    }
+   ],
+   "answer": "D",
+   "explanation": "In one hour (3,600 seconds) the cheetah covers 30 × 3,600 = 108,000 meters, which is 108,000 ÷ 1,000 = 108 kilometers. So the speed is 108 kilometers per hour.",
+   "review_note": null
+  },
+  {
+   "id": "math-m2-hard-08",
+   "number": 8,
+   "domain": "Advanced Math",
+   "skill": "Nonlinear functions",
+   "difficulty": "hard",
+   "type": "mcq",
+   "passage": null,
+   "table": null,
+   "stem": "The function f is defined by f(x) = (x − 3)(x + 5). What is the minimum value of f(x)?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "−16"
+    },
+    {
+     "id": "B",
+     "text": "−15"
+    },
+    {
+     "id": "C",
+     "text": "−1"
+    },
+    {
+     "id": "D",
+     "text": "15"
+    }
+   ],
+   "answer": "A",
+   "explanation": "The zeros are 3 and −5, so the vertex lies halfway between them at x = (3 + (−5)) ÷ 2 = −1. The minimum value is f(−1) = (−4)(4) = −16. (−15 is f(0), and −1 is the x-coordinate of the vertex.)",
+   "review_note": null
+  },
+  {
+   "id": "math-m2-hard-09",
+   "number": 9,
+   "domain": "Algebra",
+   "skill": "Linear inequalities in one or two variables",
+   "difficulty": "hard",
+   "type": "mcq",
+   "passage": null,
+   "table": null,
+   "stem": "y ≤ 2x + 1\ny > −x + 4\nWhich point (x, y) is a solution to the system of inequalities above?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "(0, 0)"
+    },
+    {
+     "id": "B",
+     "text": "(1, 3)"
+    },
+    {
+     "id": "C",
+     "text": "(2, 3)"
+    },
+    {
+     "id": "D",
+     "text": "(3, 8)"
+    }
+   ],
+   "answer": "C",
+   "explanation": "Test each point in both inequalities. (2, 3): 3 ≤ 5 is true and 3 > 2 is true. (0, 0) fails 0 > 4. (1, 3) fails 3 > 3. (3, 8) fails 8 ≤ 7.",
+   "review_note": null
+  },
+  {
+   "id": "math-m2-hard-10",
+   "number": 10,
+   "domain": "Problem-Solving and Data Analysis",
+   "skill": "One-variable data: distributions and measures of center and spread",
+   "difficulty": "hard",
+   "type": "mcq",
+   "passage": null,
+   "table": null,
+   "stem": "A data set of 10 numbers has a mean of 18. When one number, 45, is removed from the data set, what is the mean of the remaining 9 numbers?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "13.5"
+    },
+    {
+     "id": "B",
+     "text": "15"
+    },
+    {
+     "id": "C",
+     "text": "16.5"
+    },
+    {
+     "id": "D",
+     "text": "18"
+    }
+   ],
+   "answer": "B",
+   "explanation": "The sum of the 10 numbers is 10 × 18 = 180. Removing 45 leaves 135, and 135 ÷ 9 = 15.",
+   "review_note": null
+  },
+  {
+   "id": "math-m2-hard-11",
+   "number": 11,
+   "domain": "Algebra",
+   "skill": "Linear functions",
+   "difficulty": "hard",
+   "type": "spr",
+   "passage": null,
+   "table": null,
+   "stem": "For a linear function f, f(2) = 7 and f(6) = 19. What is the value of f(10)?",
+   "choices": null,
+   "answer": [
+    "31"
+   ],
+   "explanation": "The slope is (19 − 7) ÷ (6 − 2) = 3. From x = 6 to x = 10, x increases by 4, so f increases by 3 × 4 = 12: f(10) = 19 + 12 = 31.",
+   "review_note": null
+  },
+  {
+   "id": "math-m2-hard-12",
+   "number": 12,
+   "domain": "Advanced Math",
+   "skill": "Nonlinear equations in one variable and systems of equations in two variables",
+   "difficulty": "hard",
+   "type": "mcq",
+   "passage": null,
+   "table": null,
+   "stem": "y = x² − 4\ny = 3x\nIf (a, b) is a solution to the system of equations above and a > 0, what is the value of b?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "−1"
+    },
+    {
+     "id": "B",
+     "text": "3"
+    },
+    {
+     "id": "C",
+     "text": "4"
+    },
+    {
+     "id": "D",
+     "text": "12"
+    }
+   ],
+   "answer": "D",
+   "explanation": "Set x² − 4 = 3x, so x² − 3x − 4 = 0 and (x − 4)(x + 1) = 0. Since a > 0, a = 4, and b = 3(4) = 12. (4 is the value of a, not b.)",
+   "review_note": null
+  },
+  {
+   "id": "math-m2-hard-13",
+   "number": 13,
+   "domain": "Geometry and Trigonometry",
+   "skill": "Right triangles and trigonometry",
+   "difficulty": "hard",
+   "type": "mcq",
+   "passage": null,
+   "table": null,
+   "stem": "In right triangle ABC, angle C is the right angle and cos A = 8/17. What is the value of tan A?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "8/15"
+    },
+    {
+     "id": "B",
+     "text": "15/17"
+    },
+    {
+     "id": "C",
+     "text": "15/8"
+    },
+    {
+     "id": "D",
+     "text": "17/8"
+    }
+   ],
+   "answer": "C",
+   "explanation": "cos A = adjacent/hypotenuse = 8/17, so take the adjacent side as 8 and the hypotenuse as 17. The opposite side is √(17² − 8²) = √(289 − 64) = √225 = 15. tan A = opposite/adjacent = 15/8.",
+   "review_note": null
+  },
+  {
+   "id": "math-m2-hard-14",
+   "number": 14,
+   "domain": "Problem-Solving and Data Analysis",
+   "skill": "Inference from sample statistics and margin of error",
+   "difficulty": "hard",
+   "type": "mcq",
+   "passage": null,
+   "table": null,
+   "stem": "A town council surveyed a random sample of 500 residents and found that 42% of those surveyed support building a new park. The margin of error for the estimate is 3 percentage points. Which statement is the most appropriate conclusion?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "Exactly 42% of all residents of the town support building the park."
+    },
+    {
+     "id": "B",
+     "text": "Between 39% and 45% of the 500 residents surveyed support building the park."
+    },
+    {
+     "id": "C",
+     "text": "It is plausible that between 39% and 45% of all residents of the town support building the park."
+    },
+    {
+     "id": "D",
+     "text": "A random sample of 1,000 residents would have a larger margin of error."
+    }
+   ],
+   "answer": "C",
+   "explanation": "The margin of error describes uncertainty about the whole population, so the true percentage for all residents is plausibly within 42% ± 3%. The sample percentage is known exactly (42%), it does not prove the population value is exactly 42%, and larger samples have smaller margins of error.",
+   "review_note": null
+  },
+  {
+   "id": "math-m2-hard-15",
+   "number": 15,
+   "domain": "Advanced Math",
+   "skill": "Equivalent expressions",
+   "difficulty": "hard",
+   "type": "spr",
+   "passage": null,
+   "table": null,
+   "stem": "(3x + a)(2x − 5) = 6x² + bx − 20\nIn the equation above, a and b are constants, and the equation is true for all values of x. What is the value of b?",
+   "choices": null,
+   "answer": [
+    "-7",
+    "−7"
+   ],
+   "explanation": "Expand the left side: 6x² − 15x + 2ax − 5a. The constant terms must match: −5a = −20, so a = 4. The x terms must match: b = −15 + 2a = −15 + 8 = −7.",
+   "review_note": null
+  },
+  {
+   "id": "math-m2-hard-16",
+   "number": 16,
+   "domain": "Problem-Solving and Data Analysis",
+   "skill": "Evaluating statistical claims: observational studies and experiments",
+   "difficulty": "hard",
+   "type": "mcq",
+   "passage": null,
+   "table": null,
+   "stem": "Researchers recruited 200 adult volunteers who had mild headaches. They randomly assigned half of the volunteers to take a new medication and the other half to take a placebo. Volunteers who took the medication reported significantly faster relief than those who took the placebo. Which conclusion is best supported by the study?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "The medication likely causes faster relief of all types of headaches for all people."
+    },
+    {
+     "id": "B",
+     "text": "No conclusion about cause and effect can be drawn, because the volunteers were not a random sample of all adults."
+    },
+    {
+     "id": "C",
+     "text": "The medication likely causes faster relief of mild headaches for adults similar to the volunteers."
+    },
+    {
+     "id": "D",
+     "text": "The placebo made the volunteers' headaches worse."
+    }
+   ],
+   "answer": "C",
+   "explanation": "Random assignment to treatment groups allows a cause-and-effect conclusion. Because the volunteers were not randomly selected from a larger population, the conclusion should be limited to people like the volunteers (adults with mild headaches), not everyone with any headache. Nothing shows the placebo made headaches worse.",
+   "review_note": null
+  },
+  {
+   "id": "math-m2-hard-17",
+   "number": 17,
+   "domain": "Geometry and Trigonometry",
+   "skill": "Circles",
+   "difficulty": "hard",
+   "type": "mcq",
+   "passage": null,
+   "table": null,
+   "stem": "A circle has a radius of 9 inches. What is the length, in inches, of an arc of the circle that is intercepted by a central angle of 80°?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "2π"
+    },
+    {
+     "id": "B",
+     "text": "4π"
+    },
+    {
+     "id": "C",
+     "text": "8π"
+    },
+    {
+     "id": "D",
+     "text": "18π"
+    }
+   ],
+   "answer": "B",
+   "explanation": "Arc length = (angle/360°) × 2πr = (80/360) × 2π(9) = (2/9) × 18π = 4π inches.",
+   "review_note": null
+  },
+  {
+   "id": "math-m2-hard-18",
+   "number": 18,
+   "domain": "Advanced Math",
+   "skill": "Nonlinear functions",
+   "difficulty": "hard",
+   "type": "mcq",
+   "passage": null,
+   "table": null,
+   "stem": "The function f is defined by f(x) = 3(2)ˣ. The function g is defined by g(x) = f(x + 2). Which expression is equivalent to g(x)?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "12(2)ˣ"
+    },
+    {
+     "id": "B",
+     "text": "6(2)ˣ"
+    },
+    {
+     "id": "C",
+     "text": "3(2)ˣ + 2"
+    },
+    {
+     "id": "D",
+     "text": "3(4)ˣ"
+    }
+   ],
+   "answer": "A",
+   "explanation": "g(x) = 3(2)ˣ⁺² = 3 · 2ˣ · 2² = 3 · 4 · 2ˣ = 12(2)ˣ.",
+   "review_note": null
+  },
+  {
+   "id": "math-m2-hard-19",
+   "number": 19,
+   "domain": "Geometry and Trigonometry",
+   "skill": "Lines, angles, and triangles",
+   "difficulty": "hard",
+   "type": "spr",
+   "passage": null,
+   "table": null,
+   "stem": "In triangle ABC, point D lies on side AB and point E lies on side AC so that segment DE is parallel to side BC. If AD = 4, DB = 6, and DE = 6, what is the length of BC?",
+   "choices": null,
+   "answer": [
+    "15"
+   ],
+   "explanation": "Because DE is parallel to BC, triangle ADE is similar to triangle ABC. AB = AD + DB = 10, so the scale factor from ADE to ABC is 10/4 = 2.5. BC = 2.5 × 6 = 15.",
+   "review_note": null
+  },
+  {
+   "id": "math-m2-hard-20",
+   "number": 20,
+   "domain": "Advanced Math",
+   "skill": "Nonlinear equations in one variable and systems of equations in two variables",
+   "difficulty": "hard",
+   "type": "spr",
+   "passage": null,
+   "table": null,
+   "stem": "What value of x satisfies the equation x − √x − 6 = 0?",
+   "choices": null,
+   "answer": [
+    "9"
+   ],
+   "explanation": "Let u = √x, so x = u². The equation becomes u² − u − 6 = 0, or (u − 3)(u + 2) = 0. Since a square root cannot be negative, u = 3, so x = 9. Check: 9 − 3 − 6 = 0.",
+   "review_note": null
+  },
+  {
+   "id": "math-m2-hard-21",
+   "number": 21,
+   "domain": "Algebra",
+   "skill": "Systems of two linear equations in two variables",
+   "difficulty": "hard",
+   "type": "mcq",
+   "passage": null,
+   "table": null,
+   "stem": "ax + 3y = 8\n4x + 6y = 5\nIn the system of equations above, a is a constant. For what value of a does the system have no solution?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "1"
+    },
+    {
+     "id": "B",
+     "text": "2"
+    },
+    {
+     "id": "C",
+     "text": "4"
+    },
+    {
+     "id": "D",
+     "text": "8"
+    }
+   ],
+   "answer": "B",
+   "explanation": "A system has no solution when the lines are parallel but not identical. Multiply the first equation by 2: 2ax + 6y = 16. The y-coefficients now match, so the lines are parallel when 2a = 4, or a = 2. Since 16 ≠ 5, the lines are different, so there is no solution.",
+   "review_note": null
+  },
+  {
+   "id": "math-m2-hard-22",
+   "number": 22,
+   "domain": "Advanced Math",
+   "skill": "Nonlinear functions",
+   "difficulty": "hard",
+   "type": "spr",
+   "passage": null,
+   "table": null,
+   "stem": "The height h, in feet, of a ball t seconds after it is thrown upward is given by h(t) = −16t² + 64t + 5. What is the maximum height of the ball, in feet?",
+   "choices": null,
+   "answer": [
+    "69"
+   ],
+   "explanation": "The maximum occurs at the vertex, t = −64 ÷ (2 × −16) = 2 seconds. h(2) = −16(4) + 64(2) + 5 = −64 + 128 + 5 = 69 feet.",
+   "review_note": null
+  }
+ ]
+}
