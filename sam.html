@@ -5,10 +5,15 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
 <!-- GoatCounter analytics (cookieless). Dashboard: https://crabbendams.goatcounter.com -->
 <script data-goatcounter="https://crabbendams.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
-<title>Samuel Crabbendam | Aerospace &amp; Pilot</title>
-<meta name="description" content="Samuel Crabbendam: aerospace engineering student and private pilot at the University of Florida. Resume, projects, lab reports, and experience.">
-<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;700;900&display=swap" rel="stylesheet">
+<title>Samuel Crabbendam | Aerospace Engineering</title>
+<meta name="description" content="Samuel Crabbendam: aerospace engineering student (University of Florida, May 2028) and private pilot. UAV design and flight analysis, rocketry payloads, wind tunnel testing, and project engineering.">
+<meta property="og:title" content="Samuel Crabbendam | Aerospace Engineering">
+<meta property="og:description" content="UAV design and flight analysis, rocketry payloads, wind tunnel testing, and project engineering. University of Florida, B.S. Aerospace Engineering, May 2028.">
+<meta property="og:type" content="website">
+<meta name="theme-color" content="#F1ECE3">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:ital,wght@0,400;0,500;0,600;1,400&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400&display=swap" rel="stylesheet">
 <script>
   /* Preloader plays once per browser session; repeat views load instantly. */
   try { if (sessionStorage.getItem('sc_preloader_seen')) document.documentElement.classList.add('skip-pl'); } catch (e) {}
@@ -23,65 +28,104 @@
 <noscript><style>
   /* Visitors with JavaScript turned off still see the whole page. */
   #preloader { display: none !important; }
-  #main-wrapper { opacity: 1 !important; filter: none !important; }
+  #main-wrapper { opacity: 1 !important; transform: none !important; }
   .topbar { position: static !important; transform: none !important; opacity: 1 !important; }
   .mobile-bar { display: none !important; }
-  .tabs { position: static !important; visibility: visible !important; opacity: 1 !important; transform: none !important; pointer-events: auto !important; max-height: none !important; }
+  .tabs { position: static !important; display: flex !important; flex-wrap: wrap; height: auto !important; visibility: visible !important; opacity: 1 !important; transform: none !important; pointer-events: auto !important; max-height: none !important; }
+  .hero { padding-top: 40px !important; }
   #resume-frame .resume-msg { display: none; }
 </style></noscript>
+
+<!-- =====================================================================
+     DESIGN (CSS). You rarely need to edit anything in this <style> block.
+     The three site colors are the first three lines under :root.
+     All of the page CONTENT is further down, inside <body>.
+     ===================================================================== -->
 <style>
   :root {
-    --cream: #f9f9f7;
-    --white: #ffffff;
-    --obsidian: #1a1a1a;
-    --slate: #5a5a5e;
-    --line: rgba(26, 26, 26, 0.12);
-    --accent-green: #28a745;
-    --nav-h: 66px; /* updated automatically by JS to the real bar height */
+    --paper: #F1ECE3;     /* background */
+    --ink: #17150F;       /* text, lines, buttons */
+    --accent: #C4400F;    /* orange: used sparingly */
+
+    /* TYPE SCALE: the whole site uses only these sizes */
+    --fs-s: 12px;                              /* small labels (typewriter style) */
+    --fs-m: 16px;                              /* all reading text and buttons */
+    --fs-ml: 20px;                             /* hero intro line only */
+    --fs-l: clamp(1.9rem, 3vw, 2.5rem);        /* titles and the big key numbers */
+    --fs-xl: clamp(3.2rem, 8vw, 7.6rem);       /* your name at the top */
+    --fs-idx: clamp(2.8rem, 4.6vw, 4.4rem);    /* big section numbers 01, 02, ... */
+
+    --rule: 1px solid var(--ink);
+    --nav-h: 56px;        /* updated automatically by JS to the real bar height */
+    --gutter: clamp(20px, 4vw, 56px);
+    --maxw: 1320px;
+    --serif: 'Newsreader', 'Iowan Old Style', Georgia, serif;
+    --sans: 'IBM Plex Sans', 'Helvetica Neue', Arial, sans-serif;
+    --mono: 'IBM Plex Mono', ui-monospace, 'SFMono-Regular', Menlo, monospace;
+
+    /* Arrow icons are drawn as SVG so every phone shows the same thin arrow (no emoji). */
+    --i-right: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23000' stroke-width='2'%3E%3Cpath d='M3 12h17M13 5l7 7-7 7'/%3E%3C/svg%3E");
+    --i-left: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23000' stroke-width='2'%3E%3Cpath d='M21 12H4M11 5l-7 7 7 7'/%3E%3C/svg%3E");
+    --i-down: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23000' stroke-width='2'%3E%3Cpath d='M12 3v17M5 13l7 7 7-7'/%3E%3C/svg%3E");
+    --i-up: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23000' stroke-width='2'%3E%3Cpath d='M12 21V4M5 11l7-7 7 7'/%3E%3C/svg%3E");
+    --i-ne: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23000' stroke-width='2'%3E%3Cpath d='M6 18L18 6M8 6h10v10'/%3E%3C/svg%3E");
+    --i-x: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23000' stroke-width='2'%3E%3Cpath d='M5 5l14 14M19 5L5 19'/%3E%3C/svg%3E");
   }
 
   * { box-sizing: border-box; }
   html { scroll-behavior: smooth; -webkit-text-size-adjust: 100%; }
   html.preloading, html.preloading body,
   html.modal-open, html.modal-open body { overflow: hidden; }
-  body {
-    margin: 0;
-    font-family: 'Inter', sans-serif;
-    background: var(--cream);
-    color: var(--obsidian);
-    line-height: 1.55;
-    -webkit-font-smoothing: antialiased;
-  }
+  body { margin: 0; background: var(--paper); color: var(--ink); font: 400 var(--fs-m)/1.6 var(--sans); -webkit-font-smoothing: antialiased; }
   a { color: inherit; }
   img { max-width: 100%; display: block; }
-  button { font-family: inherit; }
+  button { font: inherit; color: inherit; }
+  ::selection { background: var(--accent); color: var(--paper); }
+  :focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; }
 
-  /* =====================================================
-     PRELOADER (same sequence, sped up to 3/4 of the old duration)
-     ===================================================== */
+  /* One small label style is used everywhere (tabs, captions, tags). */
+  .label { font: 500 var(--fs-s)/1.4 var(--mono); letter-spacing: 0.06em; text-transform: uppercase; }
+  .label b { font-weight: 500; color: var(--accent); }
+  .wrap { max-width: var(--maxw); margin: 0 auto; padding: 0 var(--gutter); }
+
+  /* icons: <i class="ico ico-right"></i>, ico-left, ico-down, ico-up, ico-ne (opens in new tab), ico-x */
+  .ico { display: inline-block; flex: none; width: 1.05em; height: 1.05em; vertical-align: -0.15em; background-color: currentColor; -webkit-mask: var(--ico) center / contain no-repeat; mask: var(--ico) center / contain no-repeat; }
+  .ico-right { --ico: var(--i-right); }
+  .ico-left { --ico: var(--i-left); }
+  .ico-down { --ico: var(--i-down); }
+  .ico-up { --ico: var(--i-up); }
+  .ico-ne { --ico: var(--i-ne); }
+  .ico-x { --ico: var(--i-x); }
+
+  /* ---------- BUTTONS: solid = main action, outlined = secondary ---------- */
+  .btn {
+    display: inline-flex; align-items: center; justify-content: center; gap: 10px;
+    padding: 13px 20px; border: 2px solid var(--ink); background: var(--paper); color: var(--ink);
+    font: 600 var(--fs-m)/1.2 var(--sans); text-decoration: none; cursor: pointer;
+    transition: background .15s, color .15s, border-color .15s;
+  }
+  .btn:hover { background: var(--ink); color: var(--paper); }
+  .btn-solid { background: var(--ink); color: var(--paper); }
+  .btn-solid:hover { background: var(--accent); border-color: var(--accent); }
+  .btn-sm { padding: 9px 14px; }
+  .btn-row { display: flex; flex-wrap: wrap; gap: 12px; }
+
+  /* ---------- PRELOADER ---------- */
   #preloader {
-    position: fixed; inset: 0;
-    width: 100vw; height: 100vh; height: 100dvh;
-    background: var(--cream);
-    z-index: 10000;
-    display: flex; flex-direction: column;
-    justify-content: center; align-items: center;
-    overflow: hidden;
-    clip-path: inset(0 0 0 0);
+    position: fixed; inset: 0; width: 100vw; height: 100vh; height: 100dvh;
+    background: var(--paper); z-index: 10000;
+    display: flex; flex-direction: column; justify-content: center; align-items: center;
+    overflow: hidden; clip-path: inset(0 0 0 0);
     transition: clip-path 1.05s cubic-bezier(0.65, 0, 0.35, 1);
   }
   .loader-wrap { position: relative; display: flex; justify-content: center; align-items: center; width: 200px; height: 200px; }
   .fading-elements { position: absolute; display: flex; flex-direction: column; justify-content: center; align-items: center; transition: opacity 0.375s ease; }
-  .white-disk { position: absolute; width: 100px; height: 100px; background: white; border-radius: 50%; box-shadow: 0 10px 30px rgba(0,0,0,0.05); }
-  .loader-svg { width: 130px; height: 130px; transform: rotate(-90deg); position: relative; z-index: 1; }
-  .loader-svg circle {
-    fill: none; stroke: var(--accent-green); stroke-width: 6; stroke-linecap: round;
-    stroke-dasharray: 365; stroke-dashoffset: 365;
-    transition: stroke-dashoffset 0.9s ease-out;
-  }
-  .pun-text { position: absolute; top: 140px; white-space: nowrap; font-weight: 700; text-transform: uppercase; letter-spacing: 2px; font-size: 0.7rem; color: var(--obsidian); }
+  .loader-svg { width: 130px; height: 130px; transform: rotate(-90deg); }
+  .loader-svg .track { fill: none; stroke: var(--ink); stroke-width: 1; }
+  .loader-svg .bar { fill: none; stroke: var(--accent); stroke-width: 3; stroke-dasharray: 365; stroke-dashoffset: 365; transition: stroke-dashoffset 0.9s ease-out; }
+  .pun-text { position: absolute; top: 150px; white-space: nowrap; }
   #flying-plane {
-    position: absolute; color: var(--obsidian); font-size: 2.5rem; z-index: 10001;
+    position: absolute; width: 42px; height: 42px; fill: var(--ink); z-index: 10001;
     transform: rotate(-90deg) translateX(0);
     transition: transform 0.6s cubic-bezier(0.34, 1.56, 0.64, 1);
   }
@@ -90,694 +134,773 @@
   .takeoff-active #flying-plane { transform: rotate(0deg) translateX(150vw); transition: transform 1.2s cubic-bezier(0.65, 0, 0.35, 1); }
   .takeoff-active #preloader { clip-path: inset(0 0 0 100%); }
 
-  /* NOTE: the top bar lives OUTSIDE #main-wrapper, and the blur filter is removed
-     once loaded. A filter on an ancestor breaks position:fixed (the bar would scroll away). */
-  #main-wrapper { opacity: 0; filter: blur(20px); transition: opacity 0.9s ease, filter 1.125s ease; }
-  .loaded #main-wrapper { opacity: 1; filter: none; }
-
-  /* failsafe (class is set by the tiny script in <head> if the reveal never completes) */
+  /* The top bar lives OUTSIDE #main-wrapper so nothing on the wrapper can break position:fixed. */
+  #main-wrapper { opacity: 0; transform: translateY(14px); transition: opacity 0.9s ease, transform 0.9s cubic-bezier(0.22, 1, 0.36, 1); }
+  .loaded #main-wrapper { opacity: 1; transform: none; }
   .fail-open #preloader { display: none; }
-  .fail-open #main-wrapper { opacity: 1; filter: none; transition: none; }
+  .fail-open #main-wrapper { opacity: 1; transform: none; transition: none; }
   .fail-open .topbar { opacity: 1; transform: none; }
   html.fail-open, html.fail-open body { overflow: auto !important; }
-
-  /* repeat visit in the same session: no preloader at all */
   .skip-pl #preloader { display: none; }
-  .skip-pl #main-wrapper { opacity: 1; filter: none; transition: none; }
+  .skip-pl #main-wrapper { opacity: 1; transform: none; transition: none; }
   .skip-pl .topbar { opacity: 1; transform: none; transition: none; }
 
-  /* =====================================================
-     TOP BAR (always visible, all tabs shown)
-     ===================================================== */
+  /* ---------- TOP BAR ---------- */
   .topbar {
-    position: fixed; top: 0; left: 0; right: 0;
-    z-index: 200;
-    background: rgba(249, 249, 247, 0.94);
-    -webkit-backdrop-filter: saturate(180%) blur(16px);
-    backdrop-filter: saturate(180%) blur(16px);
-    border-bottom: 2px solid var(--obsidian);
+    position: fixed; top: 0; left: 0; right: 0; z-index: 200;
+    background: var(--paper); border-bottom: var(--rule);
     transform: translateY(-101%); opacity: 0;
     transition: transform 0.7s cubic-bezier(0.22, 1, 0.36, 1) 0.15s, opacity 0.5s ease 0.15s;
   }
   .loaded .topbar { transform: none; opacity: 1; }
-
-  .tabs {
-    display: flex; align-items: stretch;
-    max-width: 1600px; margin: 0 auto;
-  }
-  .tab-home i { margin-right: 8px; font-size: 0.85em; }
+  .tabs { display: flex; align-items: stretch; height: 56px; max-width: var(--maxw); margin: 0 auto; padding: 0 var(--gutter); }
   .tab {
-    flex: 1 1 auto; min-width: 0;
-    display: flex; align-items: center; justify-content: center; text-align: center;
-    padding: 21px 14px;
-    font-size: 0.86rem; font-weight: 800; line-height: 1.25;
-    text-transform: uppercase; letter-spacing: 0.4px;
-    color: var(--slate); text-decoration: none;
-    border-left: 1px solid var(--line);
-    border-bottom: 4px solid transparent; margin-bottom: -2px;
-    transition: color .2s, border-color .2s, background .2s;
+    position: relative; display: flex; align-items: center; gap: 8px;
+    padding: 0 14px; white-space: nowrap; color: var(--ink); text-decoration: none;
+    font: 500 var(--fs-s)/1 var(--mono); letter-spacing: 0.06em; text-transform: uppercase;
+    border-right: var(--rule); transition: background .15s, color .15s;
   }
-  .tab:first-child { border-left: 0; }
-  .tab-home, .tab-resume { flex: 0 0 auto; padding-left: 24px; padding-right: 24px; }
-  .tab:hover { color: var(--obsidian); background: rgba(0,0,0,0.03); }
-  .tab.active { color: var(--obsidian); border-bottom-color: var(--accent-green); }
-  .tab:focus-visible { outline: 2px solid var(--obsidian); outline-offset: -3px; }
-  /* Desktop shows short one-line labels; the phone menu and the section headings show the full titles. */
+  .tab:first-child { border-left: var(--rule); }
+  .tab.first-section { margin-left: auto; border-left: var(--rule); }
+  .tab:hover { background: var(--ink); color: var(--paper); }
+  .tab.active::after { content: ""; position: absolute; left: -1px; right: -1px; bottom: -1px; height: 3px; background: var(--accent); }
+  .tab:focus-visible { outline: 2px solid var(--accent); outline-offset: -2px; }
+  .tab-home .brand { font: 400 var(--fs-ml)/1 var(--serif); letter-spacing: 0; text-transform: none; }
   .t-short { display: none; }
-  @media (min-width: 1101px) {
-    .t-full { display: none; }
-    .t-short { display: inline; }
-    .tab { white-space: nowrap; min-width: auto; }
-  }
-
+  @media (min-width: 1101px) { .t-full { display: none; } .t-short { display: inline; } }
   .mobile-bar { display: none; }
 
-  /* =====================================================
-     HERO
-     ===================================================== */
-  .hero {
-    display: flex;
-    min-height: 100vh; min-height: 100dvh;
-    padding-top: var(--nav-h);
-  }
-  .hero-text { flex: 1.35; display: flex; flex-direction: column; justify-content: center; padding: 60px 4% 60px 8%; z-index: 2; }
-  .hero-image {
-    flex: 1.2; position: relative;
-    background: url('images/DSCF2893.JPG') no-repeat center center;
-    background-size: cover;
-    min-height: 360px;
-  }
-  .hero-image::after { content: ""; position: absolute; top: 0; left: 0; width: 30%; height: 100%; background: linear-gradient(to right, var(--cream), transparent); }
+  /* ---------- HERO ---------- */
+  .hero { padding: calc(var(--nav-h) + clamp(36px, 6vw, 80px)) 0 clamp(48px, 7vw, 96px); border-bottom: var(--rule); }
+  .hero-grid { display: grid; grid-template-columns: minmax(0, 7fr) minmax(0, 5fr); grid-template-areas: "title photo" "body photo"; column-gap: clamp(32px, 5vw, 80px); align-items: start; }
+  .hero-title { grid-area: title; }
+  .hero-body { grid-area: body; }
+  .hero-photo { grid-area: photo; margin: 0; }
+  .hero .label.eyebrow { margin: 0 0 24px; }
+  h1 { font: 400 var(--fs-xl)/0.9 var(--serif); letter-spacing: -0.03em; margin: 0 0 28px; }
+  h1 em { font-style: italic; }
+  .lede { font: 400 var(--fs-ml)/1.5 var(--serif); max-width: 36ch; margin: 0 0 26px; }
+  .availability { display: flex; align-items: center; gap: 10px; margin: 0 0 26px; }
+  .availability .sq { width: 10px; height: 10px; background: var(--accent); flex: none; }
+  .hero .btn-row { margin-bottom: 14px; }
+  .hero-email { margin: 0 0 32px; }
+  .hero-email a { text-decoration: none; border-bottom: 1px solid var(--ink); }
+  .hero-email a:hover { color: var(--accent); border-color: var(--accent); }
+  .meta { display: grid; grid-template-columns: max-content 1fr; gap: 8px 20px; margin: 0; padding-top: 22px; border-top: var(--rule); max-width: 560px; }
+  .meta dt { padding-top: 3px; }
+  .meta dd { margin: 0; }
+  .hero-photo img { width: 100%; aspect-ratio: 4 / 5; object-fit: cover; object-position: center 22%; border: var(--rule); }
+  .hero-photo figcaption { display: flex; justify-content: space-between; gap: 12px; padding-top: 10px; }
 
-  h1 { font-size: clamp(2.8rem, 7.5vw, 6rem); font-weight: 900; line-height: 0.9; text-transform: uppercase; letter-spacing: -3px; margin: 0 0 15px; }
-  .subtitle { font-size: clamp(0.8rem, 1.05vw, 1.1rem); color: var(--slate); margin: 0 0 14px; text-transform: uppercase; letter-spacing: 0.6px; }
-  .subtitle .nb { display: inline-block; }
-  .edu { font-size: 0.8rem; font-weight: 700; color: var(--obsidian); margin: 0 0 18px; letter-spacing: 0.3px; line-height: 1.6; }
-  .edu span { color: var(--accent-green); padding: 0 6px; }
-  .availability {
-    display: inline-flex; align-items: center; gap: 10px; align-self: flex-start;
-    margin: 0 0 36px; padding: 8px 14px;
-    background: var(--white); border: 2px solid var(--obsidian);
-    font-size: 0.72rem; font-weight: 800; letter-spacing: 0.6px; text-transform: uppercase; line-height: 1.3;
-  }
-  .availability .dot { width: 9px; height: 9px; flex: none; border-radius: 50%; background: var(--accent-green); box-shadow: 0 0 0 0 rgba(40,167,69,0.5); animation: pulse 2.2s ease-out infinite; }
-  @keyframes pulse { 70% { box-shadow: 0 0 0 9px rgba(40,167,69,0); } 100% { box-shadow: 0 0 0 0 rgba(40,167,69,0); } }
+  /* ---------- BLOCKS (skills, resume) ---------- */
+  .block { padding: clamp(56px, 8vw, 100px) 0; border-bottom: var(--rule); }
+  .block-head { display: flex; flex-wrap: wrap; align-items: flex-end; justify-content: space-between; gap: 16px 24px; margin-bottom: 28px; }
+  .block-head h2 { margin: 0; }
+  .spec { margin: 0; border-top: var(--rule); }
+  .spec > div { display: grid; grid-template-columns: 180px minmax(0, 1fr); gap: 6px 24px; padding: 16px 0; border-bottom: var(--rule); }
+  .spec dt { padding-top: 3px; }
+  .spec dd { margin: 0; }
+  .inline { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; gap: 4px 0; }
+  .inline li:not(:last-child)::after { content: "/"; margin: 0 12px; }
 
-  .button-stack { display: flex; flex-direction: column; gap: 18px; width: 100%; max-width: 340px; }
-  .contact-line { margin: 26px 0 0; font-size: 0.85rem; font-weight: 700; color: var(--slate); line-height: 1.8; }
-  .contact-line a { text-decoration: none; border-bottom: 1px solid var(--line); }
-  .contact-line a:hover { color: var(--accent-green); border-color: var(--accent-green); }
-
-  .btn {
-    text-decoration: none; color: var(--obsidian);
-    padding: 17px 20px; background: var(--white); border: 2px solid var(--obsidian);
-    font-weight: 800; text-transform: uppercase; font-size: 0.75rem; letter-spacing: 0.3px;
-    display: inline-flex; align-items: center; justify-content: center; gap: 12px;
-    transition: .2s; box-shadow: 4px 4px 0 var(--obsidian);
-    cursor: pointer;
-  }
-  .btn-primary { background: var(--obsidian); color: #fff; }
-  .btn:hover { transform: translate(-2px, -2px); box-shadow: 7px 7px 0 var(--obsidian); }
-  .btn:active { transform: translate(2px, 2px); box-shadow: 2px 2px 0 var(--obsidian); }
-  .btn:focus-visible { outline: 3px solid var(--accent-green); outline-offset: 3px; }
-  .btn.small { padding: 12px 18px; font-size: 0.7rem; box-shadow: 3px 3px 0 var(--obsidian); }
-
-  /* =====================================================
-     SKILLS STRIP
-     ===================================================== */
-  .skills { padding: 34px 8%; background: var(--white); border-top: 2px solid var(--obsidian); border-bottom: 1px solid var(--line); }
-  .skills-inner { max-width: 1180px; margin: 0 auto; display: flex; align-items: center; flex-wrap: wrap; gap: 14px 28px; }
-  .skills .kicker { margin: 0; flex: none; }
-  .chips { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; gap: 10px; flex: 1 1 520px; }
-  .chips li { padding: 7px 12px; background: var(--cream); border: 2px solid var(--obsidian); font-size: 0.72rem; font-weight: 800; letter-spacing: 0.5px; text-transform: uppercase; line-height: 1.3; }
-
-  /* =====================================================
-     RESUME
-     ===================================================== */
-  .resume { padding: 100px 8% 60px; scroll-margin-top: var(--nav-h); }
-  .resume-head { display: flex; flex-wrap: wrap; align-items: flex-end; justify-content: space-between; gap: 20px; max-width: 900px; margin: 0 auto 28px; }
-  .resume-actions { display: flex; flex-wrap: wrap; gap: 14px; }
-  .resume-frame {
-    margin: 0 auto; background: var(--white);
-    border: 2px solid var(--obsidian);
-    box-shadow: 6px 6px 0 rgba(0,0,0,0.07);
-    max-width: 100%; overflow: hidden;
-    min-height: 200px;
-  }
+  .resume { scroll-margin-top: var(--nav-h); }
+  .resume-body { min-width: 0; }
+  .resume-frame { background: #fff; border: var(--rule); max-width: 100%; overflow: hidden; min-height: 200px; }
   .resume-frame canvas { display: block; width: 100%; height: auto; }
-  .resume-frame canvas + canvas { border-top: 1px solid var(--line); }
-  .resume-msg { padding: 40px 24px; text-align: center; color: var(--slate); font-size: 0.9rem; }
-  .resume-msg a { font-weight: 800; }
+  .resume-frame canvas + canvas { border-top: var(--rule); }
+  .resume-msg { padding: 40px 24px; text-align: center; background: var(--paper); }
+  .resume-msg a { font-weight: 600; }
 
-  /* =====================================================
-     CAROUSEL (continuous, infinite loop, swipeable)
-     ===================================================== */
-  .carousel-wrap { padding: 70px 0 100px; overflow: hidden; }
-  .carousel-label { padding: 0 8%; margin-bottom: 26px; }
+  /* ---------- PHOTO STRIP ---------- */
+  .carousel-wrap { padding: clamp(48px, 7vw, 88px) 0; border-bottom: var(--rule); overflow: hidden; }
+  .carousel-label { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: baseline; gap: 8px 24px; margin-bottom: 24px; }
+  .carousel-label h2 { margin: 0; }
   .carousel {
-    overflow: hidden;
-    -webkit-mask-image: linear-gradient(to right, transparent, #000 5%, #000 95%, transparent);
-            mask-image: linear-gradient(to right, transparent, #000 5%, #000 95%, transparent);
+    position: relative; overflow: hidden; min-height: 296px;
+    -webkit-mask-image: linear-gradient(to right, transparent, #000 4%, #000 96%, transparent);
+            mask-image: linear-gradient(to right, transparent, #000 4%, #000 96%, transparent);
     touch-action: pan-y; cursor: grab; -webkit-user-select: none; user-select: none;
   }
-  .carousel.dragging { cursor: grabbing; }
-  .carousel-track { display: flex; gap: 24px; width: max-content; padding: 6px 12px 14px; will-change: transform; }
-  .slide { flex: none; margin: 0; background: var(--white); border: 2px solid var(--obsidian); box-shadow: 4px 4px 0 var(--obsidian); }
+  /* while photos load, the strip shows a quiet placeholder; then all photos fade in together */
+  .carousel-loading { position: absolute; inset: 2px 0 34px; display: flex; align-items: center; justify-content: center; border-top: var(--rule); border-bottom: var(--rule); transition: opacity .4s ease; }
+  .carousel.shown .carousel-loading { opacity: 0; pointer-events: none; }
+  .carousel-track { display: flex; gap: 20px; width: max-content; padding: 2px 12px; will-change: transform; opacity: 0; transition: opacity .6s ease; }
+  .carousel.shown .carousel-track { opacity: 1; }
+  .slide { flex: none; margin: 0; }
   .slide:not(.ready) { display: none; }
   .slide[data-section] { cursor: pointer; }
   .carousel.dragging, .carousel.dragging .slide { cursor: grabbing; }
+  .slide img { height: 260px; width: auto; max-width: none; object-fit: cover; border: var(--rule); pointer-events: none; -webkit-user-drag: none; }
   .slide figcaption {
-    width: 0; min-width: 100%;            /* caption never makes the slide wider than its photo */
-    padding: 9px 12px; background: var(--white); border-top: 2px solid var(--obsidian);
-    font-size: 0.66rem; font-weight: 800; letter-spacing: 1.2px; text-transform: uppercase;
+    width: 0; min-width: 100%; padding-top: 10px;
+    font: 500 var(--fs-s)/1.3 var(--mono); letter-spacing: 0.06em; text-transform: uppercase;
     white-space: nowrap; overflow: hidden; text-overflow: ellipsis;
-    transition: background .2s, color .2s;
   }
-  .slide[data-section] figcaption::after { content: " \2192"; color: var(--accent-green); }
-  @media (hover: hover) { .slide[data-section]:hover figcaption { background: var(--obsidian); color: #fff; } }
-  .slide img { height: 270px; width: auto; max-width: none; object-fit: cover; pointer-events: none; -webkit-user-drag: none; }
+  .slide[data-section] figcaption::after { content: ""; display: inline-block; width: 12px; height: 12px; margin-left: 6px; vertical-align: -1px; background: var(--accent); -webkit-mask: var(--i-right) center / contain no-repeat; mask: var(--i-right) center / contain no-repeat; }
+  @media (hover: hover) { .slide[data-section]:hover figcaption { color: var(--accent); } }
   .carousel.static { overflow-x: auto; touch-action: auto; }
 
-  /* =====================================================
-     SECTIONS
-     ===================================================== */
-  .section { padding: 140px 8%; scroll-margin-top: var(--nav-h); border-top: 1px solid var(--line); background: var(--cream); }
-  .section.tone { background: var(--white); }
-  .section-inner {
-    max-width: 1180px; margin: 0 auto;
-    display: grid; grid-template-columns: 1fr 1fr; gap: 70px; align-items: center;
-  }
-  .section.flip .section-inner .media-frame { order: 2; }
-  /* no usable image yet: the section simply runs as clean text, no empty box */
-  .section.no-media .section-inner { grid-template-columns: 1fr; max-width: 820px; }
-  .section.no-media .media-frame { display: none; }
+  /* ---------- PROJECT SECTIONS: number column | text | photo ---------- */
+  .section { padding: clamp(64px, 9vw, 120px) 0; border-bottom: var(--rule); scroll-margin-top: var(--nav-h); }
+  .sec-grid { display: grid; grid-template-columns: 180px minmax(0, 1fr) minmax(0, 0.85fr); column-gap: clamp(28px, 4vw, 56px); align-items: start; }
+  .section.no-media .sec-grid { grid-template-columns: 180px minmax(0, 1fr); }
+  .section.no-media .sec-main { max-width: 860px; }
+  .section.no-media .media { display: none; }
 
-  .kicker { display: block; font-size: 0.72rem; font-weight: 800; letter-spacing: 1.6px; text-transform: uppercase; color: var(--accent-green); margin: 0 0 14px; }
-  h2 { font-size: clamp(1.9rem, 3.6vw, 2.9rem); font-weight: 900; line-height: 1.05; letter-spacing: -1.2px; margin: 0 0 20px; }
-  .summary { font-size: 1.02rem; color: var(--slate); margin: 0 0 18px; }
-  .highlights { list-style: none; padding: 0; margin: 0 0 30px; display: grid; gap: 9px; }
-  .highlights li { position: relative; padding-left: 22px; font-size: 0.93rem; color: var(--obsidian); }
-  .highlights li::before { content: ""; position: absolute; left: 0; top: 0.62em; width: 8px; height: 2px; background: var(--accent-green); }
+  .rail .idx { display: block; font: 400 var(--fs-idx)/0.85 var(--serif); letter-spacing: -0.02em; margin-bottom: 14px; }
+  .rail .kind { display: block; margin-bottom: 22px; }
+  .rail dl { margin: 0; }
+  .rail dd { margin: 2px 0 14px; line-height: 1.45; }
 
-  .media-frame {
-    position: relative; aspect-ratio: 4 / 3; overflow: hidden;
-    background: var(--cream); border: 2px solid var(--obsidian);
-    box-shadow: 7px 7px 0 rgba(0,0,0,0.08);
-  }
-  .media-frame > img { width: 100%; height: 100%; object-fit: cover; }
+  h2 { font: 400 var(--fs-l)/1.08 var(--serif); letter-spacing: -0.01em; margin: 0 0 18px; }
+  .summary { margin: 0 0 26px; max-width: 64ch; }
+
+  .figures { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); margin: 0 0 28px; border-top: var(--rule); border-left: var(--rule); }
+  .figures.f4 { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .figures > div { display: flex; flex-direction: column-reverse; justify-content: flex-end; gap: 8px; padding: 16px 16px 14px; border-right: var(--rule); border-bottom: var(--rule); }
+  .figures dd { margin: 0; font: 400 var(--fs-l)/1 var(--serif); white-space: nowrap; }
+  .figures dt { line-height: 1.4; }
+
+  .highlights { list-style: none; margin: 0 0 30px; padding: 0; display: grid; gap: 10px; max-width: 66ch; }
+  .highlights li { position: relative; padding-left: 22px; line-height: 1.55; }
+  .highlights li::before { content: ""; position: absolute; left: 0; top: 0.75em; width: 10px; height: 2px; background: var(--ink); }
+
+  .media { margin: 0; position: sticky; top: calc(var(--nav-h) + 32px); }
+  .media figcaption { display: flex; gap: 10px; padding-top: 10px; }
+  .media-frame { position: relative; display: block; aspect-ratio: 4 / 3; overflow: hidden; background: var(--paper); border: var(--rule); color: inherit; text-decoration: none; }
+  .media-frame > img { width: 100%; height: 100%; object-fit: cover; cursor: zoom-in; }
   .media-frame > img.contain { object-fit: contain; padding: 14px; }
-  .media-frame > img { cursor: zoom-in; }
-  .media-frame > img:focus-visible { outline: 3px solid var(--accent-green); outline-offset: -3px; }
+  .media-frame > img:focus-visible { outline: 2px solid var(--accent); outline-offset: -4px; }
   .media-frame canvas { position: absolute; top: 0; left: 0; width: 100%; height: auto; }
-  a.media-frame { display: block; color: inherit; text-decoration: none; cursor: zoom-in; }
-  .frame-fallback {
-    display: none; position: absolute; inset: 0;
-    flex-direction: column; align-items: center; justify-content: center; gap: 10px;
-    color: var(--slate); font-size: 0.72rem; font-weight: 800; letter-spacing: 1.4px; text-transform: uppercase;
-    background: repeating-linear-gradient(135deg, #f1f1ed, #f1f1ed 14px, #f6f6f3 14px, #f6f6f3 28px);
-  }
-  .frame-fallback i { font-size: 1.6rem; }
+  a.media-frame { cursor: zoom-in; }
+  .frame-fallback { display: none; position: absolute; inset: 0; align-items: center; justify-content: center; background: repeating-linear-gradient(135deg, var(--paper) 0 11px, var(--ink) 11px 12px); }
+  .frame-fallback span { padding: 8px 12px; background: var(--paper); border: var(--rule); }
   .media-frame.missing > img { display: none; }
   .media-frame.missing .frame-fallback { display: flex; }
 
-  /* =====================================================
-     DETAILS OVERLAY (scrollable, for long write-ups)
-     ===================================================== */
-  .overlay {
-    position: fixed; inset: 0; z-index: 500;
-    display: none; align-items: center; justify-content: center;
-    background: rgba(26, 26, 26, 0.55);
-    -webkit-backdrop-filter: blur(6px); backdrop-filter: blur(6px);
-    padding: 24px;
-  }
+  /* report list (Technical Reports) */
+  .doc-list { list-style: none; margin: 0; padding: 0; border-top: var(--rule); }
+  .doc-list li { display: grid; grid-template-columns: minmax(0, 1fr) auto; align-items: center; gap: 10px 28px; padding: 20px 0; border-bottom: var(--rule); }
+  .doc-list h3 { margin: 4px 0 2px; font: 600 var(--fs-m)/1.4 var(--sans); }
+  .doc-list p { margin: 0; }
+
+  /* certifications table */
+  .cert-table { margin: 0; border-top: var(--rule); }
+  .cert-table > div { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 4px 20px; padding: 14px 0; border-bottom: var(--rule); }
+  .cert-table dt { font-weight: 600; }
+  .cert-table dt small { display: block; font-size: var(--fs-m); font-weight: 400; }
+  .cert-table dd { margin: 0; padding-top: 3px; }
+
+  /* ---------- FOOTER ---------- */
+  footer { padding: clamp(64px, 9vw, 112px) 0 28px; }
+  .foot-grid { padding-bottom: clamp(48px, 7vw, 80px); border-bottom: var(--rule); }
+  .foot-grid h2 { margin: 14px 0 12px; }
+  .foot-mail { display: inline-block; margin-bottom: 30px; font: italic 400 var(--fs-l)/1.2 var(--serif); text-decoration: none; border-bottom: 1px solid var(--ink); overflow-wrap: anywhere; }
+  .foot-mail:hover { color: var(--accent); border-color: var(--accent); }
+  .colophon { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 8px 24px; padding-top: 22px; }
+
+  /* ---------- DETAILS PANEL (drawer on desktop, bottom sheet on phones) ---------- */
+  .overlay { position: fixed; inset: 0; z-index: 500; display: none; justify-content: flex-end; background: rgba(23, 21, 15, 0.5); }
   .overlay.open { display: flex; animation: fade .2s ease; }
   @keyframes fade { from { opacity: 0; } to { opacity: 1; } }
-  .sheet {
-    background: var(--cream); width: 100%; max-width: 880px; max-height: 90vh; max-height: 90dvh;
-    display: flex; flex-direction: column; overflow: hidden;
-    border: 2px solid var(--obsidian); box-shadow: 10px 10px 0 rgba(0,0,0,0.25);
-  }
-  .sheet-head { display: flex; align-items: flex-start; justify-content: space-between; gap: 20px; padding: 26px 30px 20px; border-bottom: 2px solid var(--obsidian); background: var(--white); }
-  .sheet-head h3 { margin: 0; font-size: 1.5rem; font-weight: 900; letter-spacing: -0.6px; line-height: 1.15; }
-  .sheet-head .kicker { margin-bottom: 8px; }
-  .close-btn { flex: none; width: 44px; height: 44px; border: 2px solid var(--obsidian); background: var(--white); cursor: pointer; font-size: 1.1rem; box-shadow: 3px 3px 0 var(--obsidian); }
-  .close-btn:hover { background: var(--obsidian); color: #fff; }
-  .sheet-body:focus-visible { outline: 3px solid var(--accent-green); outline-offset: -3px; }
-  .sheet-body { flex: 1 1 auto; min-height: 0; padding: 30px; overflow-y: auto; -webkit-overflow-scrolling: touch; overscroll-behavior: contain; touch-action: pan-y; }
-  .sheet-body p { color: var(--slate); margin: 0 0 18px; font-size: 0.98rem; line-height: 1.65; }
-  .sheet-body h4 { margin: 28px 0 14px; font-size: 0.72rem; font-weight: 800; letter-spacing: 1.6px; text-transform: uppercase; }
-  /* long-form write-ups: <h5> subheadings, <p> paragraphs, <ul class="detail-list"> bullets */
-  .sheet-body h5 { margin: 30px 0 10px; font-size: 1.05rem; font-weight: 800; letter-spacing: -0.2px; }
+  @keyframes slide-in { from { transform: translateX(32px); } to { transform: none; } }
+  @keyframes slide-up { from { transform: translateY(32px); } to { transform: none; } }
+  .sheet { width: min(760px, 100%); height: 100%; background: var(--paper); border-left: var(--rule); display: flex; flex-direction: column; animation: slide-in .25s cubic-bezier(0.22, 1, 0.36, 1); }
+  .sheet-head { display: flex; align-items: flex-start; justify-content: space-between; gap: 20px; padding: 24px 30px 20px; border-bottom: var(--rule); }
+  .sheet-head .label { display: block; margin-bottom: 8px; }
+  .sheet-head h3 { margin: 0; font: 400 var(--fs-l)/1.12 var(--serif); }
+  .sheet-body { flex: 1 1 auto; min-height: 0; padding: 28px 30px 48px; overflow-y: auto; -webkit-overflow-scrolling: touch; overscroll-behavior: contain; touch-action: pan-y; }
+  .sheet-body:focus-visible { outline: 2px solid var(--accent); outline-offset: -3px; }
+  .sheet-body p { margin: 0 0 16px; line-height: 1.65; max-width: 64ch; }
+  .sheet-body h5 { margin: 28px 0 6px; font: 600 var(--fs-m)/1.4 var(--sans); }
   .sheet-body h5:first-child { margin-top: 0; }
-  .sheet-body ul.detail-list { margin: 0 0 22px; padding-left: 20px; color: var(--slate); font-size: 0.96rem; line-height: 1.6; }
-  .sheet-body ul.detail-list li { margin-bottom: 8px; }
-  .sheet-body ul.detail-list li::marker { color: var(--accent-green); }
-  .file-list { display: grid; gap: 12px; }
-  .file {
-    display: grid; grid-template-columns: 44px 1fr auto; gap: 16px; align-items: center;
-    padding: 14px 18px; background: var(--white); border: 1px solid var(--line); text-decoration: none;
-    transition: .2s;
-  }
-  .file:hover { border-color: var(--obsidian); transform: translateX(3px); }
-  .file.static { cursor: default; }
-  .file.static:hover { border-color: var(--line); transform: none; }
-  .file .ficon { width: 44px; height: 44px; display: grid; place-items: center; background: var(--cream); font-size: 1.15rem; }
-  .file strong { display: block; font-size: 0.92rem; font-weight: 800; }
-  .file small { display: block; color: var(--slate); font-size: 0.82rem; line-height: 1.4; margin-top: 2px; }
-  .file .go { color: var(--slate); font-size: 0.85rem; }
-  .thumb-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(190px, 1fr)); gap: 16px; }
-  .thumb { display: block; text-decoration: none; background: var(--white); border: 1px solid var(--line); transition: .2s; }
-  .thumb:hover { border-color: var(--obsidian); transform: translateY(-3px); }
-  .thumb img { width: 100%; aspect-ratio: 4 / 3; object-fit: cover; }
-  .thumb span { display: block; padding: 10px 12px; font-size: 0.78rem; font-weight: 700; line-height: 1.35; }
+  .sheet-body h4 { margin: 34px 0 0; padding-bottom: 10px; border-bottom: var(--rule); font: 500 var(--fs-s)/1.4 var(--mono); letter-spacing: 0.06em; text-transform: uppercase; }
+  .sheet-body ul.detail-list { margin: 0 0 18px; padding-left: 20px; line-height: 1.6; }
+  .sheet-body ul.detail-list li { margin-bottom: 6px; }
+  .sheet-body ul.detail-list li::marker { color: var(--accent); }
+  .file { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 6px 20px; align-items: center; padding: 16px 0; border-bottom: var(--rule); text-decoration: none; }
+  .file strong { display: block; font-weight: 600; }
+  .file small { display: block; font-size: var(--fs-m); line-height: 1.5; }
+  .file .go { display: inline-flex; align-items: center; gap: 8px; padding: 8px 12px; border: 2px solid var(--ink); font-weight: 600; white-space: nowrap; transition: background .15s, color .15s; }
+  a.file:hover .go { background: var(--ink); color: var(--paper); }
+  .thumb-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(200px, 1fr)); gap: 22px 18px; padding-top: 18px; }
+  .thumb { display: block; text-decoration: none; }
+  .thumb img { width: 100%; aspect-ratio: 4 / 3; object-fit: cover; border: var(--rule); }
+  .thumb span { display: block; padding-top: 8px; line-height: 1.45; }
+  .thumb:hover span { color: var(--accent); }
 
-  /* =====================================================
-     PHOTO VIEWER (opens from the section photos and the photo tiles in the details panels)
-     ===================================================== */
-  .viewer {
-    position: fixed; inset: 0; z-index: 800;
-    display: none; flex-direction: column;
-    background: rgba(20, 20, 20, 0.96); color: #fff;
-    padding: env(safe-area-inset-top) env(safe-area-inset-right) env(safe-area-inset-bottom) env(safe-area-inset-left);
-  }
+  /* ---------- PHOTO VIEWER ---------- */
+  .viewer { position: fixed; inset: 0; z-index: 800; display: none; flex-direction: column; background: var(--ink); color: var(--paper); padding: env(safe-area-inset-top) env(safe-area-inset-right) env(safe-area-inset-bottom) env(safe-area-inset-left); }
   .viewer.open { display: flex; animation: fade .2s ease; }
-  .v-top { display: flex; align-items: center; gap: 16px; padding: 14px 18px; }
-  .v-count { margin-right: auto; font-size: 0.72rem; font-weight: 800; letter-spacing: 1.4px; text-transform: uppercase; }
-  .v-open { display: inline-flex; align-items: center; gap: 8px; padding-bottom: 2px; color: #fff; text-decoration: none; border-bottom: 1px solid rgba(255,255,255,0.4); font-size: 0.7rem; font-weight: 800; letter-spacing: 1px; text-transform: uppercase; }
-  .v-open:hover { border-color: #fff; }
-  .v-btn {
-    width: 48px; height: 48px; flex: none; display: grid; place-items: center;
-    background: var(--white); color: var(--obsidian); border: 2px solid var(--obsidian);
-    box-shadow: 3px 3px 0 rgba(0,0,0,0.45); font-size: 1.05rem; cursor: pointer;
-    transition: transform .15s, box-shadow .15s;
-  }
-  .v-btn:hover { transform: translate(-1px, -1px); box-shadow: 5px 5px 0 rgba(0,0,0,0.45); }
-  .v-btn:focus-visible, .v-open:focus-visible { outline: 3px solid var(--accent-green); outline-offset: 3px; }
+  .v-top { display: flex; align-items: center; gap: 16px; padding: 14px 18px; border-bottom: 1px solid var(--paper); }
+  .v-count { margin-right: auto; }
+  .v-open { display: inline-flex; align-items: center; gap: 8px; color: var(--paper); text-decoration: none; border-bottom: 1px solid var(--paper); padding-bottom: 2px; }
+  .v-open:hover { color: var(--accent); border-color: var(--accent); }
+  .v-btn { width: 46px; height: 46px; flex: none; display: grid; place-items: center; background: var(--ink); color: var(--paper); border: 2px solid var(--paper); font-size: var(--fs-ml); cursor: pointer; transition: background .15s, color .15s; }
+  .v-btn:hover { background: var(--paper); color: var(--ink); }
   .v-stage { position: relative; flex: 1 1 auto; min-height: 0; touch-action: pan-y pinch-zoom; -webkit-user-select: none; user-select: none; }
-  .v-prev, .v-next { position: absolute; top: 50%; margin-top: -24px; z-index: 2; }
+  .v-prev, .v-next { position: absolute; top: 50%; margin-top: -23px; z-index: 2; }
   .v-prev { left: 14px; }
   .v-next { right: 14px; }
-  .v-img {
-    position: absolute; top: 0; right: 0; bottom: 0; left: 0; margin: auto;
-    max-width: calc(100% - 152px); max-height: 100%; width: auto; height: auto;
-    background: #111; box-shadow: 0 10px 40px rgba(0,0,0,0.45);
-    transition: opacity .18s ease, transform .18s ease; will-change: transform, opacity;
-    -webkit-user-drag: none; user-select: none;
-  }
+  .v-img { position: absolute; top: 24px; right: 0; bottom: 24px; left: 0; margin: auto; max-width: calc(100% - 152px); max-height: calc(100% - 48px); width: auto; height: auto; transition: opacity .18s ease, transform .18s ease; will-change: transform, opacity; -webkit-user-drag: none; user-select: none; }
   .v-img.hide { opacity: 0; }
   .v-img.dragging { transition: none; }
-  .v-cap { margin: 0; padding: 14px 24px 22px; min-height: 3.6em; text-align: center; font-size: 0.8rem; font-weight: 700; line-height: 1.45; color: rgba(255,255,255,0.88); }
+  .v-cap { margin: 0; padding: 14px 24px 20px; min-height: 3.4em; text-align: center; border-top: 1px solid var(--paper); }
   .viewer.single .v-prev, .viewer.single .v-next { display: none; }
   .viewer.single .v-img { max-width: calc(100% - 32px); }
 
-  /* =====================================================
-     TOAST
-     ===================================================== */
-  .toast {
-    position: fixed; left: 50%; bottom: max(28px, env(safe-area-inset-bottom));
-    transform: translate(-50%, 24px); opacity: 0; pointer-events: none;
-    z-index: 9000; max-width: calc(100vw - 32px);
-    display: flex; align-items: center; gap: 12px;
-    padding: 15px 22px; background: var(--white); color: var(--obsidian);
-    border: 2px solid var(--obsidian); box-shadow: 4px 4px 0 var(--obsidian);
-    font-weight: 800; font-size: 0.75rem; text-transform: uppercase; letter-spacing: 0.3px;
-    transition: opacity .25s ease, transform .25s ease;
-  }
+  /* ---------- TOAST ---------- */
+  .toast { position: fixed; left: 50%; bottom: max(28px, env(safe-area-inset-bottom)); transform: translate(-50%, 24px); opacity: 0; pointer-events: none; z-index: 9000; max-width: calc(100vw - 32px); display: flex; align-items: center; gap: 12px; padding: 14px 20px; background: var(--ink); color: var(--paper); transition: opacity .25s ease, transform .25s ease; }
   .toast.show { opacity: 1; transform: translate(-50%, 0); }
-  .toast i { color: var(--accent-green); font-size: 1rem; }
+  .toast .sq { width: 8px; height: 8px; background: var(--accent); flex: none; }
 
-  /* =====================================================
-     FOOTER
-     ===================================================== */
-  footer { background: var(--white); border-top: 2px solid var(--obsidian); padding: 70px 5%; text-align: center; }
-  .footer-logo { font-weight: 900; text-transform: uppercase; font-size: 1.2rem; letter-spacing: -1px; margin-bottom: 8px; }
-  .footer-tagline { font-size: 0.8rem; color: var(--slate); text-transform: uppercase; margin-bottom: 30px; }
-  .footer-actions { display: flex; flex-wrap: wrap; justify-content: center; gap: 16px; }
-  .footer-contact { margin: 28px 0 0; font-size: 0.88rem; font-weight: 700; color: var(--slate); line-height: 1.9; }
-  .footer-contact a { text-decoration: none; border-bottom: 1px solid var(--line); }
-  .footer-contact a:hover { color: var(--accent-green); border-color: var(--accent-green); }
-  .footer-social { margin-top: 20px; display: flex; justify-content: center; gap: 22px; font-size: 1.25rem; }
-  .footer-social a { text-decoration: none; transition: color .2s; }
-  .footer-social a:hover { color: var(--accent-green); }
-  .to-top { margin-top: 30px; display: inline-block; font-size: 0.75rem; font-weight: 800; text-transform: uppercase; text-decoration: none; letter-spacing: 1px; }
-  .to-top:hover { color: var(--accent-green); }
-
-  /* =====================================================
-     RESPONSIVE
-     ===================================================== */
+  /* ---------- RESPONSIVE ---------- */
   @media (max-width: 1280px) {
-    .tab { font-size: 0.76rem; padding: 17px 9px; letter-spacing: 0.2px; }
-    .tab-home, .tab-resume { padding-left: 14px; padding-right: 14px; }
+    .tab { padding: 0 11px; letter-spacing: 0.04em; }
+    .sec-grid { grid-template-columns: 150px minmax(0, 1fr) minmax(0, 0.8fr); }
+    .section.no-media .sec-grid { grid-template-columns: 150px minmax(0, 1fr); }
   }
-
-  /* Tablet + phone: bars / HOME / green text, and a list of ALL tabs */
   @media (max-width: 1100px) {
-    :root { --nav-h: 58px; }
-    /* solid bar (no blur) so the menu opens instantly */
-    .topbar { background: var(--cream); -webkit-backdrop-filter: none; backdrop-filter: none; transform: none; transition: opacity 0.6s ease; }
-    .mobile-bar {
-      display: flex; align-items: center; gap: 12px; height: 58px;
-      padding: 0 max(5%, env(safe-area-inset-left));
-    }
+    .mobile-bar { display: flex; align-items: center; gap: 14px; height: 56px; padding: 0 var(--gutter); }
     .mobile-bar button, .mobile-bar a { touch-action: manipulation; -webkit-tap-highlight-color: transparent; }
-    .mobile-bar .bars { width: 42px; height: 42px; display: grid; place-items: center; background: var(--obsidian); color: #fff; font-size: 1.05rem; border: 0; cursor: pointer; flex: none; }
-    .mobile-bar .home-btn { font-weight: 900; font-size: 0.95rem; text-transform: uppercase; letter-spacing: 0.6px; text-decoration: none; color: var(--obsidian); padding: 12px 6px; flex: none; }
-    .mobile-bar .current { margin-left: auto; flex: 1 1 auto; min-width: 0; background: transparent; border: 0; cursor: pointer; color: var(--accent-green); font-weight: 800; font-size: 0.74rem; text-transform: uppercase; letter-spacing: 0.4px; text-align: right; line-height: 1.2; padding: 12px 0; }
-
-    /* menu panel is always rendered (just hidden) so opening is immediate */
+    .bars { width: 40px; height: 40px; flex: none; position: relative; border: 2px solid var(--ink); background: var(--paper); cursor: pointer; padding: 0; }
+    .bars span { position: absolute; left: 9px; right: 9px; height: 2px; background: var(--ink); transition: transform .15s, opacity .15s; }
+    .bars span:nth-child(1) { top: 11px; }
+    .bars span:nth-child(2) { top: 17px; }
+    .bars span:nth-child(3) { top: 23px; }
+    .topbar.open .bars span:nth-child(1) { transform: translateY(6px) rotate(45deg); }
+    .topbar.open .bars span:nth-child(2) { opacity: 0; }
+    .topbar.open .bars span:nth-child(3) { transform: translateY(-6px) rotate(-45deg); }
+    .home-btn { flex: none; padding: 12px 4px; text-decoration: none; font: 500 var(--fs-s)/1 var(--mono); letter-spacing: 0.06em; text-transform: uppercase; }
+    .current { margin-left: auto; flex: 1 1 auto; min-width: 0; padding: 12px 0; background: transparent; border: 0; cursor: pointer; text-align: right; color: var(--accent); font: 500 var(--fs-s)/1.25 var(--mono); letter-spacing: 0.06em; text-transform: uppercase; }
     .tabs {
-      display: grid; grid-template-columns: 1fr; max-width: none;
+      display: block; height: auto; max-width: none; padding: 0;
       position: fixed; left: 0; right: 0; top: var(--nav-h);
       max-height: calc(100vh - var(--nav-h)); max-height: calc(100dvh - var(--nav-h));
       overflow-y: auto; -webkit-overflow-scrolling: touch;
-      background: var(--cream); border-bottom: 2px solid var(--obsidian);
-      box-shadow: 0 12px 24px rgba(0,0,0,0.12);
+      background: var(--paper); border-top: var(--rule); border-bottom: var(--rule);
       visibility: hidden; opacity: 0; transform: translateY(-6px); pointer-events: none;
       transition: opacity .1s ease, transform .1s ease, visibility 0s linear .1s;
     }
-    .topbar.open .tabs {
-      visibility: visible; opacity: 1; transform: none; pointer-events: auto;
-      transition: opacity .1s ease, transform .1s ease, visibility 0s;
-    }
-    .tab {
-      justify-content: flex-start; text-align: left;
-      padding: 19px 5%; font-size: 0.95rem; letter-spacing: 0.3px;
-      border-left: 5px solid transparent; border-bottom: 1px solid var(--line); margin-bottom: 0;
-      transition: none;
-    }
-    .tab.active { border-left-color: var(--accent-green); border-bottom-color: var(--line); background: var(--white); }
+    .topbar.open .tabs { visibility: visible; opacity: 1; transform: none; pointer-events: auto; transition: opacity .1s ease, transform .1s ease, visibility 0s; }
+    .tab, .tab:first-child, .tab.first-section { display: flex; margin: 0; padding: 18px var(--gutter); gap: 14px; border: 0; border-bottom: var(--rule); white-space: normal; transition: none; }
+    .tab:last-child { border-bottom: 0; }
+    .tab .t-num { min-width: 22px; color: var(--accent); }
+    .tab.active::after { left: 0; right: auto; top: 0; bottom: 0; width: 4px; height: auto; }
 
-    .hero { flex-direction: column-reverse; min-height: 0; }
-    .hero-image { flex: none; height: 52vh; min-height: 300px; background-position: center 25%; }
-    .hero-image::after { width: 100%; height: 35%; top: auto; bottom: 0; background: linear-gradient(to top, var(--cream), transparent); }
-    .hero-text { padding: 30px 24px 70px; text-align: center; align-items: center; }
-    h1 { letter-spacing: -2px; }
-    .subtitle { font-size: 1rem; }
-    .availability { align-self: center; }
-    .skills { padding: 30px 24px; }
+    .hero-grid { grid-template-columns: minmax(0, 1fr); grid-template-areas: "title" "photo" "body"; }
+    .hero-photo { margin: 0 0 30px; max-width: 520px; }
 
-    .resume { padding: 80px 24px 40px; }
-    .carousel-label { padding: 0 24px; }
-    .section { padding: 100px 24px; }
-    .section-inner { grid-template-columns: 1fr; gap: 36px; }
-    /* stacked layout: title + description first, photo underneath */
-    .section-inner .copy { order: 1; }
-    .section-inner .media-frame,
-    .section.flip .section-inner .media-frame { order: 2; }
+    /* sections stack: number row, then text, then photo */
+    .sec-grid, .section.no-media .sec-grid { grid-template-columns: minmax(0, 1fr); }
+    .rail { display: flex; flex-wrap: wrap; align-items: baseline; gap: 4px 16px; margin-bottom: 24px; padding-bottom: 16px; border-bottom: var(--rule); }
+    .rail .idx, .rail .kind { margin: 0; }
+    .rail dl { flex-basis: 100%; display: flex; flex-wrap: wrap; gap: 6px 28px; margin-top: 10px; }
+    .rail dd { margin-bottom: 0; }
+    .media { position: static; margin-top: 34px; max-width: 720px; }
   }
-
   @media (max-width: 600px) {
-    h1 { font-size: 2.6rem; letter-spacing: -1.5px; }
-    .subtitle { font-size: 0.95rem; }
-    .edu { font-size: 0.74rem; margin-bottom: 14px; }
-    .availability { margin-bottom: 28px; font-size: 0.68rem; }
-    .skills { padding: 28px 20px; }
-    .chips li { padding: 6px 10px; font-size: 0.66rem; }
+    .btn-row { flex-direction: column; }
+    .btn-row .btn { width: 100%; justify-content: space-between; }
+    .meta { grid-template-columns: 1fr; gap: 2px; }
+    .meta dd { margin-bottom: 10px; }
+    .spec > div { grid-template-columns: 1fr; }
+    .figures, .figures.f4 { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    .figures:not(.f4) > div:last-child { grid-column: 1 / -1; }   /* 3 numbers: two on top, one full-width below */
+    .figures > div { padding: 14px 12px 12px; }
+    .doc-list li { grid-template-columns: 1fr; }
+    .doc-list .btn { justify-self: start; }
+    .slide img { height: 190px; }
+    .carousel { min-height: 226px; }
+    .carousel-track { gap: 14px; }
+    .overlay { align-items: flex-end; }
+    .sheet { height: auto; max-height: 94vh; max-height: 94dvh; border-left: 0; border-top: var(--rule); animation-name: slide-up; }
+    .sheet-head { padding: 18px 18px 16px; }
+    .sheet-body { padding: 22px 18px 36px; }
+    .file { grid-template-columns: 1fr; }
+    .file .go { justify-self: start; }
+    .thumb-grid { grid-template-columns: 1fr 1fr; gap: 18px 12px; }
     .v-top { padding: 12px 14px; gap: 12px; }
-    .v-btn { width: 44px; height: 44px; }
-    .v-prev, .v-next { margin-top: -22px; }
+    .v-btn { width: 42px; height: 42px; }
+    .v-prev, .v-next { margin-top: -21px; }
     .v-prev { left: 8px; }
     .v-next { right: 8px; }
-    .v-img { max-width: calc(100% - 16px); }
-    .viewer.single .v-img { max-width: calc(100% - 16px); }
-    .v-cap { padding: 12px 18px 18px; font-size: 0.76rem; }
-    .slide img { height: 200px; }
-    .carousel-track { gap: 16px; }
-    .section { padding: 90px 20px; }
-    .resume { padding: 70px 16px 30px; }
-    .overlay { padding: 0; align-items: flex-end; }
-    .sheet { max-height: 94vh; max-height: 94dvh; border-left: 0; border-right: 0; border-bottom: 0; }
-    .sheet-head { padding: 20px 18px 16px; }
-    .sheet-head h3 { font-size: 1.25rem; }
-    .sheet-body { padding: 22px 18px 30px; }
-    .file { grid-template-columns: 40px 1fr; padding: 12px 14px; }
-    .file .go { display: none; }
-    .btn.small { width: 100%; }
+    .v-img, .viewer.single .v-img { max-width: calc(100% - 16px); }
+    .cert-table > div { grid-template-columns: 1fr; }
   }
-
   @media (prefers-reduced-motion: reduce) {
     html { scroll-behavior: auto; }
-    .availability .dot { animation: none; }
-    .v-img { transition: none; }
+    .v-img, .sheet { transition: none; animation: none; }
   }
 </style>
 </head>
 <body>
 
+<!-- =====================================================================
+     EDITING GUIDE  (everything you change day to day is in <body> below)
+
+     All photos and files live in the  images/  folder. File names must match
+     exactly, capital letters and spaces included.
+
+     CHANGE A SECTION'S MAIN PHOTO
+       Find the section (search for "SECTION 01", "SECTION 02", ...), then change
+       the file name in   <img src="images/....">   and the caption under it.
+
+     ADD A PHOTO TO A SECTION'S "DETAILS & FILES" PANEL
+       Each section's panel sits directly under it (search "PANEL 01", ...).
+       Copy this line into its  <div class="thumb-grid">  and change the
+       file name (twice) and the caption:
+         <a class="thumb" href="images/NEW.jpg" target="_blank" rel="noopener"><img loading="lazy" src="images/NEW.jpg" alt=""><span>Caption</span></a>
+       New photos also join the scrolling photo strip automatically.
+
+     ADD A FILE (PDF, spreadsheet, link) TO A PANEL
+       Copy this block into the panel's  <div class="file-list">:
+         <a class="file" href="images/NEW.pdf" target="_blank" rel="noopener">
+           <span><strong>File title</strong><small>One-line description.</small></span>
+           <span class="go">Open <i class="ico ico-ne"></i></span>
+         </a>
+       If a panel has no <div class="file-list"> yet, add
+         <h4>Documents</h4> <div class="file-list"> ... </div>
+
+     ADD A REPORT TO TECHNICAL REPORTS (SECTION 05)
+       Copy one <li> ... </li> inside <ul class="doc-list"> and change it.
+
+     LEFT COLUMN (RAIL)
+       Each section's left column holds only the big number and the small
+       label (e.g. "Independent project"). Role, place and dates live in the
+       resume and in each details panel's header (data-kicker).
+
+     CHANGE TEXT
+       Write in the impersonal third person, like a report ("was designed", "is being built"); no I, he or Samuel. Edit the words between the tags. Use &amp; for "&". Numbers in the boxes
+       are <dd>; the small text under them is <dt>.
+
+     ICONS
+       <i class="ico ico-ne"></i> opens elsewhere, ico-right, ico-down, ico-up.
+     ===================================================================== -->
+
 <!-- ================= PRELOADER ================= -->
 <div id="preloader">
   <div class="loader-wrap">
     <div class="fading-elements">
-      <svg class="loader-svg" viewBox="0 0 130 130"><circle id="progress-circle" cx="65" cy="65" r="58"></circle></svg>
-      <div class="white-disk"></div>
-      <div class="pun-text">Preparing for departure</div>
+      <svg class="loader-svg" viewBox="0 0 130 130" aria-hidden="true"><circle class="track" cx="65" cy="65" r="58"></circle><circle class="bar" id="progress-circle" cx="65" cy="65" r="58"></circle></svg>
+      <div class="pun-text label">Preparing for departure</div>
     </div>
-    <i id="flying-plane" class="fas fa-plane"></i>
+    <svg id="flying-plane" viewBox="0 0 24 24" aria-hidden="true"><path d="M22 12c0-.9-.8-1.5-1.8-1.5h-5.6L9.6 3H7.6l2.5 7.5H5.2L3.4 8H1.9l1 4-1 4h1.5l1.8-2.5h4.9L7.6 21h2l5-7.5h5.6c1 0 1.8-.6 1.8-1.5z"/></svg>
   </div>
 </div>
 
-<!-- ================= TOP BAR (fixed, outside the blurred wrapper) ================= -->
+<!-- ================= TOP BAR =================
+     Tab order must match the section order below. Each section tab has a number,
+     a full title (phone menu) and a short label (desktop bar). -->
 <header class="topbar" id="topbar">
-  <!-- Mobile bar: bars + green text open the section list; HOME scrolls to the top -->
   <div class="mobile-bar">
-    <button class="bars" id="menu-btn" aria-expanded="false" aria-controls="tabs" aria-label="Open sections menu"><i class="fas fa-bars" id="menu-icon"></i></button>
+    <button class="bars" id="menu-btn" aria-expanded="false" aria-controls="tabs" aria-label="Open sections menu"><span></span><span></span><span></span></button>
     <a class="home-btn" href="#top">Home</a>
     <button class="current" id="menu-current" aria-expanded="false" aria-controls="tabs">Tap for portfolio!</button>
   </div>
-  <!-- Tab order here must match the section order on the page below -->
   <nav class="tabs" id="tabs" aria-label="Sections">
-    <a class="tab tab-home" href="#top"><i class="fas fa-house"></i>Home</a>
-    <a class="tab tab-resume" href="#resume">Resume</a>
-    <!-- Each tab has a short label for the desktop bar (t-short) and the full title for the phone menu (t-full). -->
-    <a class="tab" href="#rocketry" title="Swamp Launch Rocketry"><span class="t-full">Swamp Launch Rocketry</span><span class="t-short">Rocketry</span></a>
-    <a class="tab" href="#windtunnel" title="Wind Tunnel Test Engineer"><span class="t-full">Wind Tunnel Test Engineer</span><span class="t-short">Wind Tunnel</span></a>
-    <a class="tab" href="#uas" title="Personal UAS Project"><span class="t-full">Personal UAS Project</span><span class="t-short">UAS Project</span></a>
-    <a class="tab" href="#garney" title="Garney Internship"><span class="t-full">Garney Internship</span><span class="t-short">Garney</span></a>
-    <a class="tab" href="#aerospace" title="Aerospace Analysis Reports"><span class="t-full">Aerospace Analysis Reports</span><span class="t-short">Analysis Reports</span></a>
-    <a class="tab" href="#mechanics" title="Mechanics of Materials Laboratory"><span class="t-full">Mechanics of Materials Laboratory</span><span class="t-short">Materials Lab</span></a>
-    <a class="tab" href="#certifications"><span class="t-full">Certifications</span><span class="t-short">Certifications</span></a>
+    <a class="tab tab-home" href="#top"><span class="brand">S. Crabbendam</span></a>
+    <a class="tab tab-resume" href="#resume"><span class="t-full">Resume</span><span class="t-short">Resume</span></a>
+    <a class="tab first-section" href="#uas" title="Fixed-Wing UAV"><span class="t-num">01</span><span class="t-full">Fixed-Wing UAV</span><span class="t-short">UAV</span></a>
+    <a class="tab" href="#rocketry" title="Swamp Launch Rocketry"><span class="t-num">02</span><span class="t-full">Swamp Launch Rocketry</span><span class="t-short">Rocketry</span></a>
+    <a class="tab" href="#windtunnel" title="Wind Tunnel Test Engineer"><span class="t-num">03</span><span class="t-full">Wind Tunnel Test Engineer</span><span class="t-short">Wind Tunnel</span></a>
+    <a class="tab" href="#garney" title="Garney Construction Internship"><span class="t-num">04</span><span class="t-full">Garney Construction Internship</span><span class="t-short">Garney</span></a>
+    <a class="tab" href="#reports" title="Technical Reports"><span class="t-num">05</span><span class="t-full">Technical Reports</span><span class="t-short">Reports</span></a>
+    <a class="tab" href="#certifications" title="Certifications"><span class="t-num">06</span><span class="t-full">Certifications</span><span class="t-short">Certifications</span></a>
   </nav>
 </header>
 
 <div id="main-wrapper">
 
-  <!-- ================= HERO ================= -->
+  <!-- ================= HERO (top of page) ================= -->
   <section class="hero" id="top">
-    <div class="hero-text">
-      <h1>Samuel <br>Crabbendam</h1>
-      <p class="subtitle"><span class="nb">Aerospace Engineering Student</span> <span class="nb">&amp; Private Pilot</span></p>
-      <p class="edu">University of Florida<span>&middot;</span>B.S. Aerospace Engineering<span>&middot;</span>Graduating May 2028<span>&middot;</span>GPA 3.6</p>
-      <!-- Availability line: edit the wording here when it changes. -->
-      <p class="availability"><span class="dot" aria-hidden="true"></span>Seeking Summer 2027 engineering internships</p>
-      <div class="button-stack">
-        <a href="#resume" class="btn btn-primary"><i class="fas fa-file-lines"></i><span>View Resume</span></a>
-        <a href="mailto:crabbendams@gmail.com" class="btn"><i class="fas fa-envelope"></i><span>Email Me</span></a>
-        <a href="https://www.linkedin.com/in/samuel-crabbendam-93ab33349" target="_blank" rel="noopener" class="btn"><i class="fab fa-linkedin"></i><span>LinkedIn</span></a>
+    <div class="wrap hero-grid">
+      <div class="hero-title">
+        <p class="label eyebrow">Aerospace Engineering &middot; Gainesville, FL</p>
+        <h1>Samuel<br><em>Crabbendam</em></h1>
+        <p class="lede">Aerospace engineering student at the University of Florida and private pilot. Flight hardware is designed, built and tested, then checked against independent analysis.</p>
       </div>
-      <p class="contact-line">
-        <a href="mailto:crabbendams@gmail.com">crabbendams@gmail.com</a>
-      </p>
-    </div>
-    <div class="hero-image" role="img" aria-label="Portrait of Samuel Crabbendam"></div>
-  </section>
 
-  <!-- ================= SKILLS STRIP ================= -->
-  <!-- Edit this list so it matches your resume. One <li> per skill. -->
-  <section class="skills" aria-label="Skills and tools">
-    <div class="skills-inner">
-      <span class="kicker">Skills &amp; Tools</span>
-      <ul class="chips">
-        <li>SolidWorks (CSWA)</li>
-        <li>CAD for Additive Manufacturing</li>
-        <li>3D Printing</li>
-        <li>Design for Manufacturing</li>
-        <li>Material Selection</li>
-        <li>Wind Tunnel Flow Characterization</li>
-        <li>Pitot Probe Measurement</li>
-        <li>Data Acquisition (DAQ)</li>
-        <li>Uncertainty Analysis (Monte Carlo)</li>
-        <li>Submittal Review &amp; Takeoffs</li>
-        <li>FAA Part 107 &middot; Private Pilot</li>
-      </ul>
+      <figure class="hero-photo">
+        <img src="images/DSCF2893.JPG" alt="Portrait of Samuel Crabbendam" fetchpriority="high">
+        <figcaption class="label"><b>Fig. 00</b><span>Samuel Crabbendam</span></figcaption>
+      </figure>
+
+      <div class="hero-body">
+        <!-- Availability line: edit the wording here when it changes. -->
+        <p class="availability label"><span class="sq" aria-hidden="true"></span>Seeking Summer 2027 engineering internships</p>
+        <div class="btn-row">
+          <a class="btn btn-solid" href="#resume">View resume <i class="ico ico-down" aria-hidden="true"></i></a>
+          <a class="btn" href="mailto:crabbendams@gmail.com">Email <i class="ico ico-right" aria-hidden="true"></i></a>
+          <a class="btn" href="https://www.linkedin.com/in/samuel-crabbendam-93ab33349" target="_blank" rel="noopener">LinkedIn <i class="ico ico-ne" aria-hidden="true"></i></a>
+        </div>
+        <p class="hero-email"><a href="mailto:crabbendams@gmail.com">crabbendams@gmail.com</a></p>
+        <dl class="meta">
+          <dt class="label">Degree</dt><dd>B.S. Aerospace Engineering, University of Florida</dd>
+          <dt class="label">Graduating</dt><dd>May 2028 &middot; GPA 3.6</dd>
+          <dt class="label">Licenses</dt><dd>FAA Private Pilot (Part 61) &middot; Remote Pilot (Part 107)</dd>
+          <dt class="label">Citizenship</dt><dd>U.S. citizen</dd>
+        </dl>
+      </div>
     </div>
   </section>
 
-  <!-- ================= RESUME ================= -->
-  <section class="resume" id="resume">
-    <div class="resume-head">
-      <div>
-        <span class="kicker">Resume</span>
-        <h2 style="margin:0">Samuel Crabbendam</h2>
-      </div>
-      <div class="resume-actions">
-        <a href="images/Samuel Crabbendam.pdf" download class="btn btn-primary small"><i class="fas fa-download"></i><span>Download Resume</span></a>
-        <a href="images/Samuel Crabbendam.pdf" target="_blank" rel="noopener" class="btn small"><i class="fas fa-up-right-from-square"></i><span>Open Full Size</span></a>
-      </div>
+  <!-- ================= SKILLS (one <li> per skill) ================= -->
+  <section class="block" id="skills" aria-labelledby="skills-title">
+    <div class="wrap">
+      <div class="block-head"><h2 id="skills-title">Skills &amp; tools</h2></div>
+      <dl class="spec">
+        <div><dt class="label">CAD &amp; Design</dt><dd><ul class="inline"><li>Fusion360</li><li>SolidWorks (CSWA)</li><li>Creo</li><li>GD&amp;T (ASME Y14.5)</li><li>Design for Manufacturing</li></ul></dd></div>
+        <div><dt class="label">Analysis</dt><dd><ul class="inline"><li>Aerodynamics (Flow5)</li><li>Flight Dynamics &amp; Stability</li><li>6-DOF Simulation</li><li>FEA (ANSYS)</li><li>MATLAB</li><li>Excel</li></ul></dd></div>
+        <div><dt class="label">Build &amp; Test</dt><dd><ul class="inline"><li>Machining</li><li>3D Printing</li><li>Soldering &amp; Wiring</li><li>Wind Tunnel Testing</li><li>Data Acquisition</li></ul></dd></div>
+        <div><dt class="label">Coursework</dt><dd><ul class="inline"><li>Aerodynamics</li><li>Mechanics of Materials &amp; Lab</li><li>Compressible Flow (Spring 2027)</li><li>Finite Element Analysis (Spring 2027)</li></ul></dd></div>
+      </dl>
     </div>
-    <div class="resume-frame" id="resume-frame" data-pdf="images/Samuel Crabbendam.pdf">
-      <div class="resume-msg">Loading resume&hellip;</div>
-    </div>
-    <noscript><p style="text-align:center;font-weight:700;margin:18px 0 0"><a href="images/Samuel Crabbendam.pdf" target="_blank" rel="noopener">Open the resume (PDF)</a></p></noscript>
   </section>
 
-  <!-- ================= CAROUSEL ================= -->
-  <section class="carousel-wrap" aria-label="Project image carousel">
-    <div class="carousel-label"><span class="kicker">Project Highlights</span></div>
+  <!-- ================= RESUME (replace images/Samuel Crabbendam.pdf to update) ================= -->
+  <section class="block resume" id="resume">
+    <div class="wrap resume-body">
+      <div class="block-head">
+        <h2>Resume</h2>
+        <div class="btn-row">
+          <a class="btn btn-solid btn-sm" href="images/Samuel Crabbendam.pdf" download>Download PDF <i class="ico ico-down" aria-hidden="true"></i></a>
+          <a class="btn btn-sm" href="images/Samuel Crabbendam.pdf" target="_blank" rel="noopener">Open full size <i class="ico ico-ne" aria-hidden="true"></i></a>
+        </div>
+      </div>
+      <div class="resume-frame" id="resume-frame" data-pdf="images/Samuel Crabbendam.pdf">
+        <div class="resume-msg">Loading resume&hellip;</div>
+      </div>
+      <noscript><p style="margin:18px 0 0"><a href="images/Samuel Crabbendam.pdf" target="_blank" rel="noopener">Open the resume (PDF)</a></p></noscript>
+    </div>
+  </section>
+
+  <!-- ================= PHOTO STRIP (fills itself from every photo on the page) ================= -->
+  <section class="carousel-wrap" aria-label="Project photographs">
+    <div class="wrap carousel-label">
+      <h2>Photos from the work</h2>
+      <span class="label">Drag to browse &middot; tap a photo to open its project</span>
+    </div>
     <div class="carousel" id="carousel">
+      <div class="carousel-loading label" aria-hidden="true">Loading photos&hellip;</div>
       <div class="carousel-track" id="carousel-track">
-        <!-- Slides are built automatically from EVERY photo on the page: section photos plus the
-             photos inside each "details & files" panel. Add a photo anywhere and it joins the carousel.
-             To add a carousel-only photo, put a  <figure class="slide"><img src="images/YOUR.jpg" alt=""></figure>  here. -->
+        <!-- To add a strip-only photo: <figure class="slide"><img src="images/YOUR.jpg" alt=""></figure> -->
       </div>
     </div>
   </section>
 
   <main>
 
-    <!-- ========== 1. SWAMP LAUNCH ROCKETRY ========== -->
-    <section class="section tone" id="rocketry">
-      <div class="section-inner">
-        <!-- Photo slot: add images/swamp-launch.jpg (or change the path) and it appears here AND in the carousel. -->
-        <div class="media-frame">
-          <img src="images/10-26.png" alt="Swamp Launch Rocketry payload" onerror="this.parentNode.classList.add('missing')">
-          <div class="frame-fallback"><i class="fas fa-image"></i><span>Photo coming soon</span></div>
+    <!-- =================================================================
+         SECTION 01: FIXED-WING UAV
+         ================================================================= -->
+    <section class="section" id="uas" data-label="01 &middot; Fixed-Wing UAV">
+      <div class="wrap sec-grid">
+        <aside class="rail">
+          <span class="idx">01</span>
+          <span class="kind label">Independent project</span>
+        </aside>
+        <div class="sec-main">
+          <h2>Fixed-Wing UAV: Design, Build &amp; Flight Analysis</h2>
+          <p class="summary">A 5&nbsp;ft pusher V-tail UAV running PX4, designed in Fusion360 and built by hand. The airframe, avionics and 6S propulsion are integrated by hand, and a custom flight analysis tool predicts how it will fly.</p>
+          <!-- KEY NUMBERS: <dd> is the big number, <dt> the text under it -->
+          <dl class="figures f4">
+            <div><dt>Airframe mass cut (2.5 &rarr; 1.5&nbsp;kg)</dt><dd>40%</dd></div>
+            <div><dt>Spar limit load, sized in ANSYS</dt><dd>3&nbsp;g</dd></div>
+            <div><dt>Predicted spar tip deflection</dt><dd>7.4&nbsp;mm</dd></div>
+            <div><dt>Automated model checks</dt><dd>79</dd></div>
+          </dl>
+          <div class="btn-row">
+            <button class="btn btn-solid" data-details="uas">Details &amp; files <i class="ico ico-right" aria-hidden="true"></i></button>
+            <a class="btn" href="https://crabbendam.net/uas" target="_blank" rel="noopener">Flight analysis tool <i class="ico ico-ne" aria-hidden="true"></i></a>
+          </div>
         </div>
-        <div class="copy">
-          <span class="kicker">Payload Mechanics Responsible Engineer &middot; Aug 2024 – Present</span>
-          <h2>Swamp Launch Rocketry</h2>
-          <p class="summary">Responsible Engineer for payload mechanics subteam on the University of Florida's collegiate rocketry team, leading the mechanical design of the 2027 IREC sensor payload with 3 years of experience on the competition team.</p>
-          <ul class="highlights">
-            <li>Selected PETG for the avionics &amp; sensor structure for its high heat deflection temperature (158°F) within the target cost</li>
-            <li>Designed complex payload geometry for additive manufacturing</li>
-            <li>Payload structure prototype 1 is heading into manufacturing for the 2027 competition</li>
-            <!-- ADD A NUMBER if you have one: payload mass, target altitude, team size, number of parts, etc. -->
-          </ul>
-          <button class="btn" data-details="rocketry">View details &amp; files <i class="fas fa-arrow-right"></i></button>
-        </div>
+        <!-- MAIN PHOTO (add class="contain" to the img to show the whole photo uncropped) -->
+        <figure class="media">
+          <div class="media-frame">
+            <img src="images/12-3.png" alt="Fixed-wing UAV build progress" onerror="this.closest('.section').classList.add('no-media')">
+          </div>
+          <figcaption class="label"><b>Fig. 01</b><span>Airframe build progress</span></figcaption>
+        </figure>
       </div>
     </section>
 
-    <!-- ========== 2. WIND TUNNEL TEST ENGINEER ========== -->
-    <section class="section flip" id="windtunnel">
-      <div class="section-inner">
-        <!-- Photo slot: add images/wind-tunnel.jpg (or change the path) and it appears here AND in the carousel. -->
-        <div class="media-frame">
-          <img src="images/IMG_9568.jpeg" alt="Wind tunnel test setup" onerror="this.parentNode.classList.add('missing')">
-          <div class="frame-fallback"><i class="fas fa-image"></i><span>Photo coming soon</span></div>
-        </div>
-        <div class="copy">
-          <span class="kicker">UF Graduate Research Group &middot; Aug 2026 – Present</span>
-          <h2>Experimental Wind Tunnel Test Engineer</h2>
-          <p class="summary">Experimental Aerodynamics Test Engineer developing a large wind tunnel facility (3'5" &times; 3'5" test section) for quantitative aerodynamic testing in a University of Florida graduate research group.</p>
-          <ul class="highlights">
-            <li>Fabricated the Unistrut assembly supporting the DYNAMO Model Positioning System beneath the test section: cutting, measuring, assembly, and positioning</li>
-            <li>Designing a laser-cut test section floor opening and snug-fit insert for full yaw range while maintaining steady uniform flow</li>
-            <li>Performing flow characterization of the test section with a 3-axis Velmex pitot probe, reading boundary layer and velocity data at 90 points.</li>
-            <!-- ADD A NUMBER if you have one: tunnel speed range, test section size, number of tests run, etc. -->
-          </ul>
-          <button class="btn" data-details="windtunnel">View details &amp; files <i class="fas fa-arrow-right"></i></button>
-        </div>
-      </div>
-    </section>
-
-    <!-- ========== 3. PERSONAL UAS PROJECT ========== -->
-    <section class="section tone" id="uas">
-      <div class="section-inner">
-        <div class="media-frame">
-          <!-- Add class="contain" to the img below if you ever want the whole photo shown uncropped. -->
-          <img src="images/12-3.png" alt="Personal UAS build progress" onerror="this.closest('.section').classList.add('no-media')">
-        </div>
-        <div class="copy">
-          <span class="kicker">Independent Project &middot; Jul 2026 – Present</span>
-          <h2>Personal UAS Project</h2>
-          <p class="summary">Building a 5 ft wingspan fixed-wing aircraft from foamboard and PLA, designed for autonomous GPS-guided flight with an independently controlled camera. Creating over a 16 week design &amp; manufacturing schedule with iterative design-build-test methodology.</p>
-          <ul class="highlights">
-            <li>GPS-guided autonomous flight and FPV capability</li>
-            <li>Hemispherical camera gimbal with independent control</li>
-            <li>Designed for stable long-range flight with a NACA 2412 airfoil</li>
-          </ul>
-          <button class="btn" data-details="uas">View details &amp; files <i class="fas fa-arrow-right"></i></button>
-        </div>
-      </div>
-    </section>
-
-    <!-- ========== 4. GARNEY INTERNSHIP ========== -->
-    <section class="section flip" id="garney">
-      <div class="section-inner">
-        <div class="media-frame">
-          <img src="images/Structural Beam Rebar - good catch.jpeg" alt="Structural beam rebar inspection" onerror="this.closest('.section').classList.add('no-media')">
-        </div>
-        <div class="copy">
-          <span class="kicker">Project Engineering Intern &middot; May – Aug 2026</span>
-          <h2>Garney Internship</h2>
-          <p class="summary">Supported project management and construction of the David L. Tippin Water Treatment facility providing clean drinking water to the city of Tampa by managing procurement tracking, field quality inspections, material testing, and submittal review, keeping work in compliance with engineering drawings and specifications.</p>
-          <ul class="highlights">
-            <li>Worked cross-functionally across multidisciplinary teams, mitigating weekly slowdowns on site, safety concerns, and maintaining project life cycle pace.</li>
-            <li>Built a procurement log that cut weekly material-related production delays across crews by 20%.</li>
-            <li>Inspected structural assemblies and caught rebar placed within 2" of the formwork before concrete placement, protecting beam strength in the finished structure.</li>
-            <li>Verified material quality through standardized testing and submittal review, verifying concrete strength for 5 valley gutters on site.</li>
-            <li>Produced material takeoffs for transformer pad rebar fabrication, procuring 120 5/8" x 20' rebar rods to support electrical structures across the site.</li>
-            <!-- ADD NUMBERS if you have them: crews supported, items tracked in the log, inspections performed, cylinders tested, etc. -->
-          </ul>
-          <button class="btn" data-details="garney">View details &amp; files <i class="fas fa-arrow-right"></i></button>
-        </div>
-      </div>
-    </section>
-
-    <!-- ========== 5. AEROSPACE ANALYSIS REPORTS ========== -->
-    <section class="section tone no-media" id="aerospace">
-      <div class="section-inner">
-        <div class="copy">
-          <span class="kicker">Coursework &middot; University of Florida</span>
-          <h2>Aerospace Analysis Reports</h2>
-          <p class="summary">Technical analysis from aerospace engineering coursework, including a performance study of aerodynamic efficiency, flight envelopes, and structural data between two single-propeller aircraft and a root-cause investigation of the Apollo 1 cabin fire.</p>
-          <ul class="highlights">
-            <li>Failure Analysis: Apollo 1 Cabin Fire</li>
-            <li>Aircraft Performance Analysis Characterization</li>
-          </ul>
-          <button class="btn" data-details="aerospace">View details &amp; files <i class="fas fa-arrow-right"></i></button>
-        </div>
-      </div>
-    </section>
-
-    <!-- ========== 6. MECHANICS OF MATERIALS LABORATORY ========== -->
-    <section class="section flip" id="mechanics">
-      <div class="section-inner">
-        <!-- Update the PDF path to your real lab report; if it isn't found the section runs as text only. -->
-        <div class="media-frame" data-pdf-thumb="images/Lab3 Report.pdf">
-          <canvas></canvas>
-        </div>
-        <div class="copy">
-          <span class="kicker">Coursework &middot; University of Florida</span>
-          <h2>Mechanics of Materials Laboratory</h2>
-          <p class="summary">Laboratory reports covering experimental measurement and analysis of material and structural behavior, including radial measurement using a WSB strain gauge, instrumented beam calibration with uncertainty analysis and displacement-controlled tensile and compressive testing.</p>
-          <ul class="highlights">
-            <li>Lab 1: Radial measurement with a strain gauge and DAQ assembly</li>
-            <li>Lab 2: Instrumented cantilever beam as a scale, with Monte Carlo uncertainty analysis</li>
-            <li>Lab 3: Tensile and compressive testing of four specimens</li>
-          </ul>
-          <button class="btn" data-details="mechanics">View details &amp; files <i class="fas fa-arrow-right"></i></button>
-        </div>
-      </div>
-    </section>
-
-    <!-- ========== 7. CERTIFICATIONS ========== -->
-    <section class="section tone" id="certifications">
-      <div class="section-inner">
-        <a class="media-frame" href="images/SolidWorks Certification.pdf" target="_blank" rel="noopener" aria-label="View CSWA SolidWorks certificate (opens PDF)" data-pdf-thumb="images/SolidWorks Certification.pdf">
-          <canvas></canvas>
+    <!-- PANEL 01: opened by "Details & files" in Section 01 -->
+    <template id="details-uas" data-kicker="01 &middot; Independent project &middot; Jul 2026 – Present" data-title="Fixed-Wing UAV: Design, Build &amp; Flight Analysis">
+      <h5>Overview</h5>
+      <p>A 5&nbsp;ft wingspan pusher V-tail UAV running a PX4 autopilot. It was designed in Fusion360, integrating the airframe, avionics and 6S propulsion, with GD&amp;T drawings produced for the build.</p>
+      <h5>Mass reduction</h5>
+      <p>Moving the fuselage from PLA to foamboard cut airframe mass by 40%, from 2.5 to 1.5&nbsp;kg. The lighter design was checked in Flow5 to confirm the wing still produces the required lift at 13&nbsp;m/s.</p>
+      <h5>Wing structure</h5>
+      <p>The wing uses a NACA 2412 airfoil. Its carbon fiber spar and splice were sized for a 3&nbsp;g limit load using FEA in ANSYS, which predicts 7.4&nbsp;mm of tip deflection.</p>
+      <h5>Flight analysis tool</h5>
+      <p>The tool covers lifting-line aerodynamics, drag buildup, stability and 6-DOF dynamics. Propulsion and performance models built from motor bench data predict thrust, climb, top speed and battery endurance.</p>
+      <ul class="detail-list">
+        <li>79 automated checks compare the models against exact solutions and hand calculations.</li>
+        <li>Monte Carlo analysis puts uncertainty bounds on the predictions.</li>
+      </ul>
+      <h5>Status</h5>
+      <p>The full electrical system is being wired and soldered from scratch: 6S battery, ESC, motor, receiver and control surface servos.</p>
+      <h4>Links &amp; files</h4>
+      <div class="file-list">
+        <a class="file" href="https://crabbendam.net/uas" target="_blank" rel="noopener">
+          <span><strong>Flight analysis tool</strong><small>Aerodynamics, stability, 6-DOF dynamics and performance, in the browser.</small></span>
+          <span class="go">Open <i class="ico ico-ne"></i></span>
         </a>
-        <div class="copy">
-          <span class="kicker">Licenses &amp; Credentials</span>
-          <h2>Certifications</h2>
-          <p class="summary">Professional certifications spanning mechanical design, manned and unmanned aviation, and emergency response.</p>
-          <ul class="highlights">
-            <li>Certified SolidWorks Associate (CSWA), Mechanical Design</li>
-            <li>FAA Private Pilot License, Part 61 (55 flight hours)</li>
-            <li>FAA Remote Pilot Certificate, Part 107 (commercial sUAS)</li>
-            <li>First Aid / AED / CPR</li>
+      </div>
+      <h4>Images</h4>
+      <div class="thumb-grid">
+        <a class="thumb" href="images/UAS General Model.png" target="_blank" rel="noopener"><img loading="lazy" src="images/UAS General Model.png" alt=""><span>Preliminary design model</span></a>
+        <a class="thumb" href="images/IMG_9552.jpeg" target="_blank" rel="noopener"><img loading="lazy" src="images/IMG_9552.jpeg" alt=""><span>NACA 2412 formed wings with wingtips</span></a>
+      </div>
+    </template>
+
+    <!-- =================================================================
+         SECTION 02: SWAMP LAUNCH ROCKETRY
+         ================================================================= -->
+    <section class="section" id="rocketry" data-label="02 &middot; Swamp Launch Rocketry">
+      <div class="wrap sec-grid">
+        <aside class="rail">
+          <span class="idx">02</span>
+          <span class="kind label">Collegiate rocketry</span>
+        </aside>
+        <div class="sec-main">
+          <h2>Swamp Launch Rocketry: 2027 IREC Sensor Payload</h2>
+          <p class="summary">Responsible Engineer on UF&rsquo;s collegiate rocketry team for the 2027 IREC sensor payload, which flies on a two-stage supersonic rocket and has been taken from concept to prototype.</p>
+          <dl class="figures">
+            <div><dt>Payload temperature band</dt><dd>&plusmn;5&nbsp;&deg;C</dd></div>
+            <div><dt>Launch load the thermal system is built for</dt><dd>6&nbsp;g</dd></div>
+            <div><dt>Iterations of the 2025 deployment mechanism</dt><dd>3</dd></div>
+          </dl>
+          <div class="btn-row">
+            <button class="btn btn-solid" data-details="rocketry">Details &amp; files <i class="ico ico-right" aria-hidden="true"></i></button>
+          </div>
+        </div>
+        <figure class="media">
+          <div class="media-frame">
+            <img src="images/10-26.png" alt="Swamp Launch Rocketry sensor payload" onerror="this.parentNode.classList.add('missing')">
+            <div class="frame-fallback"><span class="label">Photo coming soon</span></div>
+          </div>
+          <figcaption class="label"><b>Fig. 02</b><span>2027 IREC sensor payload</span></figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <!-- PANEL 02 -->
+    <template id="details-rocketry" data-kicker="02 &middot; Responsible Engineer &middot; Aug 2024 – Present" data-title="Swamp Launch Rocketry: 2027 IREC Sensor Payload">
+      <h5>Role</h5>
+      <p>Responsible Engineer on UF&rsquo;s Swamp Launch Rocketry team since August 2024. The 2027 IREC sensor payload, which flies on a two-stage supersonic rocket, has been taken from concept to prototype within the payload mechanics subteam.</p>
+      <h5>Sensor suite and interfaces</h5>
+      <p>A reefing sensor suite was developed together with the electronics subteam, and its interface control documents (ICDs) were approved at the preliminary design review (PDR).</p>
+      <h5>Material trade study: PETG</h5>
+      <p>PETG was selected for the payload structure through a trade study that weighed heat deflection temperature, glass transition temperature and cost. The payload geometry was designed for additive manufacturing from the start.</p>
+      <h5>Thermal management</h5>
+      <p>A thermoelectric thermal management system holds the payloads within &plusmn;5&nbsp;&deg;C of 30&nbsp;&deg;C under 6&nbsp;g launch loads.</p>
+      <h5>2025 IREC: chase camera deployment</h5>
+      <p>For the 2025 competition, an aluminum and ABS chase camera deployment mechanism was designed, machined and tested, and refined through 3 iterations.</p>
+      <!-- Add <h4>Images</h4> <div class="thumb-grid"> ... </div> or <h4>Documents</h4> <div class="file-list"> ... </div> here (see the guide at the top). -->
+    </template>
+
+    <!-- =================================================================
+         SECTION 03: WIND TUNNEL
+         ================================================================= -->
+    <section class="section" id="windtunnel" data-label="03 &middot; Wind Tunnel">
+      <div class="wrap sec-grid">
+        <aside class="rail">
+          <span class="idx">03</span>
+          <span class="kind label">Research</span>
+        </aside>
+        <div class="sec-main">
+          <h2>Recommissioning a Closed-Loop Wind Tunnel</h2>
+          <p class="summary">A 3&prime;5&Prime; &times; 3&prime;5&Prime; closed-loop wind tunnel is being brought back into service for model testing, including integration of its 4-axis model positioner.</p>
+          <dl class="figures">
+            <div><dt>Yaw range from the split floor insert</dt><dd>&plusmn;180&deg;</dd></div>
+            <div><dt>Cut tolerance on 10 support members (in.)</dt><dd>&plusmn;0.1</dd></div>
+            <div><dt>Velocity data acquisition range</dt><dd>20&nbsp;m/s</dd></div>
+          </dl>
+          <div class="btn-row">
+            <button class="btn btn-solid" data-details="windtunnel">Details &amp; files <i class="ico ico-right" aria-hidden="true"></i></button>
+          </div>
+        </div>
+        <figure class="media">
+          <div class="media-frame">
+            <img src="images/IMG_9568.jpeg" alt="Wind tunnel test section and model positioner setup" onerror="this.parentNode.classList.add('missing')">
+            <div class="frame-fallback"><span class="label">Photo coming soon</span></div>
+          </div>
+          <figcaption class="label"><b>Fig. 03</b><span>Test section and positioner setup</span></figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <!-- PANEL 03 -->
+    <template id="details-windtunnel" data-kicker="03 &middot; Dr. Mohseni&rsquo;s Wind Tunnel Group, UF &middot; Aug 2026 – Present" data-title="Recommissioning a Closed-Loop Wind Tunnel">
+      <h5>Role</h5>
+      <p>Experimental Aerodynamics Test Engineer in Dr. Mohseni&rsquo;s wind tunnel group at the University of Florida. The group is recommissioning a closed-loop wind tunnel with a 3&prime;5&Prime; &times; 3&prime;5&Prime; (about 1.04&nbsp;m) test section for model testing, including integration of its 4-axis model positioner.</p>
+      <h5>Positioner interference and the split insert</h5>
+      <p>The positioner could not move freely through the test section floor. The interference was traced to the floor itself and resolved with GD&amp;T drawings for a split insert that gives the model &plusmn;180&deg; of yaw.</p>
+      <h5>Support fixture</h5>
+      <p>The positioner support fixture was built from 10 Unistrut members, each cut to 20&nbsp;&plusmn;&nbsp;0.1&nbsp;in., and aligned under the test section.</p>
+      <h5>Flow characterization</h5>
+      <p>Flow characterization and velocity data acquisition up to 20&nbsp;m/s are being developed using a Velmex 3-axis pitot-static traverse. The survey documents the flow the facility delivers and is the baseline for model testing.</p>
+      <h4>Images</h4>
+      <div class="thumb-grid">
+        <a class="thumb" href="images/IMG_9568.jpeg" target="_blank" rel="noopener"><img loading="lazy" src="images/IMG_9568.jpeg" alt=""><span>Test section and positioner setup</span></a>
+      </div>
+    </template>
+
+    <!-- =================================================================
+         SECTION 04: GARNEY CONSTRUCTION
+         ================================================================= -->
+    <section class="section" id="garney" data-label="04 &middot; Garney Construction">
+      <div class="wrap sec-grid">
+        <aside class="rail">
+          <span class="idx">04</span>
+          <span class="kind label">Internship</span>
+        </aside>
+        <div class="sec-main">
+          <h2>Garney Construction: Water Treatment Facility</h2>
+          <p class="summary">Project engineering on the David L. Tippin Water Treatment Facility, which supplies drinking water to the City of Tampa: verification, quality control, submittals and procurement tracking between field crews and vendors.</p>
+          <dl class="figures f4">
+            <div><dt>Change orders &amp; submittals coordinated</dt><dd>15</dd></div>
+            <div><dt>Assemblies verified to &plusmn;2&nbsp;in.</dt><dd>11</dd></div>
+            <div><dt>Weekly production delays cut</dt><dd>20%</dd></div>
+            <div><dt>Technical verification reports</dt><dd>4</dd></div>
+          </dl>
+          <div class="btn-row">
+            <button class="btn btn-solid" data-details="garney">Details &amp; files <i class="ico ico-right" aria-hidden="true"></i></button>
+          </div>
+        </div>
+        <figure class="media">
+          <div class="media-frame">
+            <img src="images/Structural Beam Rebar - good catch.jpeg" alt="Structural beam rebar caught at inspection" onerror="this.closest('.section').classList.add('no-media')">
+          </div>
+          <figcaption class="label"><b>Fig. 04</b><span>Beam rebar caught at QC inspection</span></figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <!-- PANEL 04 -->
+    <template id="details-garney" data-kicker="04 &middot; Project Engineering Intern &middot; May – Aug 2026" data-title="Garney Construction: Water Treatment Facility">
+      <h5>Role</h5>
+      <p>As a Project Engineering Intern on the David L. Tippin Water Treatment Facility in Tampa, the role sat between field crews and vendors on verification, quality control, submittals and procurement.</p>
+      <ul class="detail-list">
+        <li>4 technical verification reports were authored and 15 change orders and submittals coordinated.</li>
+        <li>Weekly QC inspections covered 4 structural assemblies, including rebar placed within 2&nbsp;in. of the formwork, caught before concrete placement.</li>
+        <li>GD&amp;T on assembly drawings was verified for 11 concrete assemblies to &plusmn;2&nbsp;in. design-to-production tolerances.</li>
+        <li>An Excel procurement tracker cut weekly production delays by 20%.</li>
+        <li>Material takeoffs were produced for transformer pad rebar: 120 rods, 5/8&nbsp;in. &times; 20&nbsp;ft.</li>
+      </ul>
+      <h4>Documents</h4>
+      <div class="file-list">
+        <a class="file" href="images/Material Install Log.xlsx" target="_blank" rel="noopener">
+          <span><strong>Material Install Log</strong><small>Excel procurement tracker for tools and materials.</small></span>
+          <span class="go">Download <i class="ico ico-down"></i></span>
+        </a>
+        <a class="file" href="images/Transformer Takeoff.pdf" target="_blank" rel="noopener">
+          <span><strong>Transformer Takeoff</strong><small>Material takeoffs for transformer pad installation and rebar fabrication.</small></span>
+          <span class="go">Open PDF <i class="ico ico-ne"></i></span>
+        </a>
+        <a class="file" href="images/03200-07E Filter Upper Level Rebar Shop Drawings - Carollo Approval 4.pdf" target="_blank" rel="noopener">
+          <span><strong>Rebar Shop Drawings Submittal</strong><small>Shop drawings checked against design drawings and specifications.</small></span>
+          <span class="go">Open PDF <i class="ico ico-ne"></i></span>
+        </a>
+      </div>
+      <h4>Field photos &amp; submittals</h4>
+      <div class="thumb-grid">
+        <a class="thumb" href="images/Structural Beam Rebar - good catch.jpeg" target="_blank" rel="noopener"><img loading="lazy" src="images/Structural Beam Rebar - good catch.jpeg" alt=""><span>Rebar within 2" of formwork: failed inspection before concrete placement</span></a>
+        <a class="thumb" href="images/Valley Curb NW.jpeg" target="_blank" rel="noopener"><img loading="lazy" src="images/Valley Curb NW.jpeg" alt=""><span>Valley curb installation</span></a>
+        <a class="thumb" href="images/Cylinders Test.jpeg" target="_blank" rel="noopener"><img loading="lazy" src="images/Cylinders Test.jpeg" alt=""><span>Concrete cylinder testing</span></a>
+        <a class="thumb" href="images/Crew Oversight.jpeg" target="_blank" rel="noopener"><img loading="lazy" src="images/Crew Oversight.jpeg" alt=""><span>Crew oversight during installation</span></a>
+        <a class="thumb" href="images/Stair Nosings Submittal.png" target="_blank" rel="noopener"><img loading="lazy" src="images/Stair Nosings Submittal.png" alt=""><span>Stair nosings submittal review</span></a>
+      </div>
+    </template>
+
+    <!-- =================================================================
+         SECTION 05: TECHNICAL REPORTS (list; each report links straight to its PDF)
+         To add a report, copy one <li> ... </li> and change the label, title,
+         description and file name.
+         ================================================================= -->
+    <section class="section no-media" id="reports" data-label="05 &middot; Technical Reports">
+      <div class="wrap sec-grid">
+        <aside class="rail">
+          <span class="idx">05</span>
+          <span class="kind label">Coursework</span>
+        </aside>
+        <div class="sec-main">
+          <h2>Technical Reports</h2>
+          <ul class="doc-list">
+            <li>
+              <div>
+                <span class="label">Failure analysis</span>
+                <h3>Apollo 1 Cabin Fire</h3>
+                <p>Root-cause investigation of the 1967 cabin fire and its effect on spacecraft safety practice.</p>
+              </div>
+              <a class="btn btn-sm" href="images/SamuelCrabbendam_FailureAnalysisPaper.pdf" target="_blank" rel="noopener">Open PDF <i class="ico ico-ne" aria-hidden="true"></i></a>
+            </li>
+            <li>
+              <div>
+                <span class="label">Aircraft performance &middot; EAS2011</span>
+                <h3>Aircraft Performance Analysis</h3>
+                <p>Aerodynamic efficiency, flight envelopes and structural data compared for two single-propeller aircraft.</p>
+              </div>
+              <a class="btn btn-sm" href="images/EAS2011 Project.pdf" target="_blank" rel="noopener">Open PDF <i class="ico ico-ne" aria-hidden="true"></i></a>
+            </li>
+            <li>
+              <div>
+                <span class="label">Lab 2 &middot; EML3301C</span>
+                <h3>Instrumented Cantilever Beam Scale</h3>
+                <p>Calibrated a strain-gauged beam as a scale and compared methods, with Monte Carlo uncertainty on the calibration slope.</p>
+              </div>
+              <a class="btn btn-sm" href="images/Lab2 Report.pdf" target="_blank" rel="noopener">Open PDF <i class="ico ico-ne" aria-hidden="true"></i></a>
+            </li>
+            <li>
+              <div>
+                <span class="label">Lab 3 &middot; EML3301C</span>
+                <h3>Tensile &amp; Compressive Testing</h3>
+                <p>Displacement-controlled testing of four specimens, including ultimate tensile strength analysis.</p>
+              </div>
+              <a class="btn btn-sm" href="images/Lab3 Report.pdf" target="_blank" rel="noopener">Open PDF <i class="ico ico-ne" aria-hidden="true"></i></a>
+            </li>
+            <!-- Lab 1 is hidden until the report is posted. To show it, delete the two comment marks around it and set the file name.
+            <li>
+              <div>
+                <span class="label">Lab 1 &middot; EML3301C</span>
+                <h3>Radial Measurement with a Strain Gauge</h3>
+                <p>Radial measurement with a strain gauge and DAQ assembly.</p>
+              </div>
+              <a class="btn btn-sm" href="images/Lab1 Report.pdf" target="_blank" rel="noopener">Open PDF <i class="ico ico-ne" aria-hidden="true"></i></a>
+            </li>
+            -->
           </ul>
         </div>
+      </div>
+    </section>
+
+    <!-- =================================================================
+         SECTION 06: CERTIFICATIONS
+         ================================================================= -->
+    <section class="section" id="certifications" data-label="06 &middot; Certifications">
+      <div class="wrap sec-grid">
+        <aside class="rail">
+          <span class="idx">06</span>
+          <span class="kind label">Licenses &amp; credentials</span>
+        </aside>
+        <div class="sec-main">
+          <h2>Certifications</h2>
+          <dl class="cert-table">
+            <div><dt>FAA Private Pilot License, Part 61<small>Orlando Flight School &middot; 55 flight hours</small></dt><dd class="label">2026 &ndash; Present</dd></div>
+            <div><dt>FAA Remote Pilot License, Part 107<small>Commercial small unmanned aircraft</small></dt><dd class="label">2023 &ndash; Present</dd></div>
+            <div><dt>Certified SolidWorks Associate (CSWA)<small>Mechanical design</small></dt><dd class="label">2025 &ndash; Present</dd></div>
+            <div><dt>First Aid / AED / CPR</dt><dd class="label"></dd></div>
+          </dl>
+        </div>
+        <!-- The first page of this PDF is drawn here automatically. -->
+        <figure class="media">
+          <a class="media-frame" href="images/SolidWorks Certification.pdf" target="_blank" rel="noopener" aria-label="View CSWA SolidWorks certificate (opens PDF)" data-pdf-thumb="images/SolidWorks Certification.pdf">
+            <canvas></canvas>
+          </a>
+          <figcaption class="label"><b>Fig. 06</b><span>CSWA certificate (tap to open)</span></figcaption>
+        </figure>
       </div>
     </section>
 
@@ -785,176 +908,61 @@
 
   <!-- ================= FOOTER ================= -->
   <footer>
-    <div class="footer-logo">Samuel Crabbendam</div>
-    <div class="footer-tagline">Aerospace Engineering &amp; Pilot</div>
-    <div class="footer-actions">
-      <a href="images/Samuel Crabbendam.pdf" download class="btn"><i class="fas fa-download"></i><span>Download Resume</span></a>
-      <a href="mailto:crabbendams@gmail.com" class="btn"><i class="fas fa-envelope"></i><span>Email Me</span></a>
+    <div class="wrap">
+      <div class="foot-grid">
+        <span class="label">Contact</span>
+        <h2>Get in touch.</h2>
+        <a class="foot-mail" href="mailto:crabbendams@gmail.com">crabbendams@gmail.com</a>
+        <div class="btn-row">
+          <a class="btn btn-solid" href="images/Samuel Crabbendam.pdf" download>Download resume <i class="ico ico-down" aria-hidden="true"></i></a>
+          <a class="btn" href="https://www.linkedin.com/in/samuel-crabbendam-93ab33349" target="_blank" rel="noopener">LinkedIn <i class="ico ico-ne" aria-hidden="true"></i></a>
+          <a class="btn" href="https://instagram.com/samm_crabb" target="_blank" rel="noopener">Instagram <i class="ico ico-ne" aria-hidden="true"></i></a>
+          <a class="btn" href="#top">Back to top <i class="ico ico-up" aria-hidden="true"></i></a>
+        </div>
+      </div>
+      <div class="colophon label">
+        <span>Samuel Crabbendam &middot; Gainesville, FL</span>
+        <span>Newsreader &middot; IBM Plex</span>
+      </div>
     </div>
-    <p class="footer-contact">
-      <a href="mailto:crabbendams@gmail.com">crabbendams@gmail.com</a>
-    </p>
-    <div class="footer-social">
-      <a href="https://www.linkedin.com/in/samuel-crabbendam-93ab33349" target="_blank" rel="noopener" aria-label="LinkedIn"><i class="fab fa-linkedin"></i></a>
-      <a href="https://instagram.com/samm_crabb" target="_blank" rel="noopener" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
-    </div>
-    <a href="#top" class="to-top"><i class="fas fa-arrow-up"></i> Back to top</a>
   </footer>
 </div>
 
-<div class="toast" id="toast" role="status" aria-live="polite"><i class="fas fa-circle-check"></i><span id="toast-text"></span></div>
+<div class="toast label" id="toast" role="status" aria-live="polite"><span class="sq" aria-hidden="true"></span><span id="toast-text"></span></div>
 
-<!-- ================= PHOTO VIEWER ================= -->
+<!-- ================= PHOTO VIEWER (no need to edit) ================= -->
 <div class="viewer" id="viewer" role="dialog" aria-modal="true" aria-label="Photo viewer" aria-hidden="true">
   <div class="v-top">
-    <span class="v-count" id="v-count" aria-live="polite"></span>
-    <a class="v-open" id="v-open" href="#" target="_blank" rel="noopener"><i class="fas fa-up-right-from-square"></i><span>Open original</span></a>
-    <button class="v-btn" id="v-close" type="button" aria-label="Close photo viewer"><i class="fas fa-xmark"></i></button>
+    <span class="v-count label" id="v-count" aria-live="polite"></span>
+    <a class="v-open label" id="v-open" href="#" target="_blank" rel="noopener">Open original <i class="ico ico-ne" aria-hidden="true"></i></a>
+    <button class="v-btn" id="v-close" type="button" aria-label="Close photo viewer"><i class="ico ico-x" aria-hidden="true"></i></button>
   </div>
   <div class="v-stage" id="v-stage">
-    <button class="v-btn v-prev" id="v-prev" type="button" aria-label="Previous photo"><i class="fas fa-chevron-left"></i></button>
+    <button class="v-btn v-prev" id="v-prev" type="button" aria-label="Previous photo"><i class="ico ico-left" aria-hidden="true"></i></button>
     <img class="v-img hide" id="v-img" alt="">
-    <button class="v-btn v-next" id="v-next" type="button" aria-label="Next photo"><i class="fas fa-chevron-right"></i></button>
+    <button class="v-btn v-next" id="v-next" type="button" aria-label="Next photo"><i class="ico ico-right" aria-hidden="true"></i></button>
   </div>
   <p class="v-cap" id="v-cap"></p>
 </div>
 
-<!-- ================= DETAILS OVERLAY ================= -->
+<!-- ================= DETAILS PANEL SHELL (no need to edit; content comes from the PANEL templates) ================= -->
 <div class="overlay" id="overlay" aria-hidden="true">
   <div class="sheet" role="dialog" aria-modal="true" aria-labelledby="sheet-title">
     <div class="sheet-head">
       <div>
-        <span class="kicker" id="sheet-kicker"></span>
+        <span class="label" id="sheet-kicker"></span>
         <h3 id="sheet-title"></h3>
       </div>
-      <button class="close-btn" id="close-btn" aria-label="Close details"><i class="fas fa-xmark"></i></button>
+      <button class="btn btn-sm" id="close-btn" aria-label="Close details">Close <i class="ico ico-x" aria-hidden="true"></i></button>
     </div>
     <div class="sheet-body" id="sheet-body" tabindex="0"></div>
   </div>
 </div>
 
 <!-- =====================================================================
-     DETAILS CONTENT (one <template> per section; opened by "View details & files").
-     The panel scrolls, so write as much as you like. Building blocks:
-       <h5>Subheading</h5>   <p>Paragraph</p>   <ul class="detail-list"><li>Point</li></ul>
-       <h4>Documents</h4> <div class="file-list"> <a class="file"> rows </div>
-       <h4>Images</h4>    <div class="thumb-grid"> <a class="thumb"> tiles </div>
+     SCRIPT: makes the page work (menu, resume viewer, photo strip, panels,
+     photo viewer, email copy, analytics). No need to edit anything below.
      ===================================================================== -->
-
-<template id="details-rocketry" data-kicker="Payload Mechanics Responsible Engineer &middot; Aug 2024 – Present" data-title="Swamp Launch Rocketry">
-  <h5>Role</h5>
-  <p>Responsible engineer for payload mechanics on the Swamp Launch Rocketry team since August 2024. I own the mechanical design of the 2027 IREC sensor payload, from concept and geometry through material selection and preparation for manufacturing.</p>
-  <h5>Design approach</h5>
-  <p>The sensor payload has complex geometry, so manufacturability was considered from the start of the design rather than after it. Features, wall sections, and part boundaries were developed with the intended manufacturing process in mind.</p>
-  <h5>Material selection: PETG</h5>
-  <p>I was in charge of material selection and chose PETG, for its high glass transition and heat deflection temperatures. It suits the payload's complex geometry and the temperatures the structure will undergo.</p>
-  <h5>Status</h5>
-  <p>The design has not yet entered manufacturing but is scheduled to be manufactured soon.</p>
-  <!-- ADD MORE HERE: load cases, mass budget, CAD screenshots, test results, team structure. -->
-</template>
-
-<template id="details-windtunnel" data-kicker="UF Graduate Research Group &middot; Aug 2026 – Present" data-title="Experimental Wind Tunnel Test Engineer">
-  <h5>Role</h5>
-  <p>Experimental Aerodynamics Test Engineer in a University of Florida graduate research group, developing a large wind tunnel facility with a 3'5" &times; 3'5" (about 1.04 m) test section. My work covers the test section, model positioning, and velocity measurement, so the facility can support quantitative aerodynamic experiments.</p>
-  <h5>Flow characterization</h5>
-  <p>I am surveying the test section with a 3-axis Velmex pitot probe system, recording boundary layer and velocity data at 90 points. The survey documents the flow the facility delivers, which is the baseline for any model testing that follows.</p>
-  <h5>DYNAMO model positioning</h5>
-  <p>I fabricated the Unistrut assembly that supports the DYNAMO four-axis model positioner beneath the test section. The work covered cutting, measuring, assembling, and positioning the structure.</p>
-  <h5>Test section modification (in design)</h5>
-  <p>The DYNAMO does not fit through the existing hole in the test section floor, and the research needs full yaw control. I am designing a laser-cut floor opening with a snug-fit insert so the positioner can move through its full yaw range while the test section keeps steady, uniform flow.</p>
-  <h4>Images</h4>
-  <div class="thumb-grid">
-    <a class="thumb" href="images/IMG_9568.jpeg" target="_blank" rel="noopener"><img loading="lazy" src="images/IMG_9568.jpeg" alt=""><span>Wind tunnel test setup</span></a>
-    <!-- ADD MORE PHOTOS HERE: copy the line above and change both file names and the caption. -->
-  </div>
-  <!-- ADD MORE HERE: CAD of the insert, test matrix, velocity survey plots, results. -->
-</template>
-
-<template id="details-uas" data-kicker="Independent Project &middot; Jul 2026 – Present" data-title="Personal UAS Project">
-  <h5>Overview</h5>
-  <p>A 5 ft wingspan fixed-wing UAS built from foamboard and PLA. Features include GPS-guided autonomous flight, FPV capability, and a hemispherical camera gimbal for independent camera control.</p>
-  <h5>Status</h5>
-  <p>The project is in the design-and-build phase. The preliminary model is being analyzed aerodynamically so adjustments can be made as construction proceeds, and the NACA 2412 wings have been formed and fitted with wingtips (shown in the section photo).</p>
-  <h4>Images</h4>
-  <div class="thumb-grid">
-    <a class="thumb" href="images/UAS General Model.png" target="_blank" rel="noopener"><img loading="lazy" src="images/UAS General Model.png" alt=""><span>Preliminary design model</span></a>
-    <a class="thumb" href="images/IMG_9552.jpeg" target="_blank" rel="noopener"><img loading="lazy" src="images/IMG_9552.jpeg" alt=""><span>NACA 2412 formed wings with wingtips</span></a>
-    <!-- ADD MORE PHOTOS HERE: copy the line above and change both file names and the caption. -->
-  </div>
-</template>
-
-<template id="details-garney" data-kicker="Project Engineering Intern &middot; May – Aug 2026" data-title="Garney Internship">
-  <h5>Role</h5>
-  <p>As a Project Engineering Intern I supported field operations and project controls: tracking procurement, inspecting work in place, verifying materials, and reviewing submittals against the design documents.</p>
-  <h4>Documents</h4>
-  <div class="file-list">
-    <a class="file" href="images/Material Install Log.xlsx" target="_blank" rel="noopener">
-      <span class="ficon"><i class="fas fa-file-excel"></i></span>
-      <span><strong>Material Install Log</strong><small>Document to manage and update procurement status for tools and materials, reducing sitewide production delays across crews.</small></span>
-      <span class="go"><i class="fas fa-download"></i></span>
-    </a>
-    <a class="file" href="images/Transformer Takeoff.pdf" target="_blank" rel="noopener">
-      <span class="ficon"><i class="fas fa-file-pdf"></i></span>
-      <span><strong>Transformer Takeoff</strong><small>Detailed takeoffs for transformer pad installation, accurately estimating material requirements for proper rebar fabrication.</small></span>
-      <span class="go"><i class="fas fa-up-right-from-square"></i></span>
-    </a>
-    <a class="file" href="images/03200-07E Filter Upper Level Rebar Shop Drawings - Carollo Approval 4.pdf" target="_blank" rel="noopener">
-      <span class="ficon"><i class="fas fa-file-pdf"></i></span>
-      <span><strong>Rebar Shop Drawings Submittal</strong><small>Reviewed rebar shop drawings and cross-referenced design drawings and specifications to verify material was correct and sufficient.</small></span>
-      <span class="go"><i class="fas fa-up-right-from-square"></i></span>
-    </a>
-  </div>
-  <h4>Field Photos &amp; Submittals</h4>
-  <div class="thumb-grid">
-    <a class="thumb" href="images/Structural Beam Rebar - good catch.jpeg" target="_blank" rel="noopener"><img loading="lazy" src="images/Structural Beam Rebar - good catch.jpeg" alt=""><span>Rebar within 2" of formwork: failed inspection before concrete placement</span></a>
-    <a class="thumb" href="images/Valley Curb NW.jpeg" target="_blank" rel="noopener"><img loading="lazy" src="images/Valley Curb NW.jpeg" alt=""><span>Valley curb installation</span></a>
-    <a class="thumb" href="images/Cylinders Test.jpeg" target="_blank" rel="noopener"><img loading="lazy" src="images/Cylinders Test.jpeg" alt=""><span>Concrete cylinder testing</span></a>
-    <a class="thumb" href="images/Crew Oversight.jpeg" target="_blank" rel="noopener"><img loading="lazy" src="images/Crew Oversight.jpeg" alt=""><span>Crew oversight during installation</span></a>
-    <a class="thumb" href="images/Stair Nosings Submittal.png" target="_blank" rel="noopener"><img loading="lazy" src="images/Stair Nosings Submittal.png" alt=""><span>Stair nosings submittal review</span></a>
-  </div>
-</template>
-
-<template id="details-aerospace" data-kicker="Coursework" data-title="Aerospace Analysis Reports">
-  <p>Selected technical reports from aerospace engineering coursework.</p>
-  <h4>Documents</h4>
-  <div class="file-list">
-    <a class="file" href="images/SamuelCrabbendam_FailureAnalysisPaper.pdf" target="_blank" rel="noopener">
-      <span class="ficon"><i class="fas fa-file-pdf"></i></span>
-      <span><strong>Failure Analysis Paper</strong><small>A technical investigation into the Apollo 1 cabin fire, examining root causes and safety impact.</small></span>
-      <span class="go"><i class="fas fa-up-right-from-square"></i></span>
-    </a>
-    <a class="file" href="images/EAS2011 Project.pdf" target="_blank" rel="noopener">
-      <span class="ficon"><i class="fas fa-file-pdf"></i></span>
-      <span><strong>Aircraft Performance Analysis</strong><small>Detailed evaluation of aerodynamic efficiency, flight envelopes, and structural data.</small></span>
-      <span class="go"><i class="fas fa-up-right-from-square"></i></span>
-    </a>
-  </div>
-</template>
-
-<template id="details-mechanics" data-kicker="Coursework" data-title="Mechanics of Materials Laboratory">
-  <p>Laboratory reports documenting experimental procedure, data analysis, and uncertainty quantification.</p>
-  <h4>Documents</h4>
-  <div class="file-list">
-    <!-- Update these file paths to match your uploaded reports. -->
-    <!-- Lab 1 has no file yet. When you have it, replace this <div class="file static"> ... </div> with an <a class="file" href="images/YOUR-LAB1.pdf" target="_blank" rel="noopener"> ... </a> like the rows below. -->
-    <div class="file static">
-      <span class="ficon"><i class="fas fa-file-pdf"></i></span>
-      <span><strong>Lab 1: Radial Measurement with a Strain Gauge</strong><small>Radial measurement with a strain gauge and DAQ assembly.</small></span>
-      <span class="go"></span>
-    </div>
-    <a class="file" href="images/Lab2 Report.pdf" target="_blank" rel="noopener">
-      <span class="ficon"><i class="fas fa-file-pdf"></i></span>
-      <span><strong>Lab 2: Instrumented Cantilever Beam Scale</strong><small>Calibrated an instrumented beam as a scale and compared measurement methods, with Monte Carlo uncertainty analysis on the calibration slope.</small></span>
-      <span class="go"><i class="fas fa-up-right-from-square"></i></span>
-    </a>
-    <a class="file" href="images/Lab3 Report.pdf" target="_blank" rel="noopener">
-      <span class="ficon"><i class="fas fa-file-pdf"></i></span>
-      <span><strong>Lab 3: Tensile &amp; Compressive Testing</strong><small>Displacement-controlled tensile and compressive testing of four specimens, including ultimate tensile strength analysis.</small></span>
-      <span class="go"><i class="fas fa-up-right-from-square"></i></span>
-    </a>
-  </div>
-</template>
-
 <script>
 (function () {
   var root = document.documentElement;
@@ -969,7 +977,7 @@
   if (window.ResizeObserver) new ResizeObserver(setNavH).observe(topbar);
   function navH() { return topbar.offsetHeight; }
 
-  /* ---------- PRELOADER SEQUENCE (3/4 of the previous timing) ---------- */
+  /* ---------- PRELOADER SEQUENCE ---------- */
   var circle = document.getElementById('progress-circle');
   var started = false;
   function openHash() {
@@ -1006,18 +1014,20 @@
     setTimeout(runPreloader, 3000);
   }
 
-  /* ---------- NAVIGATION: scroll to sections ---------- */
+  /* ---------- NAVIGATION ---------- */
   var tabs = Array.prototype.slice.call(document.querySelectorAll('.tab'));
   var menuBtn = document.getElementById('menu-btn');
-  var menuIcon = document.getElementById('menu-icon');
   var menuCurrent = document.getElementById('menu-current');
-  var spyLock = false, spyTimer;
+  var spyLock = false, spyTimer, userMoved = false;
+  ['wheel', 'touchstart', 'keydown'].forEach(function (ev) {
+    window.addEventListener(ev, function () { userMoved = true; }, { passive: true });
+  });
 
   function setMenu(open) {
     topbar.classList.toggle('open', open);
     menuBtn.setAttribute('aria-expanded', open);
+    menuBtn.setAttribute('aria-label', open ? 'Close sections menu' : 'Open sections menu');
     menuCurrent.setAttribute('aria-expanded', open);
-    menuIcon.className = open ? 'fas fa-xmark' : 'fas fa-bars';
   }
   function toggleMenu() { setMenu(!topbar.classList.contains('open')); }
   menuBtn.addEventListener('click', toggleMenu);
@@ -1029,7 +1039,17 @@
     setMenu(false);
     var y = el.getBoundingClientRect().top + window.pageYOffset - navH() + 1;
     spyLock = true; clearTimeout(spyTimer);
-    spyTimer = setTimeout(function () { spyLock = false; updateSpy(); }, 1100);
+    userMoved = false;
+    var tries = 0;
+    /* images or the resume can load above the target mid-scroll; nudge into place once it settles */
+    function settle() {
+      var d = id === 'top' ? -window.pageYOffset : el.getBoundingClientRect().top - navH() + 1;
+      if (!userMoved && Math.abs(d) > 3 && tries++ < 3) {
+        try { window.scrollBy({ top: d, behavior: 'smooth' }); } catch (e) { window.scrollBy(0, d); }
+        spyTimer = setTimeout(settle, 600);
+      } else { spyLock = false; updateSpy(); }
+    }
+    spyTimer = setTimeout(settle, instant ? 120 : 1000);
     setActive(id === 'top' ? null : id);
     try { window.scrollTo({ top: Math.max(0, y), behavior: instant ? 'auto' : 'smooth' }); }
     catch (e) { window.scrollTo(0, Math.max(0, y)); }
@@ -1046,7 +1066,7 @@
     if (topbar.classList.contains('open') && !topbar.contains(e.target)) setMenu(false);
   });
 
-  /* ---------- SCROLL-SPY (highlights the current tab) ---------- */
+  /* ---------- SCROLL-SPY ---------- */
   var sections = tabs
     .filter(function (t) { return t.getAttribute('href') !== '#top'; })
     .map(function (t) { return document.getElementById(t.getAttribute('href').slice(1)); });
@@ -1056,7 +1076,10 @@
     tabs.forEach(function (t) {
       var on = t.getAttribute('href') === '#' + cur;
       t.classList.toggle('active', on);
-      if (on) { t.setAttribute('aria-current', 'true'); if (cur !== 'top') { var f = t.querySelector('.t-full'); label = (f || t).textContent; } } else t.removeAttribute('aria-current');
+      if (on) {
+        t.setAttribute('aria-current', 'true');
+        if (cur !== 'top') { var f = t.querySelector('.t-full'); label = (f || t).textContent; }
+      } else t.removeAttribute('aria-current');
     });
     menuCurrent.textContent = label || 'Tap for portfolio!';
   }
@@ -1093,16 +1116,15 @@
   }
   function openPdf(url) { return loadPdfJs().then(function (lib) { return lib.getDocument(encodeURI(url)).promise; }); }
 
-  /* Resume: pages are drawn to fit INSIDE the frame (frame is border-box, 2px border each side) */
   var frame = document.getElementById('resume-frame');
-  var BORDER = 4;
+  var BORDER = 2;
   var resumeDoc = null, resumeW = 0, resumeBusy = false;
   function resumeAvail() {
     var p = frame.parentNode, cs = getComputedStyle(p);
-    return p.clientWidth - parseFloat(cs.paddingLeft) - parseFloat(cs.paddingRight);   /* content width, excluding section padding */
+    return p.clientWidth - parseFloat(cs.paddingLeft) - parseFloat(cs.paddingRight);
   }
   function resumeFrameW(pageW, pageH) {
-    var byHeight = (window.innerHeight - navH() - 90) * (pageW / pageH) + BORDER;      /* whole page fits one screen on desktop */
+    var byHeight = (window.innerHeight - navH() - 90) * (pageW / pageH) + BORDER;   /* whole page fits one screen on desktop */
     return Math.floor(Math.max(260, Math.min(resumeAvail(), 900, byHeight)));
   }
   function renderResume() {
@@ -1129,7 +1151,7 @@
       var v1 = page.getViewport({ scale: 1 });
       var v = page.getViewport({ scale: (cssW / v1.width) * dpr });
       var c = document.createElement('canvas');
-      c.width = v.width; c.height = v.height;       /* CSS makes it width:100% of the frame's inner box */
+      c.width = v.width; c.height = v.height;
       return page.render({ canvasContext: c.getContext('2d'), viewport: v }).promise.then(function () { return c; });
     });
   }
@@ -1142,7 +1164,6 @@
   var rt;
   window.addEventListener('resize', function () { clearTimeout(rt); rt = setTimeout(renderResume, 200); });
 
-  /* Thumbnails: first page of a PDF drawn into the section image frame */
   function initThumb(box) {
     var canvas = box.querySelector('canvas');
     openPdf(box.dataset.pdfThumb).then(function (doc) {
@@ -1157,7 +1178,6 @@
     }).catch(function () { box.closest('.section').classList.add('no-media'); });
   }
 
-  /* start PDF work only when near the viewport */
   var lazyTargets = [frame].concat(Array.prototype.slice.call(document.querySelectorAll('[data-pdf-thumb]')));
   function startLazy(el) { if (el === frame) initResume(); else initThumb(el); }
   if ('IntersectionObserver' in window) {
@@ -1167,20 +1187,18 @@
     lazyTargets.forEach(function (t) { lio.observe(t); });
   } else { lazyTargets.forEach(startLazy); }
 
-  /* ---------- CAROUSEL: built from every image on the page, seamless loop, swipe/drag ---------- */
+  /* ---------- PHOTO STRIP: built from every photo on the page, seamless loop, swipe/drag ---------- */
   (function () {
     var carousel = document.getElementById('carousel');
     var track = document.getElementById('carousel-track');
     var holder = carousel.closest('.carousel-wrap');
     var reduce = window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches;
-    var setW = 0, offset = 0, paused = false, last = 0, SPEED = 45, started = false; /* px per second */
+    var setW = 0, offset = 0, paused = false, last = 0, SPEED = 40, started = false;
     var dragging = false, startX = 0, startOffset = 0, momentum = 0, lastX = 0, lastT = 0, resumeT, bt;
     function wrap() { if (setW > 0) offset = ((offset % setW) + setW) % setW; }
     function apply() { track.style.transform = 'translate3d(' + (-offset) + 'px,0,0)'; }
     function schedule() { clearTimeout(bt); bt = setTimeout(build, 80); }
 
-    /* 1. Gather images: hand-added slides first, then, section by section, the section photo
-          and every photo inside that section's details panel. Duplicates are skipped. */
     function collect() {
       var seen = {}, list = [];
       function add(src, alt, sec, title) {
@@ -1193,7 +1211,7 @@
       Array.prototype.forEach.call(document.querySelectorAll('main .section'), function (sec) {
         var im = sec.querySelector('.media-frame > img');
         var h = sec.querySelector('h2');
-        var title = h ? h.textContent : '';
+        var title = sec.getAttribute('data-label') || (h ? h.textContent : '');
         if (im) add(im.getAttribute('src'), im.alt, sec.id, title);
         var tpl = document.getElementById('details-' + sec.id);
         if (tpl) Array.prototype.forEach.call(tpl.content.querySelectorAll('img'), function (i) {
@@ -1204,18 +1222,37 @@
       return list;
     }
 
-    /* 2. Create slides; a slide only shows once its image has really loaded (missing files are dropped). */
+    /* Photos are revealed together, and only once each one is fully downloaded AND decoded,
+       so visitors never see half-drawn images. If some are slow, the strip appears after
+       SHOW_AFTER ms with the photos that are ready, and late ones slip in as they finish. */
+    var pending = 0, shown = false, SHOW_AFTER = 2500;
+    function reveal() {
+      if (shown) return;
+      shown = true;
+      build();
+      carousel.classList.add('shown');
+    }
+    function settled() {
+      pending--;
+      if (shown) schedule(); else if (pending <= 0) reveal();
+    }
     function populate() {
       var items = collect();
       track.innerHTML = '';
+      pending = items.length;
+      if (!items.length) { holder.style.display = 'none'; return; }
+      setTimeout(function () { if (track.querySelector('.slide.ready')) reveal(); }, SHOW_AFTER);
       items.forEach(function (it) {
         var fig = document.createElement('figure');
         fig.className = 'slide';
         var img = new Image();
         img.alt = it.alt;
         img.decoding = 'async';
-        img.addEventListener('load', function () { fig.classList.add('ready'); schedule(); });
-        img.addEventListener('error', function () { fig.remove(); schedule(); });
+        img.addEventListener('load', function () {
+          var ready = function () { fig.classList.add('ready'); settled(); };
+          if (img.decode) img.decode().then(ready, ready); else ready();
+        });
+        img.addEventListener('error', function () { fig.remove(); settled(); });
         img.src = it.src;
         fig.appendChild(img);
         if (it.sec) {
@@ -1228,8 +1265,8 @@
       });
     }
 
-    /* 3. Duplicate the loaded slides enough times to fill the screen so the loop never ends or jumps. */
     function build() {
+      if (!shown) return;
       Array.prototype.forEach.call(track.querySelectorAll('.clone'), function (n) { n.remove(); });
       var orig = Array.prototype.slice.call(track.querySelectorAll('.slide.ready'));
       holder.style.display = orig.length ? '' : 'none';
@@ -1253,11 +1290,11 @@
       if (!last) last = t;
       var dt = Math.min(t - last, 100); last = t;
       if (!dragging && setW > 0) {
-        if (Math.abs(momentum) > 8) {                 /* swipe momentum after letting go */
+        if (Math.abs(momentum) > 8) {
           offset += momentum * dt / 1000;
           momentum *= Math.pow(0.92, dt / 16);
         } else if (!paused) {
-          offset += SPEED * dt / 1000;                /* gentle auto-scroll */
+          offset += SPEED * dt / 1000;
         }
         wrap(); apply();
       }
@@ -1268,11 +1305,8 @@
     if (reduce) carousel.classList.add('static');
     var rb; window.addEventListener('resize', function () { clearTimeout(rb); rb = setTimeout(build, 250); });
 
-    /* hover pause (mouse only) */
     carousel.addEventListener('pointerenter', function (e) { if (e.pointerType === 'mouse') paused = true; });
     carousel.addEventListener('pointerleave', function (e) { if (e.pointerType === 'mouse' && !dragging) paused = false; });
-
-    /* swipe / drag in either direction; vertical page scroll still works */
     carousel.addEventListener('pointerdown', function (e) {
       if (e.pointerType === 'mouse' && e.button !== 0) return;
       dragging = true; paused = true; momentum = 0;
@@ -1292,7 +1326,6 @@
     function endDrag(e) {
       if (!dragging) return;
       dragging = false;
-      /* a tap (almost no movement) on a captioned slide jumps to that section */
       if (e.type === 'pointerup' && Math.abs(e.clientX - startX) < 8 && Math.abs(offset - startOffset) < 8) {
         var el = document.elementFromPoint(e.clientX, e.clientY);
         var slide = el && el.closest ? el.closest('.slide[data-section]') : null;
@@ -1302,13 +1335,13 @@
       if (e.type === 'pointercancel') momentum = 0;
       var touchLike = e.pointerType && e.pointerType !== 'mouse';
       resumeT = setTimeout(function () { paused = false; }, touchLike ? 1500 : 0);
-      if (!touchLike) paused = true;   /* mouse stays hovering until it leaves */
+      if (!touchLike) paused = true;
     }
     carousel.addEventListener('pointerup', endDrag);
     carousel.addEventListener('pointercancel', endDrag);
   })();
 
-  /* ---------- EMAIL: copy address to clipboard (backup when no mail app is set up) + open mail app ---------- */
+  /* ---------- EMAIL: copy address to clipboard + open mail app ---------- */
   (function () {
     var EMAIL = 'crabbendams@gmail.com';
     var toast = document.getElementById('toast');
@@ -1336,15 +1369,14 @@
     }
     Array.prototype.forEach.call(document.querySelectorAll('a[href^="mailto:"]'), function (a) {
       a.addEventListener('click', function () {
-        /* no preventDefault: the mail app still opens if one exists */
         copyText(EMAIL)
-          .then(function () { showToast('Email copied to clipboard!'); })
+          .then(function () { showToast('Email copied to clipboard'); })
           .catch(function () { showToast(EMAIL); });
       });
     });
   })();
 
-  /* ---------- ANALYTICS EVENTS (GoatCounter): counts clicks; does nothing if the script is blocked ---------- */
+  /* ---------- ANALYTICS EVENTS (GoatCounter) ---------- */
   function track(name) {
     try { if (window.goatcounter && window.goatcounter.count) window.goatcounter.count({ path: name, title: name, event: true }); } catch (e) {}
   }
@@ -1356,12 +1388,13 @@
     else if (/^mailto:/i.test(h)) track('click-email');
     else if (/linkedin\.com/i.test(h)) track('click-linkedin');
     else if (/instagram\.com/i.test(h)) track('click-instagram');
+    else if (/crabbendam\.net\/uas/i.test(h)) track('click-uas-tool');
     else if (/Samuel Crabbendam\.pdf/i.test(h) && el.hasAttribute('download')) track('resume-download');
     else if (h === '#resume') track('resume-view');
     else if (/\.pdf(\?|$)/i.test(h)) track('pdf-' + decodeURIComponent(h.split('/').pop()));
   }, true);
 
-  /* ---------- LAYERS: details panel + photo viewer (focus trap, inert page, Back button closes top layer) ---------- */
+  /* ---------- LAYERS: details panel + photo viewer ---------- */
   var overlay = document.getElementById('overlay');
   var sheetBody = document.getElementById('sheet-body');
   var sheetTitle = document.getElementById('sheet-title');
@@ -1370,7 +1403,7 @@
   var vImg = document.getElementById('v-img'), vCap = document.getElementById('v-cap'), vCount = document.getElementById('v-count');
   var vOpen = document.getElementById('v-open'), vStage = document.getElementById('v-stage');
   var pageEls = ['main-wrapper', 'topbar'].map(function (id) { return document.getElementById(id); }).filter(Boolean);
-  var layers = [];        /* stack: 'details', 'viewer' */
+  var layers = [];
   var focusBack = {};
   var skipPops = 0;
   var supportsInert = 'inert' in HTMLElement.prototype;
@@ -1385,12 +1418,10 @@
     layers.push(name);
     try { history.pushState({ layer: name }, ''); } catch (e) {}
   }
-  /* close from UI (button / Esc / backdrop): also removes the history entry we added */
   function popLayerViaUI() {
     try { skipPops++; history.back(); } catch (e) { skipPops = 0; }
   }
 
-  /* ----- details panel ----- */
   function openDetails(id, trigger) {
     var tpl = document.getElementById('details-' + id);
     if (!tpl || layers.indexOf('details') !== -1) return;
@@ -1416,7 +1447,6 @@
     if (f && f.focus && document.contains(f)) { try { f.focus({ preventScroll: true }); } catch (e) { f.focus(); } }
   }
 
-  /* ----- photo viewer ----- */
   var vItems = [], vIndex = 0, vBusy = 0;
   function vShow(i, dir) {
     if (!vItems.length) return;
@@ -1445,7 +1475,6 @@
     viewer.classList.add('open');
     viewer.setAttribute('aria-hidden', 'false');
     root.classList.add('modal-open');
-    /* page behind is already inert if the viewer was opened from the details panel; otherwise make it inert now */
     if (layers.indexOf('details') !== -1) { overlay.setAttribute('aria-hidden', 'true'); if (supportsInert) overlay.inert = true; }
     else setPageInert(true);
     pushLayer('viewer');
@@ -1468,19 +1497,16 @@
     if (f && f.focus && document.contains(f)) { try { f.focus({ preventScroll: true }); } catch (e) { f.focus(); } }
   }
 
-  /* closing: UI paths go through history.back() so the stack stays in sync; popstate does the real work */
   function closeTop() {
     if (!layers.length) return;
     popLayerViaUI();
   }
   window.addEventListener('popstate', function () {
     if (skipPops > 0) skipPops--;
-    /* either way, make our layer stack match: a popstate always means one layer went away */
     if (!layers.length) return;
     var top = layers.pop();
     if (top === 'viewer') hideViewer(); else if (top === 'details') hideDetails();
   });
-  /* safety: if history.back() could not fire a popstate, close directly */
   function closeTopSafe() {
     var before = layers.length;
     closeTop();
@@ -1502,7 +1528,8 @@
   document.getElementById('v-prev').addEventListener('click', function () { vShow(vIndex - 1, -1); });
   document.getElementById('v-next').addEventListener('click', function () { vShow(vIndex + 1, 1); });
 
-  /* photo tiles inside the details panel open the viewer (Ctrl/Cmd/middle click still opens the file normally) */
+  var IMG_RE = /\.(png|jpe?g|gif|webp|avif)(\?|$)/i;
+
   sheetBody.addEventListener('click', function (e) {
     var a = e.target.closest ? e.target.closest('a.thumb') : null;
     if (!a || e.ctrlKey || e.metaKey || e.shiftKey || e.button > 0) return;
@@ -1510,14 +1537,13 @@
     var items = tiles.map(function (t) {
       var im = t.querySelector('img'), sp = t.querySelector('span');
       return { src: t.getAttribute('href'), alt: (sp ? sp.textContent : '') || (im ? im.alt : '') };
-    }).filter(function (it) { return /\.(png|jpe?g|gif|webp|avif)(\?|$)/i.test(it.src); });
+    }).filter(function (it) { return IMG_RE.test(it.src); });
     var idx = items.map(function (it) { return it.src; }).indexOf(a.getAttribute('href'));
-    if (idx < 0) return;           /* not an image (a PDF tile): let the link open normally */
+    if (idx < 0) return;
     e.preventDefault();
     openViewer(items, idx, a);
   });
 
-  /* section photos on the page open the viewer with that section's photo plus its panel photos */
   Array.prototype.forEach.call(document.querySelectorAll('main .section .media-frame > img'), function (im) {
     var sec = im.closest('.section');
     function go() {
@@ -1526,7 +1552,7 @@
       var tpl = document.getElementById('details-' + sec.id);
       if (tpl) Array.prototype.forEach.call(tpl.content.querySelectorAll('a.thumb'), function (t) {
         var h = t.getAttribute('href'), sp = t.querySelector('span');
-        if (!/\.(png|jpe?g|gif|webp|avif)(\?|$)/i.test(h)) return;
+        if (!IMG_RE.test(h)) return;
         var abs; try { abs = new URL(h, location.href).href; } catch (er) { abs = h; }
         var dup = items.some(function (x) { try { return new URL(x.src, location.href).href === abs; } catch (er) { return x.src === h; } });
         if (!dup) items.push({ src: h, alt: sp ? sp.textContent : '' });
@@ -1539,7 +1565,6 @@
     im.addEventListener('keydown', function (e) { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); go(); } });
   });
 
-  /* swipe in the viewer */
   (function () {
     var sx = 0, sy = 0, down = false, dx = 0, id = null;
     vStage.addEventListener('pointerdown', function (e) {
@@ -1549,7 +1574,7 @@
     vStage.addEventListener('pointermove', function (e) {
       if (!down || e.pointerId !== id) return;
       dx = e.clientX - sx;
-      if (Math.abs(dx) > 6 && viewer.classList.contains('single') === false) {
+      if (Math.abs(dx) > 6 && !viewer.classList.contains('single')) {
         vImg.classList.add('dragging');
         vImg.style.transform = 'translateX(' + dx + 'px)';
       }
@@ -1565,11 +1590,9 @@
     }
     vStage.addEventListener('pointerup', end);
     vStage.addEventListener('pointercancel', end);
-    /* tapping the dark area (not the photo) closes the viewer */
     vStage.addEventListener('click', function (e) { if (e.target === vStage) closeTopSafe(); });
   })();
 
-  /* keyboard: Esc closes the top layer, arrows move through photos, Tab stays inside the open layer */
   document.addEventListener('keydown', function (e) {
     if (e.key === 'Escape') {
       if (layers.length) { e.preventDefault(); closeTopSafe(); }
