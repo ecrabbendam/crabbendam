@@ -465,12 +465,13 @@
      ADD A REPORT TO TECHNICAL REPORTS (SECTION 05)
        Copy one <li> ... </li> inside <ul class="doc-list"> and change it.
 
-     ROLE / WHERE / WHEN
-       Each section's left column (the rail) holds the big number, the small
-       label and the Role / Where / When lines. Edit them there.
+     LEFT COLUMN (RAIL)
+       Each section's left column holds only the big number and the small
+       label (e.g. "Independent project"). Role, place and dates live in the
+       resume and in each details panel's header (data-kicker).
 
      CHANGE TEXT
-       Edit the words between the tags. Use &amp; for "&". Numbers in the boxes
+       Write in the third person (Samuel ... / he ...). Edit the words between the tags. Use &amp; for "&". Numbers in the boxes
        are <dd>; the small text under them is <dt>.
 
      ICONS
@@ -517,7 +518,7 @@
       <div class="hero-title">
         <p class="label eyebrow">Aerospace Engineering &middot; Gainesville, FL</p>
         <h1>Samuel<br><em>Crabbendam</em></h1>
-        <p class="lede">Aerospace engineering student at the University of Florida and private pilot. I design, build and test flight hardware, then check it against my own analysis.</p>
+        <p class="lede">Aerospace engineering student at the University of Florida and private pilot. Samuel designs, builds and tests flight hardware, then checks it against his own analysis.</p>
       </div>
 
       <figure class="hero-photo">
@@ -530,7 +531,7 @@
         <p class="availability label"><span class="sq" aria-hidden="true"></span>Seeking Summer 2027 engineering internships</p>
         <div class="btn-row">
           <a class="btn btn-solid" href="#resume">View resume <i class="ico ico-down" aria-hidden="true"></i></a>
-          <a class="btn" href="mailto:crabbendams@gmail.com">Email me <i class="ico ico-right" aria-hidden="true"></i></a>
+          <a class="btn" href="mailto:crabbendams@gmail.com">Email Samuel <i class="ico ico-right" aria-hidden="true"></i></a>
           <a class="btn" href="https://www.linkedin.com/in/samuel-crabbendam-93ab33349" target="_blank" rel="noopener">LinkedIn <i class="ico ico-ne" aria-hidden="true"></i></a>
         </div>
         <p class="hero-email"><a href="mailto:crabbendams@gmail.com">crabbendams@gmail.com</a></p>
@@ -598,15 +599,10 @@
         <aside class="rail">
           <span class="idx">01</span>
           <span class="kind label">Independent project</span>
-          <dl>
-            <div><dt class="label">Role</dt><dd>Designer, builder &amp; analyst</dd></div>
-            <div><dt class="label">Where</dt><dd>Gainesville, FL</dd></div>
-            <div><dt class="label">When</dt><dd>Jul 2026 &ndash; Present</dd></div>
-          </dl>
         </aside>
         <div class="sec-main">
           <h2>Fixed-Wing UAV: Design, Build &amp; Flight Analysis</h2>
-          <p class="summary">A 5&nbsp;ft pusher V-tail UAV running PX4, designed in Fusion360 and built by hand. I integrated the airframe, avionics and 6S propulsion, and wrote my own flight analysis tool to predict how it will fly.</p>
+          <p class="summary">A 5&nbsp;ft pusher V-tail UAV running PX4, designed in Fusion360 and built by hand. Samuel integrated the airframe, avionics and 6S propulsion, and wrote his own flight analysis tool to predict how it will fly.</p>
           <!-- KEY NUMBERS: <dd> is the big number, <dt> the text under it -->
           <dl class="figures f4">
             <div><dt>Airframe mass cut (2.5 &rarr; 1.5&nbsp;kg)</dt><dd>40%</dd></div>
@@ -614,12 +610,6 @@
             <div><dt>Predicted spar tip deflection</dt><dd>7.4&nbsp;mm</dd></div>
             <div><dt>Automated model checks</dt><dd>79</dd></div>
           </dl>
-          <ul class="highlights">
-            <li>Moved the fuselage from PLA to foamboard, cutting airframe mass from 2.5 to 1.5&nbsp;kg, and confirmed in Flow5 that the wing still carries it at 13&nbsp;m/s.</li>
-            <li>Sized a carbon fiber wing spar and splice for a 3&nbsp;g limit load with FEA in ANSYS, predicting 7.4&nbsp;mm of tip deflection.</li>
-            <li>Built a flight analysis tool with lifting-line aerodynamics, drag buildup, stability, 6-DOF dynamics and propulsion models from motor bench data, validated in 79 automated checks.</li>
-            <li>Drew GD&amp;T drawings for the airframe; wiring and soldering the full 6S electrical system from scratch.</li>
-          </ul>
           <div class="btn-row">
             <button class="btn btn-solid" data-details="uas">Details &amp; files <i class="ico ico-right" aria-hidden="true"></i></button>
             <a class="btn" href="https://crabbendam.net/uas" target="_blank" rel="noopener">Flight analysis tool <i class="ico ico-ne" aria-hidden="true"></i></a>
@@ -638,11 +628,11 @@
     <!-- PANEL 01: opened by "Details & files" in Section 01 -->
     <template id="details-uas" data-kicker="01 &middot; Independent project &middot; Jul 2026 – Present" data-title="Fixed-Wing UAV: Design, Build &amp; Flight Analysis">
       <h5>Overview</h5>
-      <p>A 5&nbsp;ft wingspan pusher V-tail UAV running a PX4 autopilot. I designed it in Fusion360, integrating the airframe, avionics and 6S propulsion, and produced GD&amp;T drawings for the build.</p>
+      <p>A 5&nbsp;ft wingspan pusher V-tail UAV running a PX4 autopilot. Samuel designed it in Fusion360, integrating the airframe, avionics and 6S propulsion, and produced GD&amp;T drawings for the build.</p>
       <h5>Mass reduction</h5>
-      <p>Moving the fuselage from PLA to foamboard cut airframe mass by 40%, from 2.5 to 1.5&nbsp;kg. I checked the lighter design in Flow5 to confirm the wing still produces the required lift at 13&nbsp;m/s.</p>
+      <p>Moving the fuselage from PLA to foamboard cut airframe mass by 40%, from 2.5 to 1.5&nbsp;kg. Samuel checked the lighter design in Flow5 to confirm the wing still produces the required lift at 13&nbsp;m/s.</p>
       <h5>Wing structure</h5>
-      <p>The wing uses a NACA 2412 airfoil. I sized its carbon fiber spar and splice for a 3&nbsp;g limit load using FEA in ANSYS, which predicts 7.4&nbsp;mm of tip deflection.</p>
+      <p>The wing uses a NACA 2412 airfoil. Samuel sized its carbon fiber spar and splice for a 3&nbsp;g limit load using FEA in ANSYS, which predicts 7.4&nbsp;mm of tip deflection.</p>
       <h5>Flight analysis tool</h5>
       <p>The tool covers lifting-line aerodynamics, drag buildup, stability and 6-DOF dynamics. Propulsion and performance models built from motor bench data predict thrust, climb, top speed and battery endurance.</p>
       <ul class="detail-list">
@@ -650,7 +640,7 @@
         <li>Monte Carlo analysis puts uncertainty bounds on the predictions.</li>
       </ul>
       <h5>Status</h5>
-      <p>I am wiring and soldering the full electrical system from scratch: 6S battery, ESC, motor, receiver and control surface servos.</p>
+      <p>Samuel is wiring and soldering the full electrical system from scratch: 6S battery, ESC, motor, receiver and control surface servos.</p>
       <h4>Links &amp; files</h4>
       <div class="file-list">
         <a class="file" href="https://crabbendam.net/uas" target="_blank" rel="noopener">
@@ -673,26 +663,15 @@
         <aside class="rail">
           <span class="idx">02</span>
           <span class="kind label">Collegiate rocketry</span>
-          <dl>
-            <div><dt class="label">Role</dt><dd>Payload Mechanics Responsible Engineer</dd></div>
-            <div><dt class="label">Team</dt><dd>Swamp Launch Rocketry, UF</dd></div>
-            <div><dt class="label">When</dt><dd>Aug 2024 &ndash; Present</dd></div>
-          </dl>
         </aside>
         <div class="sec-main">
           <h2>Swamp Launch Rocketry: 2027 IREC Sensor Payload</h2>
-          <p class="summary">I lead the payload mechanics subteam on UF&rsquo;s collegiate rocketry team, taking the 2027 IREC sensor payload for a two-stage supersonic rocket from concept to prototype.</p>
+          <p class="summary">Samuel leads the payload mechanics subteam on UF&rsquo;s collegiate rocketry team, taking the 2027 IREC sensor payload for a two-stage supersonic rocket from concept to prototype.</p>
           <dl class="figures">
-            <div><dt>Engineers on the subteam I lead</dt><dd>6</dd></div>
+            <div><dt>Engineers on the subteam he leads</dt><dd>6</dd></div>
             <div><dt>Payload temperature band at 6&nbsp;g</dt><dd>&plusmn;5&nbsp;&deg;C</dd></div>
             <div><dt>Iterations of the 2025 deployment mechanism</dt><dd>3</dd></div>
           </dl>
-          <ul class="highlights">
-            <li>Led a 6-person subteam from concept to prototype; developed a reefing sensor suite with the electronics subteam, and our ICDs were approved at PDR.</li>
-            <li>Selected PETG for the payload structure through a material trade study of heat deflection temperature, glass transition and cost.</li>
-            <li>Engineered a thermoelectric system that holds payloads within &plusmn;5&nbsp;&deg;C of 30&nbsp;&deg;C under 6&nbsp;g launch loads.</li>
-            <li>Designed, machined and tested an aluminum and ABS chase camera deployment mechanism for the 2025 IREC through 3 iterations.</li>
-          </ul>
           <div class="btn-row">
             <button class="btn btn-solid" data-details="rocketry">Details &amp; files <i class="ico ico-right" aria-hidden="true"></i></button>
           </div>
@@ -710,15 +689,15 @@
     <!-- PANEL 02 -->
     <template id="details-rocketry" data-kicker="02 &middot; Payload Mechanics Responsible Engineer &middot; Aug 2024 – Present" data-title="Swamp Launch Rocketry: 2027 IREC Sensor Payload">
       <h5>Role</h5>
-      <p>Payload Mechanics Responsible Engineer on UF&rsquo;s Swamp Launch Rocketry team since August 2024. I lead a 6-person subteam that took the 2027 IREC sensor payload, flying on a two-stage supersonic rocket, from concept to prototype.</p>
+      <p>Payload Mechanics Responsible Engineer on UF&rsquo;s Swamp Launch Rocketry team since August 2024. He leads a 6-person subteam that took the 2027 IREC sensor payload, flying on a two-stage supersonic rocket, from concept to prototype.</p>
       <h5>Sensor suite and interfaces</h5>
-      <p>We developed a reefing sensor suite together with the electronics subteam. Our interface control documents (ICDs) were approved at the preliminary design review (PDR).</p>
+      <p>The subteam developed a reefing sensor suite together with the electronics subteam. Its interface control documents (ICDs) were approved at the preliminary design review (PDR).</p>
       <h5>Material trade study: PETG</h5>
-      <p>I selected PETG for the payload structure through a trade study that weighed heat deflection temperature, glass transition temperature and cost. The payload geometry was designed for additive manufacturing from the start.</p>
+      <p>Samuel selected PETG for the payload structure through a trade study that weighed heat deflection temperature, glass transition temperature and cost. The payload geometry was designed for additive manufacturing from the start.</p>
       <h5>Thermal management</h5>
-      <p>I engineered a thermoelectric thermal management system that holds the payloads within &plusmn;5&nbsp;&deg;C of 30&nbsp;&deg;C under 6&nbsp;g launch loads.</p>
+      <p>Samuel engineered a thermoelectric thermal management system that holds the payloads within &plusmn;5&nbsp;&deg;C of 30&nbsp;&deg;C under 6&nbsp;g launch loads.</p>
       <h5>2025 IREC: chase camera deployment</h5>
-      <p>For the 2025 competition I designed, machined and tested an aluminum and ABS chase camera deployment mechanism, refining it through 3 iterations.</p>
+      <p>For the 2025 competition he designed, machined and tested an aluminum and ABS chase camera deployment mechanism, refining it through 3 iterations.</p>
       <!-- Add <h4>Images</h4> <div class="thumb-grid"> ... </div> or <h4>Documents</h4> <div class="file-list"> ... </div> here (see the guide at the top). -->
     </template>
 
@@ -730,25 +709,15 @@
         <aside class="rail">
           <span class="idx">03</span>
           <span class="kind label">Research</span>
-          <dl>
-            <div><dt class="label">Role</dt><dd>Experimental Aerodynamics Test Engineer</dd></div>
-            <div><dt class="label">Group</dt><dd>Dr. Mohseni&rsquo;s Wind Tunnel Group, UF</dd></div>
-            <div><dt class="label">When</dt><dd>Aug 2026 &ndash; Present</dd></div>
-          </dl>
         </aside>
         <div class="sec-main">
           <h2>Recommissioning a Closed-Loop Wind Tunnel</h2>
-          <p class="summary">I&rsquo;m helping bring a 3&prime;5&Prime; &times; 3&prime;5&Prime; closed-loop wind tunnel back into service for model testing, and I own the integration of its 4-axis model positioner.</p>
+          <p class="summary">Samuel is helping bring a 3&prime;5&Prime; &times; 3&prime;5&Prime; closed-loop wind tunnel back into service for model testing, and owns the integration of its 4-axis model positioner.</p>
           <dl class="figures">
             <div><dt>Yaw range from the split floor insert</dt><dd>&plusmn;180&deg;</dd></div>
             <div><dt>Cut tolerance on 10 support members (in.)</dt><dd>&plusmn;0.1</dd></div>
             <div><dt>Velocity data acquisition range</dt><dd>20&nbsp;m/s</dd></div>
           </dl>
-          <ul class="highlights">
-            <li>Traced positioner interference to the test section floor and resolved it with GD&amp;T drawings for a split insert that allows &plusmn;180&deg; of yaw.</li>
-            <li>Built the positioner support fixture from 10 Unistrut members cut to 20 &plusmn; 0.1&nbsp;in., aligned under the test section.</li>
-            <li>Developing flow characterization and velocity data acquisition up to 20&nbsp;m/s with a Velmex 3-axis pitot-static traverse.</li>
-          </ul>
           <div class="btn-row">
             <button class="btn btn-solid" data-details="windtunnel">Details &amp; files <i class="ico ico-right" aria-hidden="true"></i></button>
           </div>
@@ -766,13 +735,13 @@
     <!-- PANEL 03 -->
     <template id="details-windtunnel" data-kicker="03 &middot; Dr. Mohseni&rsquo;s Wind Tunnel Group, UF &middot; Aug 2026 – Present" data-title="Recommissioning a Closed-Loop Wind Tunnel">
       <h5>Role</h5>
-      <p>Experimental Aerodynamics Test Engineer in Dr. Mohseni&rsquo;s wind tunnel group at the University of Florida. We are recommissioning a closed-loop wind tunnel with a 3&prime;5&Prime; &times; 3&prime;5&Prime; (about 1.04&nbsp;m) test section for model testing, and I own the integration of its 4-axis model positioner.</p>
+      <p>Experimental Aerodynamics Test Engineer in Dr. Mohseni&rsquo;s wind tunnel group at the University of Florida. The group is recommissioning a closed-loop wind tunnel with a 3&prime;5&Prime; &times; 3&prime;5&Prime; (about 1.04&nbsp;m) test section for model testing, and Samuel owns the integration of its 4-axis model positioner.</p>
       <h5>Positioner interference and the split insert</h5>
-      <p>The positioner could not move freely through the test section floor. I traced the interference to the floor itself and resolved it with GD&amp;T drawings for a split insert that gives the model &plusmn;180&deg; of yaw.</p>
+      <p>The positioner could not move freely through the test section floor. Samuel traced the interference to the floor itself and resolved it with GD&amp;T drawings for a split insert that gives the model &plusmn;180&deg; of yaw.</p>
       <h5>Support fixture</h5>
-      <p>I built the positioner support fixture from 10 Unistrut members, each cut to 20&nbsp;&plusmn;&nbsp;0.1&nbsp;in., and aligned it under the test section.</p>
+      <p>Samuel built the positioner support fixture from 10 Unistrut members, each cut to 20&nbsp;&plusmn;&nbsp;0.1&nbsp;in., and aligned it under the test section.</p>
       <h5>Flow characterization</h5>
-      <p>I am developing flow characterization and velocity data acquisition up to 20&nbsp;m/s using a Velmex 3-axis pitot-static traverse. The survey documents the flow the facility delivers and is the baseline for model testing.</p>
+      <p>Samuel is developing flow characterization and velocity data acquisition up to 20&nbsp;m/s using a Velmex 3-axis pitot-static traverse. The survey documents the flow the facility delivers and is the baseline for model testing.</p>
       <h4>Images</h4>
       <div class="thumb-grid">
         <a class="thumb" href="images/IMG_9568.jpeg" target="_blank" rel="noopener"><img loading="lazy" src="images/IMG_9568.jpeg" alt=""><span>Test section and positioner setup</span></a>
@@ -787,11 +756,6 @@
         <aside class="rail">
           <span class="idx">04</span>
           <span class="kind label">Internship</span>
-          <dl>
-            <div><dt class="label">Role</dt><dd>Project Engineering Intern</dd></div>
-            <div><dt class="label">Company</dt><dd>Garney Construction, Tampa, FL</dd></div>
-            <div><dt class="label">When</dt><dd>May &ndash; Aug 2026</dd></div>
-          </dl>
         </aside>
         <div class="sec-main">
           <h2>Garney Construction: Water Treatment Facility</h2>
@@ -802,12 +766,6 @@
             <div><dt>Weekly production delays cut</dt><dd>20%</dd></div>
             <div><dt>Technical verification reports</dt><dd>4</dd></div>
           </dl>
-          <ul class="highlights">
-            <li>Authored 4 technical verification reports and coordinated 15 change orders and submittals across field and vendor teams.</li>
-            <li>Performed weekly QC inspections on 4 structural assemblies, following procedures and resolving deviations with field crews.</li>
-            <li>Verified GD&amp;T on assembly drawings for 11 concrete assemblies, confirming &plusmn;2&nbsp;in. design-to-production tolerances.</li>
-            <li>Built an Excel data tool to track procurement, cutting production delays by 20% weekly.</li>
-          </ul>
           <div class="btn-row">
             <button class="btn btn-solid" data-details="garney">Details &amp; files <i class="ico ico-right" aria-hidden="true"></i></button>
           </div>
@@ -824,7 +782,7 @@
     <!-- PANEL 04 -->
     <template id="details-garney" data-kicker="04 &middot; Project Engineering Intern &middot; May – Aug 2026" data-title="Garney Construction: Water Treatment Facility">
       <h5>Role</h5>
-      <p>As a Project Engineering Intern on the David L. Tippin Water Treatment Facility in Tampa, I worked between field crews and vendors on verification, quality control, submittals and procurement.</p>
+      <p>As a Project Engineering Intern on the David L. Tippin Water Treatment Facility in Tampa, Samuel worked between field crews and vendors on verification, quality control, submittals and procurement.</p>
       <ul class="detail-list">
         <li>Authored 4 technical verification reports and coordinated 15 change orders and submittals.</li>
         <li>Performed weekly QC inspections on 4 structural assemblies, including rebar placed within 2&nbsp;in. of the formwork, caught before concrete placement.</li>
@@ -867,10 +825,6 @@
         <aside class="rail">
           <span class="idx">05</span>
           <span class="kind label">Coursework</span>
-          <dl>
-            <div><dt class="label">School</dt><dd>University of Florida</dd></div>
-            <div><dt class="label">Fields</dt><dd>Aerospace &amp; mechanical engineering</dd></div>
-          </dl>
         </aside>
         <div class="sec-main">
           <h2>Technical Reports</h2>
@@ -957,7 +911,7 @@
     <div class="wrap">
       <div class="foot-grid">
         <span class="label">Contact</span>
-        <h2>Let&rsquo;s talk about the work.</h2>
+        <h2>Get in touch.</h2>
         <a class="foot-mail" href="mailto:crabbendams@gmail.com">crabbendams@gmail.com</a>
         <div class="btn-row">
           <a class="btn btn-solid" href="images/Samuel Crabbendam.pdf" download>Download resume <i class="ico ico-down" aria-hidden="true"></i></a>
