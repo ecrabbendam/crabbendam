@@ -10,28 +10,17 @@
 <meta property="og:title" content="Samuel Crabbendam | Aerospace Engineering">
 <meta property="og:description" content="UAV design and flight analysis, rocketry payloads, wind tunnel testing, and project engineering. University of Florida, B.S. Aerospace Engineering, May 2028.">
 <meta property="og:type" content="website">
-<meta name="theme-color" content="#F1ECE3">
+<meta name="theme-color" content="#F8F9F7">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:ital,wght@0,400;0,500;0,600;1,400&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400&display=swap" rel="stylesheet">
-<script>
-  /* Preloader plays once per browser session; repeat views load instantly. */
-  try { if (sessionStorage.getItem('sc_preloader_seen')) document.documentElement.classList.add('skip-pl'); } catch (e) {}
-  /* People who ask their device for reduced motion skip the preloader animation. */
-  try { if (window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches) document.documentElement.classList.add('skip-pl'); } catch (e) {}
-  /* Failsafe: if anything ever stops the page from revealing itself, force it visible after 9 seconds. */
-  setTimeout(function () {
-    var b = document.body;
-    if (!b || !b.classList.contains('loaded')) document.documentElement.classList.add('fail-open');
-  }, 9000);
-</script>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@75..100,500..700&family=IBM+Plex+Sans:ital,wght@0,400;0,500;0,600;1,400&display=swap" rel="stylesheet">
 <noscript><style>
-  /* Visitors with JavaScript turned off still see the whole page. */
-  #preloader { display: none !important; }
-  #main-wrapper { opacity: 1 !important; transform: none !important; }
-  .topbar { position: static !important; transform: none !important; opacity: 1 !important; }
-  .mobile-bar { display: none !important; }
-  .tabs { position: static !important; display: flex !important; flex-wrap: wrap; height: auto !important; visibility: visible !important; opacity: 1 !important; transform: none !important; pointer-events: auto !important; max-height: none !important; }
+  /* Visitors with JavaScript turned off still get a working header. */
+  .topbar { position: static !important; }
+  .bar { height: auto !important; flex-wrap: wrap; padding-top: 12px; padding-bottom: 12px; }
+  .nav { display: flex !important; flex-wrap: wrap; margin-left: 0 !important; }
+  .nav a { padding: 8px 10px 8px 0 !important; }
+  .nav-cta, .nav-ind, .menu-btn, .menu { display: none !important; }
   .hero { padding-top: 40px !important; }
   #resume-frame .resume-msg { display: none; }
 </style></noscript>
@@ -39,29 +28,31 @@
 <!-- =====================================================================
      DESIGN (CSS). You rarely need to edit anything in this <style> block.
      The three site colors are the first three lines under :root.
+     The three type sizes are the next three. Do not add more.
      All of the page CONTENT is further down, inside <body>.
      ===================================================================== -->
 <style>
   :root {
-    --paper: #F1ECE3;     /* background */
-    --ink: #17150F;       /* text, lines, buttons */
-    --accent: #C4400F;    /* orange: used sparingly */
+    --paper: #F8F9F7;     /* background */
+    --ink: #1D232B;       /* text, lines, buttons */
+    --accent: #1F4E79;    /* drafting blue: links, active section, focus */
 
-    /* TYPE SCALE: the whole site uses only these sizes */
-    --fs-s: 12px;                              /* small labels (typewriter style) */
-    --fs-m: 16px;                              /* all reading text and buttons */
-    --fs-ml: 20px;                             /* hero intro line only */
-    --fs-l: clamp(1.9rem, 3vw, 2.5rem);        /* titles and the big key numbers */
-    --fs-xl: clamp(3.2rem, 8vw, 7.6rem);       /* your name at the top */
-    --fs-idx: clamp(2.8rem, 4.6vw, 4.4rem);    /* big section numbers 01, 02, ... */
+    /* TYPE SCALE: the whole site uses only these three sizes */
+    /* each size is fluid: it grows a little on large monitors so the page never looks sparse */
+    --fs-s: clamp(13px, 0.2vw + 10.5px, 15px);       /* labels, captions, navigation */
+    --fs-m: clamp(16px, 0.3vw + 12.5px, 19px);       /* reading text and buttons */
+    --fs-l: clamp(1.9rem, 3vw + 0.4rem, 3.75rem);    /* name, section titles, key numbers */
 
-    --rule: 1px solid var(--ink);
-    --nav-h: 56px;        /* updated automatically by JS to the real bar height */
+    /* shades of the ink color (not new colors) */
+    --muted: color-mix(in srgb, var(--ink) 70%, var(--paper));
+    --line: color-mix(in srgb, var(--ink) 16%, var(--paper));
+
+    --nav-h: 64px;        /* updated automatically by JS to the real bar height */
     --gutter: clamp(20px, 4vw, 56px);
-    --maxw: 1320px;
-    --serif: 'Newsreader', 'Iowan Old Style', Georgia, serif;
+    --maxw: clamp(1240px, 78vw, 1600px);   /* content width grows with the monitor, up to 1600px */
+    --radius: 4px;
+    --display: 'Archivo', 'Arial Narrow', 'Helvetica Neue', Arial, sans-serif;
     --sans: 'IBM Plex Sans', 'Helvetica Neue', Arial, sans-serif;
-    --mono: 'IBM Plex Mono', ui-monospace, 'SFMono-Regular', Menlo, monospace;
 
     /* Arrow icons are drawn as SVG so every phone shows the same thin arrow (no emoji). */
     --i-right: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23000' stroke-width='2'%3E%3Cpath d='M3 12h17M13 5l7 7-7 7'/%3E%3C/svg%3E");
@@ -74,8 +65,7 @@
 
   * { box-sizing: border-box; }
   html { scroll-behavior: smooth; -webkit-text-size-adjust: 100%; }
-  html.preloading, html.preloading body,
-  html.modal-open, html.modal-open body { overflow: hidden; }
+  html.modal-open, html.modal-open body, html.menu-open, html.menu-open body { overflow: hidden; }
   body { margin: 0; background: var(--paper); color: var(--ink); font: 400 var(--fs-m)/1.6 var(--sans); -webkit-font-smoothing: antialiased; }
   a { color: inherit; }
   img { max-width: 100%; display: block; }
@@ -83,13 +73,12 @@
   ::selection { background: var(--accent); color: var(--paper); }
   :focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; }
 
-  /* One small label style is used everywhere (tabs, captions, tags). */
-  .label { font: 500 var(--fs-s)/1.4 var(--mono); letter-spacing: 0.06em; text-transform: uppercase; }
-  .label b { font-weight: 500; color: var(--accent); }
+  /* One small label style is used everywhere (captions, tags, dates). */
+  .label { font: 400 var(--fs-s)/1.45 var(--sans); color: var(--muted); }
   .wrap { max-width: var(--maxw); margin: 0 auto; padding: 0 var(--gutter); }
 
   /* icons: <i class="ico ico-right"></i>, ico-left, ico-down, ico-up, ico-ne (opens in new tab), ico-x */
-  .ico { display: inline-block; flex: none; width: 1.05em; height: 1.05em; vertical-align: -0.15em; background-color: currentColor; -webkit-mask: var(--ico) center / contain no-repeat; mask: var(--ico) center / contain no-repeat; }
+  .ico { display: inline-block; flex: none; width: 1em; height: 1em; vertical-align: -0.12em; background-color: currentColor; -webkit-mask: var(--ico) center / contain no-repeat; mask: var(--ico) center / contain no-repeat; }
   .ico-right { --ico: var(--i-right); }
   .ico-left { --ico: var(--i-left); }
   .ico-down { --ico: var(--i-down); }
@@ -100,119 +89,132 @@
   /* ---------- BUTTONS: solid = main action, outlined = secondary ---------- */
   .btn {
     display: inline-flex; align-items: center; justify-content: center; gap: 10px;
-    padding: 13px 20px; border: 2px solid var(--ink); background: var(--paper); color: var(--ink);
-    font: 600 var(--fs-m)/1.2 var(--sans); text-decoration: none; cursor: pointer;
-    transition: background .15s, color .15s, border-color .15s;
+    padding: 11px 18px; border: 1px solid var(--ink); border-radius: var(--radius);
+    background: transparent; color: var(--ink);
+    font: 500 var(--fs-m)/1.2 var(--sans); text-decoration: none; cursor: pointer;
+    transition: background-color .15s, color .15s, border-color .15s;
   }
   .btn:hover { background: var(--ink); color: var(--paper); }
   .btn-solid { background: var(--ink); color: var(--paper); }
   .btn-solid:hover { background: var(--accent); border-color: var(--accent); }
-  .btn-sm { padding: 9px 14px; }
-  .btn-row { display: flex; flex-wrap: wrap; gap: 12px; }
+  .btn-sm { padding: 8px 14px; font-size: var(--fs-s); }
+  .btn-row { display: flex; flex-wrap: wrap; gap: 10px; }
 
-  /* ---------- PRELOADER ---------- */
-  #preloader {
-    position: fixed; inset: 0; width: 100vw; height: 100vh; height: 100dvh;
-    background: var(--paper); z-index: 10000;
-    display: flex; flex-direction: column; justify-content: center; align-items: center;
-    overflow: hidden; clip-path: inset(0 0 0 0);
-    transition: clip-path 1.05s cubic-bezier(0.65, 0, 0.35, 1);
-  }
-  .loader-wrap { position: relative; display: flex; justify-content: center; align-items: center; width: 200px; height: 200px; }
-  .fading-elements { position: absolute; display: flex; flex-direction: column; justify-content: center; align-items: center; transition: opacity 0.375s ease; }
-  .loader-svg { width: 130px; height: 130px; transform: rotate(-90deg); }
-  .loader-svg .track { fill: none; stroke: var(--ink); stroke-width: 1; }
-  .loader-svg .bar { fill: none; stroke: var(--accent); stroke-width: 3; stroke-dasharray: 365; stroke-dashoffset: 365; transition: stroke-dashoffset 0.9s ease-out; }
-  .pun-text { position: absolute; top: 150px; white-space: nowrap; }
-  #flying-plane {
-    position: absolute; width: 42px; height: 42px; fill: var(--ink); z-index: 10001;
-    transform: rotate(-90deg) translateX(0);
-    transition: transform 0.6s cubic-bezier(0.34, 1.56, 0.64, 1);
-  }
-  .takeoff-ready #flying-plane { transform: rotate(0deg); }
-  .elements-fade .fading-elements { opacity: 0; }
-  .takeoff-active #flying-plane { transform: rotate(0deg) translateX(150vw); transition: transform 1.2s cubic-bezier(0.65, 0, 0.35, 1); }
-  .takeoff-active #preloader { clip-path: inset(0 0 0 100%); }
-
-  /* The top bar lives OUTSIDE #main-wrapper so nothing on the wrapper can break position:fixed. */
-  #main-wrapper { opacity: 0; transform: translateY(14px); transition: opacity 0.9s ease, transform 0.9s cubic-bezier(0.22, 1, 0.36, 1); }
-  .loaded #main-wrapper { opacity: 1; transform: none; }
-  .fail-open #preloader { display: none; }
-  .fail-open #main-wrapper { opacity: 1; transform: none; transition: none; }
-  .fail-open .topbar { opacity: 1; transform: none; }
-  html.fail-open, html.fail-open body { overflow: auto !important; }
-  .skip-pl #preloader { display: none; }
-  .skip-pl #main-wrapper { opacity: 1; transform: none; transition: none; }
-  .skip-pl .topbar { opacity: 1; transform: none; transition: none; }
-
-  /* ---------- TOP BAR ---------- */
+  /* ---------- HEADER ---------- */
   .topbar {
     position: fixed; top: 0; left: 0; right: 0; z-index: 200;
-    background: var(--paper); border-bottom: var(--rule);
-    transform: translateY(-101%); opacity: 0;
-    transition: transform 0.7s cubic-bezier(0.22, 1, 0.36, 1) 0.15s, opacity 0.5s ease 0.15s;
+    border-bottom: 1px solid transparent; transition: border-color .2s;
   }
-  .loaded .topbar { transform: none; opacity: 1; }
-  .tabs { display: flex; align-items: stretch; height: 56px; max-width: var(--maxw); margin: 0 auto; padding: 0 var(--gutter); }
-  .tab {
-    position: relative; display: flex; align-items: center; gap: 8px;
-    padding: 0 14px; white-space: nowrap; color: var(--ink); text-decoration: none;
-    font: 500 var(--fs-s)/1 var(--mono); letter-spacing: 0.06em; text-transform: uppercase;
-    border-right: var(--rule); transition: background .15s, color .15s;
-  }
-  .tab:first-child { border-left: var(--rule); }
-  .tab.first-section { margin-left: auto; border-left: var(--rule); }
-  .tab:hover { background: var(--ink); color: var(--paper); }
-  .tab.active::after { content: ""; position: absolute; left: -1px; right: -1px; bottom: -1px; height: 3px; background: var(--accent); }
-  .tab:focus-visible { outline: 2px solid var(--accent); outline-offset: -2px; }
-  .tab-home .brand { font: 400 var(--fs-ml)/1 var(--serif); letter-spacing: 0; text-transform: none; }
-  .t-short { display: none; }
-  @media (min-width: 1101px) { .t-full { display: none; } .t-short { display: inline; } }
-  .mobile-bar { display: none; }
+  /* The blur sits on a background layer: a backdrop-filter on .topbar itself would trap the fixed phone menu inside the bar. */
+  .topbar::before { content: ""; position: absolute; inset: 0; z-index: -1; background: color-mix(in srgb, var(--paper) 94%, transparent); -webkit-backdrop-filter: blur(10px); backdrop-filter: blur(10px); }
+  .topbar.scrolled, .topbar.open { border-bottom-color: var(--line); }
+  .topbar.open::before { background: var(--paper); }
+  .bar { display: flex; align-items: center; gap: 28px; height: 64px; }
+  .brand { flex: none; font: 650 var(--fs-m)/1 var(--display); font-stretch: 90%; letter-spacing: 0.01em; text-decoration: none; white-space: nowrap; }
+  .nav { position: relative; display: flex; align-self: stretch; margin-left: auto; }
+  .nav a { display: flex; align-items: center; padding: 0 11px; font: 500 var(--fs-s)/1 var(--sans); color: var(--muted); text-decoration: none; white-space: nowrap; transition: color .15s; }
+  .nav a:hover, .nav a.active { color: var(--ink); }
+  .nav a:focus-visible { outline-offset: -6px; }
+  .nav-ind { position: absolute; left: 0; bottom: -1px; height: 2px; width: 0; background: var(--accent); opacity: 0; pointer-events: none; transition: transform .3s cubic-bezier(0.22, 1, 0.36, 1), width .3s cubic-bezier(0.22, 1, 0.36, 1), opacity .2s; }
+  .nav-cta { flex: none; }
+  .menu-btn { display: none; margin-left: auto; align-items: center; gap: 10px; min-height: 44px; padding: 0 2px 0 14px; background: none; border: 0; cursor: pointer; font: 500 var(--fs-s)/1 var(--sans); -webkit-tap-highlight-color: transparent; touch-action: manipulation; }
+  .menu-ico { position: relative; width: 18px; height: 12px; }
+  /* 2px lines on whole pixels so both render with the same weight */
+  .menu-ico::before, .menu-ico::after { content: ""; position: absolute; left: 0; right: 0; height: 2px; background: currentColor; transition: transform .2s ease; }
+  .menu-ico::before { top: 2px; }
+  .menu-ico::after { top: 8px; }
+  .topbar.open .menu-ico::before { transform: translateY(3px) rotate(45deg); }
+  .topbar.open .menu-ico::after { transform: translateY(-3px) rotate(-45deg); }
+  .menu { display: none; }
+  .menu-list { list-style: none; margin: 0; padding: 4px 0 28px; }
+  .menu-list a { display: flex; align-items: center; justify-content: space-between; gap: 16px; min-height: 64px; padding: 12px 0; border-bottom: 1px solid var(--line); text-decoration: none; }
+  .m-title { display: block; font: 600 var(--fs-m)/1.3 var(--display); }
+  .m-sub { display: block; font: 400 var(--fs-s)/1.4 var(--sans); color: var(--muted); }
+  .menu-list a.active .m-title { color: var(--accent); }
+  .menu-list a.active::after { content: ""; flex: none; width: 8px; height: 8px; border-radius: 50%; background: var(--accent); }
+  .menu-actions { padding-bottom: calc(32px + env(safe-area-inset-bottom)); }
 
   /* ---------- HERO ---------- */
-  .hero { padding: calc(var(--nav-h) + clamp(36px, 6vw, 80px)) 0 clamp(48px, 7vw, 96px); border-bottom: var(--rule); }
-  .hero-grid { display: grid; grid-template-columns: minmax(0, 7fr) minmax(0, 5fr); grid-template-areas: "title photo" "body photo"; column-gap: clamp(32px, 5vw, 80px); align-items: start; }
-  .hero-title { grid-area: title; }
-  .hero-body { grid-area: body; }
-  .hero-photo { grid-area: photo; margin: 0; }
-  .hero .label.eyebrow { margin: 0 0 24px; }
-  h1 { font: 400 var(--fs-xl)/0.9 var(--serif); letter-spacing: -0.03em; margin: 0 0 28px; }
-  h1 em { font-style: italic; }
-  .lede { font: 400 var(--fs-ml)/1.5 var(--serif); max-width: 36ch; margin: 0 0 26px; }
-  .availability { display: flex; align-items: center; gap: 10px; margin: 0 0 26px; }
-  .availability .sq { width: 10px; height: 10px; background: var(--accent); flex: none; }
-  .hero .btn-row { margin-bottom: 14px; }
-  .hero-email { margin: 0 0 32px; }
-  .hero-email a { text-decoration: none; border-bottom: 1px solid var(--ink); }
-  .hero-email a:hover { color: var(--accent); border-color: var(--accent); }
-  .meta { display: grid; grid-template-columns: max-content 1fr; gap: 8px 20px; margin: 0; padding-top: 22px; border-top: var(--rule); max-width: 560px; }
-  .meta dt { padding-top: 3px; }
-  .meta dd { margin: 0; }
-  .hero-photo img { width: 100%; aspect-ratio: 4 / 5; object-fit: cover; object-position: center 22%; border: var(--rule); }
-  .hero-photo figcaption { display: flex; justify-content: space-between; gap: 12px; padding-top: 10px; }
+  .hero { padding: calc(var(--nav-h) + clamp(28px, 4vw, 56px)) 0 clamp(56px, 7vw, 96px); border-bottom: 1px solid var(--line); }
+  .hero-grid { display: grid; grid-template-columns: minmax(0, 7fr) minmax(0, 4fr); column-gap: clamp(32px, 5vw, 80px); align-items: stretch; }
+  /* the photo takes its height from the text column, so their tops and bottoms line up */
+  .hero-photo { margin: 0; position: relative; min-height: 380px; }
+  h1 { font: 700 var(--fs-l)/1.02 var(--display); font-stretch: 85%; letter-spacing: -0.01em; margin: 0 0 20px; }
+  .lede { margin: 0 0 24px; max-width: 54ch; }
 
-  /* ---------- BLOCKS (skills, resume) ---------- */
-  .block { padding: clamp(56px, 8vw, 100px) 0; border-bottom: var(--rule); }
+  /* AIRFOIL FLOW (hero): two stacked canvases, flow below and airfoil on top */
+  .flow { margin: clamp(32px, 4vw, 56px) 0 0; min-width: 0; padding-top: 12px; border-top: 1px solid var(--line); }
+  .flow-stage { position: relative; height: clamp(220px, 20vw, 380px); touch-action: pan-y; -webkit-tap-highlight-color: transparent; border-radius: var(--radius); }
+  @media (hover: hover) { .flow-stage { cursor: ew-resize; } }
+  .flow-stage canvas { position: absolute; inset: 0; width: 100%; height: 100%; display: block;
+    -webkit-mask-image: linear-gradient(to right, transparent, #000 10%, #000 90%, transparent);
+            mask-image: linear-gradient(to right, transparent, #000 10%, #000 90%, transparent); }
+  .flow-stage:focus-visible { outline-offset: 6px; }
+  .flow-read { display: flex; flex-wrap: wrap; align-items: flex-end; gap: 12px 36px; padding-top: 14px; border-top: 1px solid var(--line); }
+  .flow-figs { display: flex; gap: 32px; margin: 0; }
+  .flow-figs > div { display: flex; flex-direction: column-reverse; gap: 6px; }
+  .flow-figs dt { font-size: var(--fs-s); line-height: 1.3; color: var(--muted); }
+  .flow-figs dd { margin: 0; min-width: 3.4ch; font: 600 var(--fs-l)/1 var(--display); font-stretch: 80%; font-variant-numeric: tabular-nums; color: var(--accent); white-space: nowrap; }
+  .flow-note { flex: 1 1 240px; margin: 0; max-width: 46ch; }
+  .availability { display: flex; align-items: center; gap: 10px; margin: 0 0 28px; color: var(--ink); }
+  .availability .dot { width: 8px; height: 8px; border-radius: 50%; background: var(--accent); flex: none; }
+  .hero .btn-row { margin-bottom: 14px; }
+  .hero-email { margin: 0 0 36px; }
+  .hero-email a { text-decoration: none; border-bottom: 1px solid var(--line); }
+  .hero-email a:hover { color: var(--accent); border-color: var(--accent); }
+  /* key facts read like a spec sheet: a 2 x 2 grid of cells, each with a rule on top */
+  .meta { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0 32px; margin: 0; }
+  .meta > div { padding: 14px 0 16px; border-top: 1px solid var(--line); }
+  .meta dt { margin-bottom: 4px; }
+  .meta dd { margin: 0; }
+  .hero-photo img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: center 40%; border-radius: var(--radius); }
+  /* wide screens: the airfoil readouts sit beside the flow */
+  @media (min-width: 1100px) {
+    .flow { display: grid; grid-template-columns: minmax(0, 1fr) clamp(240px, 22vw, 340px); column-gap: 32px; align-items: center; }
+    .flow-read { flex-direction: column; align-items: flex-start; border-top: 0; padding-top: 0; }
+    .flow-note { flex: none; }
+  }
+
+  /* ---------- BLOCKS (overview, skills, resume) ---------- */
+  .block { padding: clamp(56px, 8vw, 104px) 0; border-bottom: 1px solid var(--line); scroll-margin-top: var(--nav-h); }
   .block-head { display: flex; flex-wrap: wrap; align-items: flex-end; justify-content: space-between; gap: 16px 24px; margin-bottom: 28px; }
   .block-head h2 { margin: 0; }
-  .spec { margin: 0; border-top: var(--rule); }
-  .spec > div { display: grid; grid-template-columns: 180px minmax(0, 1fr); gap: 6px 24px; padding: 16px 0; border-bottom: var(--rule); }
-  .spec dt { padding-top: 3px; }
+  h2 { font: 600 var(--fs-l)/1.08 var(--display); font-stretch: 85%; letter-spacing: -0.005em; margin: 0 0 18px; text-wrap: balance; }
+
+  /* OVERVIEW: one row per project, each jumps to its section */
+  .ov-list { list-style: none; margin: 0; padding: 0; border-top: 1px solid var(--ink); }
+  .ov-row {
+    display: grid; grid-template-columns: minmax(0, 1.2fr) minmax(0, 1.35fr) minmax(0, 0.8fr) minmax(0, 1.15fr) 18px;
+    grid-template-areas: "title role date fig ico"; gap: 6px 28px; align-items: baseline;
+    padding: 22px 0; border-bottom: 1px solid var(--line); text-decoration: none;
+  }
+  .ov-title { grid-area: title; font: 600 var(--fs-m)/1.3 var(--display); transition: color .15s; }
+  .ov-role { grid-area: role; line-height: 1.4; }
+  .ov-date { grid-area: date; }
+  .ov-fig { grid-area: fig; }
+  .ov-fig b { margin-right: 8px; font: 600 var(--fs-m)/1.3 var(--display); color: var(--accent); font-variant-numeric: tabular-nums; }
+  .ov-row .ico { grid-area: ico; align-self: center; color: var(--muted); transition: transform .2s, color .15s; }
+  .ov-row:hover .ov-title { color: var(--accent); }
+  .ov-row:hover .ico { color: var(--accent); transform: translateY(3px); }
+
+  /* SKILLS */
+  .spec { margin: 0; border-top: 1px solid var(--ink); }
+  .spec > div { display: grid; grid-template-columns: 200px minmax(0, 1fr); gap: 4px 24px; padding: 16px 0; border-bottom: 1px solid var(--line); }
+  .spec dt { padding-top: 2px; }
   .spec dd { margin: 0; }
   .inline { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; gap: 4px 0; }
-  .inline li:not(:last-child)::after { content: "/"; margin: 0 12px; }
+  .inline li:not(:last-child)::after { content: "/"; margin: 0 12px; color: var(--line); }
 
-  .resume { scroll-margin-top: var(--nav-h); }
+  /* RESUME */
   .resume-body { min-width: 0; }
-  .resume-frame { background: #fff; border: var(--rule); max-width: 100%; overflow: hidden; min-height: 200px; }
+  .resume-frame { background: #fff; border: 1px solid var(--line); max-width: 100%; overflow: hidden; min-height: 200px; }
   .resume-frame canvas { display: block; width: 100%; height: auto; }
-  .resume-frame canvas + canvas { border-top: var(--rule); }
+  .resume-frame canvas + canvas { border-top: 1px solid var(--line); }
   .resume-msg { padding: 40px 24px; text-align: center; background: var(--paper); }
   .resume-msg a { font-weight: 600; }
 
   /* ---------- PHOTO STRIP ---------- */
-  .carousel-wrap { padding: clamp(48px, 7vw, 88px) 0; border-bottom: var(--rule); overflow: hidden; }
+  .carousel-wrap { padding: clamp(48px, 7vw, 88px) 0; border-bottom: 1px solid var(--line); overflow: hidden; }
   .carousel-label { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: baseline; gap: 8px 24px; margin-bottom: 24px; }
   .carousel-label h2 { margin: 0; }
   .carousel {
@@ -222,7 +224,7 @@
     touch-action: pan-y; cursor: grab; -webkit-user-select: none; user-select: none;
   }
   /* while photos load, the strip shows a quiet placeholder; then all photos fade in together */
-  .carousel-loading { position: absolute; inset: 2px 0 34px; display: flex; align-items: center; justify-content: center; border-top: var(--rule); border-bottom: var(--rule); transition: opacity .4s ease; }
+  .carousel-loading { position: absolute; inset: 2px 0 34px; display: flex; align-items: center; justify-content: center; border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); transition: opacity .4s ease; }
   .carousel.shown .carousel-loading { opacity: 0; pointer-events: none; }
   .carousel-track { display: flex; gap: 20px; width: max-content; padding: 2px 12px; will-change: transform; opacity: 0; transition: opacity .6s ease; }
   .carousel.shown .carousel-track { opacity: 1; }
@@ -230,199 +232,215 @@
   .slide:not(.ready) { display: none; }
   .slide[data-section] { cursor: pointer; }
   .carousel.dragging, .carousel.dragging .slide { cursor: grabbing; }
-  .slide img { height: 260px; width: auto; max-width: none; object-fit: cover; border: var(--rule); pointer-events: none; -webkit-user-drag: none; }
+  .slide img { height: 260px; width: auto; max-width: none; object-fit: cover; border-radius: var(--radius); pointer-events: none; -webkit-user-drag: none; }
   .slide figcaption {
     width: 0; min-width: 100%; padding-top: 10px;
-    font: 500 var(--fs-s)/1.3 var(--mono); letter-spacing: 0.06em; text-transform: uppercase;
+    font: 400 var(--fs-s)/1.3 var(--sans); color: var(--muted);
     white-space: nowrap; overflow: hidden; text-overflow: ellipsis;
   }
-  .slide[data-section] figcaption::after { content: ""; display: inline-block; width: 12px; height: 12px; margin-left: 6px; vertical-align: -1px; background: var(--accent); -webkit-mask: var(--i-right) center / contain no-repeat; mask: var(--i-right) center / contain no-repeat; }
+  .slide[data-section] figcaption::after { content: ""; display: inline-block; width: 12px; height: 12px; margin-left: 6px; vertical-align: -1px; background: currentColor; -webkit-mask: var(--i-right) center / contain no-repeat; mask: var(--i-right) center / contain no-repeat; }
   @media (hover: hover) { .slide[data-section]:hover figcaption { color: var(--accent); } }
   .carousel.static { overflow-x: auto; touch-action: auto; }
 
-  /* ---------- PROJECT SECTIONS: number column | text | photo ---------- */
-  .section { padding: clamp(64px, 9vw, 120px) 0; border-bottom: var(--rule); scroll-margin-top: var(--nav-h); }
-  .sec-grid { display: grid; grid-template-columns: 180px minmax(0, 1fr) minmax(0, 0.85fr); column-gap: clamp(28px, 4vw, 56px); align-items: start; }
-  .section.no-media .sec-grid { grid-template-columns: 180px minmax(0, 1fr); }
-  .section.no-media .sec-main { max-width: 860px; }
+  /* ---------- PROJECT SECTIONS: text | photo ---------- */
+  .section { padding: clamp(64px, 9vw, 120px) 0; border-bottom: 1px solid var(--line); scroll-margin-top: var(--nav-h); }
+  .sec-grid { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 0.88fr); column-gap: clamp(32px, 5vw, 80px); align-items: start; }
+  .section.no-media .sec-grid { grid-template-columns: minmax(0, 1fr); }
+  .section.no-media .sec-main { max-width: 880px; }
   .section.no-media .media { display: none; }
 
-  .rail .idx { display: block; font: 400 var(--fs-idx)/0.85 var(--serif); letter-spacing: -0.02em; margin-bottom: 14px; }
-  .rail .kind { display: block; margin-bottom: 22px; }
-  .rail dl { margin: 0; }
-  .rail dd { margin: 2px 0 14px; line-height: 1.45; }
+  .kind { display: flex; flex-wrap: wrap; gap: 2px 20px; margin: 0 0 14px; }
+  .kind span:first-child { color: var(--ink); font-weight: 500; }
+  .summary { margin: 0 0 32px; max-width: 62ch; }
 
-  h2 { font: 400 var(--fs-l)/1.08 var(--serif); letter-spacing: -0.01em; margin: 0 0 18px; }
-  .summary { margin: 0 0 26px; max-width: 64ch; }
-
-  .figures { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); margin: 0 0 28px; border-top: var(--rule); border-left: var(--rule); }
-  .figures.f4 { grid-template-columns: repeat(2, minmax(0, 1fr)); }
-  .figures > div { display: flex; flex-direction: column-reverse; justify-content: flex-end; gap: 8px; padding: 16px 16px 14px; border-right: var(--rule); border-bottom: var(--rule); }
-  .figures dd { margin: 0; font: 400 var(--fs-l)/1 var(--serif); white-space: nowrap; }
-  .figures dt { line-height: 1.4; }
-
-  .highlights { list-style: none; margin: 0 0 30px; padding: 0; display: grid; gap: 10px; max-width: 66ch; }
-  .highlights li { position: relative; padding-left: 22px; line-height: 1.55; }
-  .highlights li::before { content: ""; position: absolute; left: 0; top: 0.75em; width: 10px; height: 2px; background: var(--ink); }
+  /* KEY NUMBERS: read like an instrument panel */
+  .figures { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); margin: 0 0 32px; }
+  .figures.f4 { grid-template-columns: repeat(2, minmax(0, 1fr)); }   /* 4 numbers: two rows of two */
+  .figures > div { display: flex; flex-direction: column-reverse; justify-content: flex-end; gap: 8px; padding: 16px 18px 14px 0; border-top: 1px solid var(--ink); }
+  .figures:not(.f4) > div + div, .figures.f4 > div:nth-child(even) { padding-left: 18px; border-left: 1px solid var(--line); }
+  .figures dd { margin: 0; font: 600 var(--fs-l)/1 var(--display); font-stretch: 80%; font-variant-numeric: tabular-nums; white-space: nowrap; color: var(--accent); }
+  .figures dt { font-size: var(--fs-s); line-height: 1.4; color: var(--muted); }
 
   .media { margin: 0; position: sticky; top: calc(var(--nav-h) + 32px); }
-  .media figcaption { display: flex; gap: 10px; padding-top: 10px; }
-  .media-frame { position: relative; display: block; aspect-ratio: 4 / 3; overflow: hidden; background: var(--paper); border: var(--rule); color: inherit; text-decoration: none; }
+  .media figcaption { padding-top: 10px; }
+  .media-frame { position: relative; display: block; aspect-ratio: 4 / 3; overflow: hidden; background: var(--paper); border-radius: var(--radius); color: inherit; text-decoration: none; }
   .media-frame > img { width: 100%; height: 100%; object-fit: cover; cursor: zoom-in; }
   .media-frame > img.contain { object-fit: contain; padding: 14px; }
   .media-frame > img:focus-visible { outline: 2px solid var(--accent); outline-offset: -4px; }
   .media-frame canvas { position: absolute; top: 0; left: 0; width: 100%; height: auto; }
-  a.media-frame { cursor: zoom-in; }
-  .frame-fallback { display: none; position: absolute; inset: 0; align-items: center; justify-content: center; background: repeating-linear-gradient(135deg, var(--paper) 0 11px, var(--ink) 11px 12px); }
-  .frame-fallback span { padding: 8px 12px; background: var(--paper); border: var(--rule); }
+  a.media-frame { cursor: zoom-in; border: 1px solid var(--line); background: #fff; }
+  .frame-fallback { display: none; position: absolute; inset: 0; align-items: center; justify-content: center; border: 1px dashed var(--line); border-radius: var(--radius); }
   .media-frame.missing > img { display: none; }
   .media-frame.missing .frame-fallback { display: flex; }
 
   /* report list (Technical Reports) */
-  .doc-list { list-style: none; margin: 0; padding: 0; border-top: var(--rule); }
-  .doc-list li { display: grid; grid-template-columns: minmax(0, 1fr) auto; align-items: center; gap: 10px 28px; padding: 20px 0; border-bottom: var(--rule); }
-  .doc-list h3 { margin: 4px 0 2px; font: 600 var(--fs-m)/1.4 var(--sans); }
+  .doc-list { list-style: none; margin: 0; padding: 0; border-top: 1px solid var(--ink); }
+  .doc-list li { display: grid; grid-template-columns: minmax(0, 1fr) auto; align-items: center; gap: 10px 28px; padding: 20px 0; border-bottom: 1px solid var(--line); }
+  .doc-list h3 { margin: 4px 0 2px; font: 600 var(--fs-m)/1.35 var(--display); }
   .doc-list p { margin: 0; }
 
   /* certifications table */
-  .cert-table { margin: 0; border-top: var(--rule); }
-  .cert-table > div { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 4px 20px; padding: 14px 0; border-bottom: var(--rule); }
+  .cert-table { margin: 0; border-top: 1px solid var(--ink); }
+  .cert-table > div { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 4px 20px; padding: 14px 0; border-bottom: 1px solid var(--line); }
   .cert-table dt { font-weight: 600; }
-  .cert-table dt small { display: block; font-size: var(--fs-m); font-weight: 400; }
-  .cert-table dd { margin: 0; padding-top: 3px; }
+  .cert-table dt small { display: block; font-size: var(--fs-s); font-weight: 400; color: var(--muted); }
+  .cert-table dd { margin: 0; padding-top: 2px; }
 
   /* ---------- FOOTER ---------- */
-  footer { padding: clamp(64px, 9vw, 112px) 0 28px; }
-  .foot-grid { padding-bottom: clamp(48px, 7vw, 80px); border-bottom: var(--rule); }
-  .foot-grid h2 { margin: 14px 0 12px; }
-  .foot-mail { display: inline-block; margin-bottom: 30px; font: italic 400 var(--fs-l)/1.2 var(--serif); text-decoration: none; border-bottom: 1px solid var(--ink); overflow-wrap: anywhere; }
-  .foot-mail:hover { color: var(--accent); border-color: var(--accent); }
+  /* The footer is the one solid band of accent color: paper-colored text and buttons on blue. */
+  footer { padding: clamp(64px, 9vw, 112px) 0 28px; scroll-margin-top: var(--nav-h); background: var(--accent); color: var(--paper); }
+  footer .label { color: color-mix(in srgb, var(--paper) 72%, var(--accent)); }
+  footer :focus-visible { outline-color: var(--paper); }
+  footer .btn { border-color: var(--paper); color: var(--paper); }
+  footer .btn:hover { background: var(--paper); color: var(--accent); }
+  footer .btn-solid { background: var(--paper); color: var(--accent); }
+  footer .btn-solid:hover { background: transparent; color: var(--paper); border-color: var(--paper); }
+  .foot-grid { padding-bottom: clamp(48px, 7vw, 80px); border-bottom: 1px solid color-mix(in srgb, var(--paper) 28%, var(--accent)); }
+  .foot-grid h2 { margin: 0 0 12px; }
+  .foot-mail { display: inline-block; margin-bottom: 30px; text-decoration: none; border-bottom: 1px solid color-mix(in srgb, var(--paper) 45%, var(--accent)); overflow-wrap: anywhere; }
+  .foot-mail:hover { border-color: var(--paper); }
   .colophon { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 8px 24px; padding-top: 22px; }
 
+  /* ---------- CONTACT CARD (pop-up; a paper plane flies across the blue strip) ---------- */
+  .contact-card { position: fixed; width: min(540px, calc(100% - 32px)); max-height: calc(100dvh - 32px); padding: 0; border: 0; border-radius: 8px; background: var(--paper); color: var(--ink); box-shadow: 0 24px 64px rgba(29, 35, 43, 0.28); overflow: auto; }
+  .contact-card::backdrop { background: rgba(29, 35, 43, 0.45); }
+  .contact-card[open] { animation: card-in .3s cubic-bezier(0.22, 1, 0.36, 1); }
+  @keyframes card-in { from { opacity: 0; transform: translateY(14px) scale(0.98); } to { opacity: 1; transform: none; } }
+  .cc-sky { position: relative; height: 112px; background: var(--accent); }
+  .cc-sky svg { position: absolute; inset: 0; width: 100%; height: 100%; overflow: visible; }
+  .cc-trail { fill: none; stroke: var(--paper); stroke-width: 1.5; stroke-opacity: 0.5; stroke-linecap: round; stroke-dasharray: 1 0; }
+  .cc-plane { fill: var(--paper); }
+  .cc-fold { fill: none; stroke: var(--accent); stroke-width: 1.2; }
+  .cc-close { position: absolute; top: 10px; right: 10px; width: 40px; height: 40px; display: grid; place-items: center; padding: 0; background: transparent; color: var(--paper); border: 1px solid color-mix(in srgb, var(--paper) 45%, var(--accent)); border-radius: var(--radius); cursor: pointer; transition: background-color .15s, color .15s; }
+  .cc-close:hover { background: var(--paper); color: var(--accent); }
+  .cc-close:focus-visible { outline-color: var(--paper); }
+  .cc-body { padding: 24px 28px 28px; }
+  .cc-body h2 { margin: 0 0 6px; }
+  .cc-body p { margin: 0 0 20px; color: var(--muted); }
+  .cc-mail { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 10px 12px; padding: 12px 0; margin-bottom: 20px; border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); }
+  .cc-mail span { font-weight: 500; white-space: nowrap; }
+  .cc-mail .btn { flex: none; }
+
   /* ---------- DETAILS PANEL (drawer on desktop, bottom sheet on phones) ---------- */
-  .overlay { position: fixed; inset: 0; z-index: 500; display: none; justify-content: flex-end; background: rgba(23, 21, 15, 0.5); }
+  .overlay { position: fixed; inset: 0; z-index: 500; display: none; justify-content: flex-end; background: rgba(29, 35, 43, 0.45); }
   .overlay.open { display: flex; animation: fade .2s ease; }
   @keyframes fade { from { opacity: 0; } to { opacity: 1; } }
   @keyframes slide-in { from { transform: translateX(32px); } to { transform: none; } }
   @keyframes slide-up { from { transform: translateY(32px); } to { transform: none; } }
-  .sheet { width: min(760px, 100%); height: 100%; background: var(--paper); border-left: var(--rule); display: flex; flex-direction: column; animation: slide-in .25s cubic-bezier(0.22, 1, 0.36, 1); }
-  .sheet-head { display: flex; align-items: flex-start; justify-content: space-between; gap: 20px; padding: 24px 30px 20px; border-bottom: var(--rule); }
-  .sheet-head .label { display: block; margin-bottom: 8px; }
-  .sheet-head h3 { margin: 0; font: 400 var(--fs-l)/1.12 var(--serif); }
+  .sheet { width: min(760px, 100%); height: 100%; background: var(--paper); border-left: 1px solid var(--line); display: flex; flex-direction: column; animation: slide-in .25s cubic-bezier(0.22, 1, 0.36, 1); }
+  .sheet-head { display: flex; align-items: flex-start; justify-content: space-between; gap: 20px; padding: 24px 30px 20px; border-bottom: 1px solid var(--line); }
+  .sheet-head .label { display: block; margin-bottom: 6px; }
+  .sheet-head h3 { margin: 0; font: 600 var(--fs-l)/1.08 var(--display); font-stretch: 85%; }
   .sheet-body { flex: 1 1 auto; min-height: 0; padding: 28px 30px 48px; overflow-y: auto; -webkit-overflow-scrolling: touch; overscroll-behavior: contain; touch-action: pan-y; }
   .sheet-body:focus-visible { outline: 2px solid var(--accent); outline-offset: -3px; }
   .sheet-body p { margin: 0 0 16px; line-height: 1.65; max-width: 64ch; }
   .sheet-body h5 { margin: 28px 0 6px; font: 600 var(--fs-m)/1.4 var(--sans); }
   .sheet-body h5:first-child { margin-top: 0; }
-  .sheet-body h4 { margin: 34px 0 0; padding-bottom: 10px; border-bottom: var(--rule); font: 500 var(--fs-s)/1.4 var(--mono); letter-spacing: 0.06em; text-transform: uppercase; }
+  .sheet-body h4 { margin: 36px 0 0; padding-bottom: 10px; border-bottom: 1px solid var(--ink); font: 600 var(--fs-m)/1.4 var(--display); }
   .sheet-body ul.detail-list { margin: 0 0 18px; padding-left: 20px; line-height: 1.6; }
   .sheet-body ul.detail-list li { margin-bottom: 6px; }
   .sheet-body ul.detail-list li::marker { color: var(--accent); }
-  .file { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 6px 20px; align-items: center; padding: 16px 0; border-bottom: var(--rule); text-decoration: none; }
+  .file { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 6px 20px; align-items: center; padding: 16px 0; border-bottom: 1px solid var(--line); text-decoration: none; }
   .file strong { display: block; font-weight: 600; }
-  .file small { display: block; font-size: var(--fs-m); line-height: 1.5; }
-  .file .go { display: inline-flex; align-items: center; gap: 8px; padding: 8px 12px; border: 2px solid var(--ink); font-weight: 600; white-space: nowrap; transition: background .15s, color .15s; }
+  .file small { display: block; font-size: var(--fs-s); line-height: 1.5; color: var(--muted); }
+  .file .go { display: inline-flex; align-items: center; gap: 8px; padding: 8px 14px; border: 1px solid var(--ink); border-radius: var(--radius); font-size: var(--fs-s); font-weight: 500; white-space: nowrap; transition: background-color .15s, color .15s; }
   a.file:hover .go { background: var(--ink); color: var(--paper); }
   .thumb-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(200px, 1fr)); gap: 22px 18px; padding-top: 18px; }
   .thumb { display: block; text-decoration: none; }
-  .thumb img { width: 100%; aspect-ratio: 4 / 3; object-fit: cover; border: var(--rule); }
-  .thumb span { display: block; padding-top: 8px; line-height: 1.45; }
+  .thumb img { width: 100%; aspect-ratio: 4 / 3; object-fit: cover; border-radius: var(--radius); }
+  .thumb span { display: block; padding-top: 8px; font-size: var(--fs-s); line-height: 1.45; color: var(--muted); }
   .thumb:hover span { color: var(--accent); }
 
   /* ---------- PHOTO VIEWER ---------- */
   .viewer { position: fixed; inset: 0; z-index: 800; display: none; flex-direction: column; background: var(--ink); color: var(--paper); padding: env(safe-area-inset-top) env(safe-area-inset-right) env(safe-area-inset-bottom) env(safe-area-inset-left); }
   .viewer.open { display: flex; animation: fade .2s ease; }
-  .v-top { display: flex; align-items: center; gap: 16px; padding: 14px 18px; border-bottom: 1px solid var(--paper); }
+  .viewer .label { color: var(--paper); }
+  .v-top { display: flex; align-items: center; gap: 16px; padding: 14px 18px; border-bottom: 1px solid color-mix(in srgb, var(--paper) 25%, var(--ink)); }
   .v-count { margin-right: auto; }
   .v-open { display: inline-flex; align-items: center; gap: 8px; color: var(--paper); text-decoration: none; border-bottom: 1px solid var(--paper); padding-bottom: 2px; }
-  .v-open:hover { color: var(--accent); border-color: var(--accent); }
-  .v-btn { width: 46px; height: 46px; flex: none; display: grid; place-items: center; background: var(--ink); color: var(--paper); border: 2px solid var(--paper); font-size: var(--fs-ml); cursor: pointer; transition: background .15s, color .15s; }
+  .v-open:hover { opacity: .75; }
+  .v-btn { width: 44px; height: 44px; flex: none; display: grid; place-items: center; background: var(--ink); color: var(--paper); border: 1px solid var(--paper); border-radius: var(--radius); cursor: pointer; transition: background-color .15s, color .15s; }
   .v-btn:hover { background: var(--paper); color: var(--ink); }
   .v-stage { position: relative; flex: 1 1 auto; min-height: 0; touch-action: pan-y pinch-zoom; -webkit-user-select: none; user-select: none; }
-  .v-prev, .v-next { position: absolute; top: 50%; margin-top: -23px; z-index: 2; }
+  .v-prev, .v-next { position: absolute; top: 50%; margin-top: -22px; z-index: 2; }
   .v-prev { left: 14px; }
   .v-next { right: 14px; }
   .v-img { position: absolute; top: 24px; right: 0; bottom: 24px; left: 0; margin: auto; max-width: calc(100% - 152px); max-height: calc(100% - 48px); width: auto; height: auto; transition: opacity .18s ease, transform .18s ease; will-change: transform, opacity; -webkit-user-drag: none; user-select: none; }
   .v-img.hide { opacity: 0; }
   .v-img.dragging { transition: none; }
-  .v-cap { margin: 0; padding: 14px 24px 20px; min-height: 3.4em; text-align: center; border-top: 1px solid var(--paper); }
+  .v-cap { margin: 0; padding: 14px 24px 20px; min-height: 3.4em; text-align: center; font-size: var(--fs-s); border-top: 1px solid color-mix(in srgb, var(--paper) 25%, var(--ink)); }
   .viewer.single .v-prev, .viewer.single .v-next { display: none; }
   .viewer.single .v-img { max-width: calc(100% - 32px); }
 
   /* ---------- TOAST ---------- */
-  .toast { position: fixed; left: 50%; bottom: max(28px, env(safe-area-inset-bottom)); transform: translate(-50%, 24px); opacity: 0; pointer-events: none; z-index: 9000; max-width: calc(100vw - 32px); display: flex; align-items: center; gap: 12px; padding: 14px 20px; background: var(--ink); color: var(--paper); transition: opacity .25s ease, transform .25s ease; }
+  .toast { position: fixed; left: 50%; bottom: max(28px, env(safe-area-inset-bottom)); transform: translate(-50%, 24px); opacity: 0; pointer-events: none; z-index: 9000; max-width: calc(100vw - 32px); display: flex; align-items: center; gap: 12px; padding: 12px 18px; border-radius: var(--radius); background: var(--ink); color: var(--paper); font-size: var(--fs-s); transition: opacity .25s ease, transform .25s ease; }
   .toast.show { opacity: 1; transform: translate(-50%, 0); }
-  .toast .sq { width: 8px; height: 8px; background: var(--accent); flex: none; }
+  .toast .dot { width: 8px; height: 8px; border-radius: 50%; background: var(--paper); flex: none; }
 
   /* ---------- RESPONSIVE ---------- */
-  @media (max-width: 1280px) {
-    .tab { padding: 0 11px; letter-spacing: 0.04em; }
-    .sec-grid { grid-template-columns: 150px minmax(0, 1fr) minmax(0, 0.8fr); }
-    .section.no-media .sec-grid { grid-template-columns: 150px minmax(0, 1fr); }
+  @media (max-width: 1240px) {
+    .nav a { padding: 0 8px; }
+    .bar { gap: 20px; }
   }
-  @media (max-width: 1100px) {
-    .mobile-bar { display: flex; align-items: center; gap: 14px; height: 56px; padding: 0 var(--gutter); }
-    .mobile-bar button, .mobile-bar a { touch-action: manipulation; -webkit-tap-highlight-color: transparent; }
-    .bars { width: 40px; height: 40px; flex: none; position: relative; border: 2px solid var(--ink); background: var(--paper); cursor: pointer; padding: 0; }
-    .bars span { position: absolute; left: 9px; right: 9px; height: 2px; background: var(--ink); transition: transform .15s, opacity .15s; }
-    .bars span:nth-child(1) { top: 11px; }
-    .bars span:nth-child(2) { top: 17px; }
-    .bars span:nth-child(3) { top: 23px; }
-    .topbar.open .bars span:nth-child(1) { transform: translateY(6px) rotate(45deg); }
-    .topbar.open .bars span:nth-child(2) { opacity: 0; }
-    .topbar.open .bars span:nth-child(3) { transform: translateY(-6px) rotate(-45deg); }
-    .home-btn { flex: none; padding: 12px 4px; text-decoration: none; font: 500 var(--fs-s)/1 var(--mono); letter-spacing: 0.06em; text-transform: uppercase; }
-    .current { margin-left: auto; flex: 1 1 auto; min-width: 0; padding: 12px 0; background: transparent; border: 0; cursor: pointer; text-align: right; color: var(--accent); font: 500 var(--fs-s)/1.25 var(--mono); letter-spacing: 0.06em; text-transform: uppercase; }
-    .tabs {
-      display: block; height: auto; max-width: none; padding: 0;
-      position: fixed; left: 0; right: 0; top: var(--nav-h);
-      max-height: calc(100vh - var(--nav-h)); max-height: calc(100dvh - var(--nav-h));
-      overflow-y: auto; -webkit-overflow-scrolling: touch;
-      background: var(--paper); border-top: var(--rule); border-bottom: var(--rule);
-      visibility: hidden; opacity: 0; transform: translateY(-6px); pointer-events: none;
-      transition: opacity .1s ease, transform .1s ease, visibility 0s linear .1s;
+  @media (max-width: 1099px) {
+    .nav, .nav-cta { display: none; }
+    .menu-btn { display: inline-flex; }
+    .menu {
+      display: block; position: fixed; left: 0; right: 0; top: var(--nav-h); bottom: 0;
+      overflow-y: auto; -webkit-overflow-scrolling: touch; overscroll-behavior: contain;
+      background: var(--paper);
+      visibility: hidden; opacity: 0; transform: translateY(-8px);
+      transition: opacity .18s ease, transform .18s ease, visibility 0s linear .18s;
     }
-    .topbar.open .tabs { visibility: visible; opacity: 1; transform: none; pointer-events: auto; transition: opacity .1s ease, transform .1s ease, visibility 0s; }
-    .tab, .tab:first-child, .tab.first-section { display: flex; margin: 0; padding: 18px var(--gutter); gap: 14px; border: 0; border-bottom: var(--rule); white-space: normal; transition: none; }
-    .tab:last-child { border-bottom: 0; }
-    .tab .t-num { min-width: 22px; color: var(--accent); }
-    .tab.active::after { left: 0; right: auto; top: 0; bottom: 0; width: 4px; height: auto; }
+    .topbar.open .menu { visibility: visible; opacity: 1; transform: none; transition: opacity .18s ease, transform .18s ease, visibility 0s; }
 
-    .hero-grid { grid-template-columns: minmax(0, 1fr); grid-template-areas: "title" "photo" "body"; }
-    .hero-photo { margin: 0 0 30px; max-width: 520px; }
+    /* content becomes one centered column so nothing sits lopsided on tablets */
+    #main-wrapper .wrap { max-width: 820px; }
+    /* tablets and phones: photo first, then centered text, so the photo is never a narrow strip */
+    .hero-grid { grid-template-columns: minmax(0, 1fr); row-gap: 32px; }
+    .hero-body { text-align: center; }
+    .hero-photo { order: -1; width: 72%; max-width: 300px; min-height: 0; margin: 0 auto; }
+    .hero-photo img { position: static; height: auto; aspect-ratio: 1 / 1; object-position: center 65%; }
+    .lede { margin-inline: auto; }
+    .availability, .hero .btn-row { justify-content: center; }
+    .flow-read { justify-content: center; text-align: center; }
+    .flow-figs { justify-content: center; width: 100%; }
+    .flow-note { margin-inline: auto; }
 
-    /* sections stack: number row, then text, then photo */
-    .sec-grid, .section.no-media .sec-grid { grid-template-columns: minmax(0, 1fr); }
-    .rail { display: flex; flex-wrap: wrap; align-items: baseline; gap: 4px 16px; margin-bottom: 24px; padding-bottom: 16px; border-bottom: var(--rule); }
-    .rail .idx, .rail .kind { margin: 0; }
-    .rail dl { flex-basis: 100%; display: flex; flex-wrap: wrap; gap: 6px 28px; margin-top: 10px; }
-    .rail dd { margin-bottom: 0; }
-    .media { position: static; margin-top: 34px; max-width: 720px; }
+    .sec-grid { grid-template-columns: minmax(0, 1fr); }
+    .media { position: static; margin-top: 36px; }
+  }
+  @media (max-width: 760px) {
+    /* phones: the facts become one column */
+    .meta { grid-template-columns: 1fr; }
+  }
+  @media (max-width: 860px) {
+    .ov-row { grid-template-columns: minmax(0, 1fr) 18px; grid-template-areas: "title ico" "role ico" "date ico" "fig ico"; gap: 2px 16px; padding: 18px 0; }
+    .ov-fig { margin-top: 8px; }
   }
   @media (max-width: 600px) {
     .btn-row { flex-direction: column; }
     .btn-row .btn { width: 100%; justify-content: space-between; }
-    .meta { grid-template-columns: 1fr; gap: 2px; }
-    .meta dd { margin-bottom: 10px; }
+    .flow-stage { height: 220px; }
+    .cc-body { padding: 20px 18px 22px; }
     .spec > div { grid-template-columns: 1fr; }
     .figures, .figures.f4 { grid-template-columns: repeat(2, minmax(0, 1fr)); }
-    .figures:not(.f4) > div:last-child { grid-column: 1 / -1; }   /* 3 numbers: two on top, one full-width below */
-    .figures > div { padding: 14px 12px 12px; }
+    .figures > div, .figures:not(.f4) > div + div { padding: 14px 12px 12px 0; border-left: 0; }
+    .figures > div:nth-child(even), .figures:not(.f4) > div:nth-child(even) { padding-left: 14px; border-left: 1px solid var(--line); }
+    .figures:not(.f4) > div:last-child { grid-column: 1 / -1; border-left: 0; padding-left: 0; }   /* 3 numbers: two on top, one full-width below */
     .doc-list li { grid-template-columns: 1fr; }
-    .doc-list .btn { justify-self: start; }
+    .doc-list .btn { justify-self: start; width: auto; }
     .slide img { height: 190px; }
     .carousel { min-height: 226px; }
     .carousel-track { gap: 14px; }
     .overlay { align-items: flex-end; }
-    .sheet { height: auto; max-height: 94vh; max-height: 94dvh; border-left: 0; border-top: var(--rule); animation-name: slide-up; }
+    .sheet { height: auto; max-height: 94vh; max-height: 94dvh; border-left: 0; border-top: 1px solid var(--line); border-radius: var(--radius) var(--radius) 0 0; animation-name: slide-up; }
     .sheet-head { padding: 18px 18px 16px; }
     .sheet-body { padding: 22px 18px 36px; }
     .file { grid-template-columns: 1fr; }
     .file .go { justify-self: start; }
     .thumb-grid { grid-template-columns: 1fr 1fr; gap: 18px 12px; }
     .v-top { padding: 12px 14px; gap: 12px; }
-    .v-btn { width: 42px; height: 42px; }
-    .v-prev, .v-next { margin-top: -21px; }
     .v-prev { left: 8px; }
     .v-next { right: 8px; }
     .v-img, .viewer.single .v-img { max-width: calc(100% - 16px); }
@@ -430,7 +448,7 @@
   }
   @media (prefers-reduced-motion: reduce) {
     html { scroll-behavior: auto; }
-    .v-img, .sheet { transition: none; animation: none; }
+    .v-img, .sheet, .nav-ind, .menu, .menu-ico::before, .menu-ico::after, .contact-card[open] { transition: none !important; animation: none; }
   }
 </style>
 </head>
@@ -442,9 +460,20 @@
      All photos and files live in the  images/  folder. File names must match
      exactly, capital letters and spaces included.
 
+     PAGE ORDER
+       Header, hero (profile row, then the airfoil band), Selected work, photo strip, the project
+       sections, Technical Reports, Certifications, Skills, Resume, footer.
+
+     ADD OR CHANGE A PROJECT: three places to keep in step
+       1. Its section (search "SECTION 01", "SECTION 02", ...).
+       2. Its row in the overview list (search "OVERVIEW").
+       3. Its link in the header (search "TOP BAR"): one short link in
+          <nav class="nav"> for desktop and one row in <ul class="menu-list">
+          for phones. Both carry data-spy so the current section is marked.
+
      CHANGE A SECTION'S MAIN PHOTO
-       Find the section (search for "SECTION 01", "SECTION 02", ...), then change
-       the file name in   <img src="images/....">   and the caption under it.
+       Find the section, then change the file name in <img src="images/....">
+       and the caption under it.
 
      ADD A PHOTO TO A SECTION'S "DETAILS & FILES" PANEL
        Each section's panel sits directly under it (search "PANEL 01", ...).
@@ -462,116 +491,164 @@
        If a panel has no <div class="file-list"> yet, add
          <h4>Documents</h4> <div class="file-list"> ... </div>
 
-     ADD A REPORT TO TECHNICAL REPORTS (SECTION 05)
+     ADD A REPORT TO TECHNICAL REPORTS
        Copy one <li> ... </li> inside <ul class="doc-list"> and change it.
 
-     LEFT COLUMN (RAIL)
-       Each section's left column holds only the big number and the small
-       label (e.g. "Independent project"). Role, place and dates live in the
-       resume and in each details panel's header (data-kicker).
+     ROLE LINE ABOVE EACH SECTION TITLE
+       <p class="kind"> holds the role or type, then the dates. Titles must
+       match the resume. The details panel header repeats it (data-kicker).
 
      CHANGE TEXT
-       Write in the impersonal third person, like a report ("was designed", "is being built"); no I, he or Samuel. Edit the words between the tags. Use &amp; for "&". Numbers in the boxes
-       are <dd>; the small text under them is <dt>.
+       Write in the impersonal third person, like a report ("was designed",
+       "is being built"); no I, he or Samuel. Edit the words between the
+       tags. Use &amp; for "&". Numbers in the boxes are <dd>; the small
+       text under them is <dt>.
+
+     KEY NUMBERS COUNT UP
+       Write the numbers normally (e.g. 40%, &plusmn;180&deg;, 7.4&nbsp;mm). The
+       script counts each one up the first time it scrolls into view.
+
+     CONTACT CARD
+       Any link with data-contact opens the pop-up card (search "CONTACT CARD"
+       near the end of <body>). Without JavaScript it jumps to the footer.
+
+     AIRFOIL BAND UNDER THE PROFILE ROW
+       Drawn and animated by the script (search "AIRFOIL FLOW"). The numbers
+       beside it update themselves; only the note's first sentence is copy.
 
      ICONS
        <i class="ico ico-ne"></i> opens elsewhere, ico-right, ico-down, ico-up.
+       Icons are CSS masks; do not type arrow characters.
      ===================================================================== -->
 
-<!-- ================= PRELOADER ================= -->
-<div id="preloader">
-  <div class="loader-wrap">
-    <div class="fading-elements">
-      <svg class="loader-svg" viewBox="0 0 130 130" aria-hidden="true"><circle class="track" cx="65" cy="65" r="58"></circle><circle class="bar" id="progress-circle" cx="65" cy="65" r="58"></circle></svg>
-      <div class="pun-text label">Preparing for departure</div>
-    </div>
-    <svg id="flying-plane" viewBox="0 0 24 24" aria-hidden="true"><path d="M22 12c0-.9-.8-1.5-1.8-1.5h-5.6L9.6 3H7.6l2.5 7.5H5.2L3.4 8H1.9l1 4-1 4h1.5l1.8-2.5h4.9L7.6 21h2l5-7.5h5.6c1 0 1.8-.6 1.8-1.5z"/></svg>
-  </div>
-</div>
-
 <!-- ================= TOP BAR =================
-     Tab order must match the section order below. Each section tab has a number,
-     a full title (phone menu) and a short label (desktop bar). -->
+     Desktop shows the short links in <nav class="nav">; phones and tablets show
+     the "Menu" button, which opens <div class="menu">. Keep both lists in the
+     same order as the sections on the page. -->
 <header class="topbar" id="topbar">
-  <div class="mobile-bar">
-    <button class="bars" id="menu-btn" aria-expanded="false" aria-controls="tabs" aria-label="Open sections menu"><span></span><span></span><span></span></button>
-    <a class="home-btn" href="#top">Home</a>
-    <button class="current" id="menu-current" aria-expanded="false" aria-controls="tabs">Tap for portfolio!</button>
+  <div class="wrap bar">
+    <a class="brand" href="#top">Samuel Crabbendam</a>
+    <nav class="nav" id="nav" aria-label="Sections">
+      <a href="#uas" data-spy>UAV</a>
+      <a href="#rocketry" data-spy>Rocketry</a>
+      <a href="#windtunnel" data-spy>Wind tunnel</a>
+      <a href="#garney" data-spy>Garney</a>
+      <a href="#reports" data-spy>Reports</a>
+      <a href="#certifications" data-spy>Certifications</a>
+      <a href="#skills" data-spy>Skills</a>
+      <a href="#resume" data-spy>Resume</a>
+      <span class="nav-ind" id="nav-ind" aria-hidden="true"></span>
+    </nav>
+    <a class="btn btn-solid btn-sm nav-cta" href="#contact" data-contact>Contact</a>
+    <button class="menu-btn" id="menu-btn" type="button" aria-expanded="false" aria-controls="menu"><span class="menu-txt">Menu</span><span class="menu-ico" aria-hidden="true"></span></button>
   </div>
-  <nav class="tabs" id="tabs" aria-label="Sections">
-    <a class="tab tab-home" href="#top"><span class="brand">S. Crabbendam</span></a>
-    <a class="tab tab-resume" href="#resume"><span class="t-full">Resume</span><span class="t-short">Resume</span></a>
-    <a class="tab first-section" href="#uas" title="Fixed-Wing UAV"><span class="t-num">01</span><span class="t-full">Fixed-Wing UAV</span><span class="t-short">UAV</span></a>
-    <a class="tab" href="#rocketry" title="Swamp Launch Rocketry"><span class="t-num">02</span><span class="t-full">Swamp Launch Rocketry</span><span class="t-short">Rocketry</span></a>
-    <a class="tab" href="#windtunnel" title="Wind Tunnel Test Engineer"><span class="t-num">03</span><span class="t-full">Wind Tunnel Test Engineer</span><span class="t-short">Wind Tunnel</span></a>
-    <a class="tab" href="#garney" title="Garney Construction Internship"><span class="t-num">04</span><span class="t-full">Garney Construction Internship</span><span class="t-short">Garney</span></a>
-    <a class="tab" href="#reports" title="Technical Reports"><span class="t-num">05</span><span class="t-full">Technical Reports</span><span class="t-short">Reports</span></a>
-    <a class="tab" href="#certifications" title="Certifications"><span class="t-num">06</span><span class="t-full">Certifications</span><span class="t-short">Certifications</span></a>
-  </nav>
+  <div class="menu" id="menu">
+    <div class="wrap">
+      <ul class="menu-list" aria-label="Sections">
+        <li><a href="#uas" data-spy><span><span class="m-title">Fixed-wing UAV</span><span class="m-sub">Independent project</span></span></a></li>
+        <li><a href="#rocketry" data-spy><span><span class="m-title">Swamp Launch Rocketry</span><span class="m-sub">Responsible Engineer</span></span></a></li>
+        <li><a href="#windtunnel" data-spy><span><span class="m-title">Wind tunnel recommissioning</span><span class="m-sub">Experimental Aerodynamics Test Engineer</span></span></a></li>
+        <li><a href="#garney" data-spy><span><span class="m-title">Garney Construction</span><span class="m-sub">Project Engineering Intern</span></span></a></li>
+        <li><a href="#reports" data-spy><span><span class="m-title">Technical reports</span><span class="m-sub">Coursework</span></span></a></li>
+        <li><a href="#certifications" data-spy><span><span class="m-title">Certifications</span><span class="m-sub">Licenses and credentials</span></span></a></li>
+        <li><a href="#skills" data-spy><span><span class="m-title">Skills and tools</span><span class="m-sub">CAD, analysis, build and test</span></span></a></li>
+        <li><a href="#resume" data-spy><span><span class="m-title">Resume</span><span class="m-sub">Preview and download</span></span></a></li>
+      </ul>
+      <div class="btn-row menu-actions">
+        <a class="btn btn-solid" href="images/Samuel Crabbendam.pdf" download>Download resume <i class="ico ico-down" aria-hidden="true"></i></a>
+        <a class="btn" href="#contact" data-contact>Contact <i class="ico ico-right" aria-hidden="true"></i></a>
+        <a class="btn" href="https://www.linkedin.com/in/samuel-crabbendam-93ab33349" target="_blank" rel="noopener">LinkedIn <i class="ico ico-ne" aria-hidden="true"></i></a>
+      </div>
+    </div>
+  </div>
 </header>
 
 <div id="main-wrapper">
 
   <!-- ================= HERO (top of page) ================= -->
   <section class="hero" id="top">
-    <div class="wrap hero-grid">
-      <div class="hero-title">
-        <p class="label eyebrow">Aerospace Engineering &middot; Gainesville, FL</p>
-        <h1>Samuel<br><em>Crabbendam</em></h1>
-        <p class="lede">Aerospace engineering student at the University of Florida and private pilot. Flight hardware is designed, built and tested, then checked against independent analysis.</p>
-      </div>
-
-      <figure class="hero-photo">
-        <img src="images/DSCF2893.JPG" alt="Portrait of Samuel Crabbendam" fetchpriority="high">
-        <figcaption class="label"><b>Fig. 00</b><span>Samuel Crabbendam</span></figcaption>
-      </figure>
-
-      <div class="hero-body">
-        <!-- Availability line: edit the wording here when it changes. -->
-        <p class="availability label"><span class="sq" aria-hidden="true"></span>Seeking Summer 2027 engineering internships</p>
-        <div class="btn-row">
-          <a class="btn btn-solid" href="#resume">View resume <i class="ico ico-down" aria-hidden="true"></i></a>
-          <a class="btn" href="mailto:crabbendams@gmail.com">Email <i class="ico ico-right" aria-hidden="true"></i></a>
-          <a class="btn" href="https://www.linkedin.com/in/samuel-crabbendam-93ab33349" target="_blank" rel="noopener">LinkedIn <i class="ico ico-ne" aria-hidden="true"></i></a>
-        </div>
-        <p class="hero-email"><a href="mailto:crabbendams@gmail.com">crabbendams@gmail.com</a></p>
-        <dl class="meta">
-          <dt class="label">Degree</dt><dd>B.S. Aerospace Engineering, University of Florida</dd>
-          <dt class="label">Graduating</dt><dd>May 2028 &middot; GPA 3.6</dd>
-          <dt class="label">Licenses</dt><dd>FAA Private Pilot (Part 61) &middot; Remote Pilot (Part 107)</dd>
-          <dt class="label">Citizenship</dt><dd>U.S. citizen</dd>
-        </dl>
-      </div>
-    </div>
-  </section>
-
-  <!-- ================= SKILLS (one <li> per skill) ================= -->
-  <section class="block" id="skills" aria-labelledby="skills-title">
     <div class="wrap">
-      <div class="block-head"><h2 id="skills-title">Skills &amp; tools</h2></div>
-      <dl class="spec">
-        <div><dt class="label">CAD &amp; Design</dt><dd><ul class="inline"><li>Fusion360</li><li>SolidWorks (CSWA)</li><li>Creo</li><li>GD&amp;T (ASME Y14.5)</li><li>Design for Manufacturing</li></ul></dd></div>
-        <div><dt class="label">Analysis</dt><dd><ul class="inline"><li>Aerodynamics (Flow5)</li><li>Flight Dynamics &amp; Stability</li><li>6-DOF Simulation</li><li>FEA (ANSYS)</li><li>MATLAB</li><li>Excel</li></ul></dd></div>
-        <div><dt class="label">Build &amp; Test</dt><dd><ul class="inline"><li>Machining</li><li>3D Printing</li><li>Soldering &amp; Wiring</li><li>Wind Tunnel Testing</li><li>Data Acquisition</li></ul></dd></div>
-        <div><dt class="label">Coursework</dt><dd><ul class="inline"><li>Aerodynamics</li><li>Mechanics of Materials &amp; Lab</li><li>Compressible Flow (Spring 2027)</li><li>Finite Element Analysis (Spring 2027)</li></ul></dd></div>
-      </dl>
+      <!-- PROFILE ROW: text on the left, photo on the right at the same height -->
+      <div class="hero-grid">
+        <div class="hero-body">
+          <h1>Samuel Crabbendam</h1>
+          <p class="lede">Aerospace engineering junior at the University of Florida and FAA private pilot. Three years of rocketry payloads, a flown 30,000&nbsp;ft biology experiment, wind tunnel recommissioning and a construction internship, each backed by drawings, tests and analysis.</p>
+
+          <!-- Availability line: edit the wording here when it changes. -->
+          <p class="availability label"><span class="dot" aria-hidden="true"></span>Seeking Summer 2027 engineering internships</p>
+          <div class="btn-row">
+            <a class="btn btn-solid" href="#resume">View resume <i class="ico ico-down" aria-hidden="true"></i></a>
+            <a class="btn" href="#contact" data-contact>Contact <i class="ico ico-right" aria-hidden="true"></i></a>
+            <a class="btn" href="https://www.linkedin.com/in/samuel-crabbendam-93ab33349" target="_blank" rel="noopener">LinkedIn <i class="ico ico-ne" aria-hidden="true"></i></a>
+          </div>
+          <p class="hero-email"><a href="mailto:crabbendams@gmail.com">crabbendams@gmail.com</a></p>
+          <dl class="meta">
+            <div><dt class="label">Degree</dt><dd>B.S. Aerospace Engineering, University of Florida</dd></div>
+            <div><dt class="label">Graduating</dt><dd>May 2028 (junior), GPA 3.6</dd></div>
+            <div><dt class="label">Licenses</dt><dd>FAA Private Pilot (Part 61, 55 hours), Remote Pilot (Part 107)</dd></div>
+            <div><dt class="label">Citizenship</dt><dd>U.S. citizen</dd></div>
+          </dl>
+        </div>
+
+        <figure class="hero-photo">
+          <img src="images/DSCF2893.JPG" alt="Portrait of Samuel Crabbendam" fetchpriority="high">
+        </figure>
+      </div>
+
+      <!-- AIRFOIL FLOW: drawn by the script (search "AIRFOIL FLOW" in the script).
+           Only the first sentence of the note below is meant to be edited. -->
+      <figure class="flow">
+        <div class="flow-stage" id="flow-stage" tabindex="0" role="slider" aria-label="Angle of attack" aria-valuemin="-4" aria-valuemax="18" aria-valuenow="0" aria-valuetext="0 degrees" aria-describedby="flow-note">
+          <canvas id="flow-canvas" aria-hidden="true"></canvas>
+          <canvas id="flow-foil" aria-hidden="true"></canvas>
+        </div>
+        <figcaption class="flow-read">
+          <dl class="flow-figs">
+            <div><dt>Angle of attack</dt><dd id="flow-a">0.0&deg;</dd></div>
+            <div><dt>Lift coefficient</dt><dd id="flow-cl">0.25</dd></div>
+          </dl>
+          <p class="flow-note label" id="flow-note">Potential flow past a 12% thick, 2% camber airfoil, modeled on the NACA&nbsp;2412 used on the UAV wing. <span id="flow-hint"></span></p>
+        </figcaption>
+      </figure>
     </div>
   </section>
 
-  <!-- ================= RESUME (replace images/Samuel Crabbendam.pdf to update) ================= -->
-  <section class="block resume" id="resume">
-    <div class="wrap resume-body">
-      <div class="block-head">
-        <h2>Resume</h2>
-        <div class="btn-row">
-          <a class="btn btn-solid btn-sm" href="images/Samuel Crabbendam.pdf" download>Download PDF <i class="ico ico-down" aria-hidden="true"></i></a>
-          <a class="btn btn-sm" href="images/Samuel Crabbendam.pdf" target="_blank" rel="noopener">Open full size <i class="ico ico-ne" aria-hidden="true"></i></a>
-        </div>
-      </div>
-      <div class="resume-frame" id="resume-frame" data-pdf="images/Samuel Crabbendam.pdf">
-        <div class="resume-msg">Loading resume&hellip;</div>
-      </div>
-      <noscript><p style="margin:18px 0 0"><a href="images/Samuel Crabbendam.pdf" target="_blank" rel="noopener">Open the resume (PDF)</a></p></noscript>
+  <!-- ================= OVERVIEW: one row per project =================
+       Each row jumps to its section. Keep the role, dates and number in step
+       with the section itself. -->
+  <section class="block" id="work" aria-labelledby="work-title">
+    <div class="wrap">
+      <div class="block-head"><h2 id="work-title">Selected work</h2></div>
+      <ul class="ov-list">
+        <li><a class="ov-row" href="#uas">
+          <span class="ov-title">Fixed-wing UAV</span>
+          <span class="ov-role">Independent project</span>
+          <span class="ov-date label">Jul 2026 &ndash; Present</span>
+          <span class="ov-fig label"><b>40%</b>airframe mass cut</span>
+          <i class="ico ico-down" aria-hidden="true"></i>
+        </a></li>
+        <li><a class="ov-row" href="#rocketry">
+          <span class="ov-title">Swamp Launch Rocketry</span>
+          <span class="ov-role">Responsible Engineer</span>
+          <span class="ov-date label">Aug 2024 &ndash; Present</span>
+          <span class="ov-fig label"><b>30,000&nbsp;ft</b>biology payload flown</span>
+          <i class="ico ico-down" aria-hidden="true"></i>
+        </a></li>
+        <li><a class="ov-row" href="#windtunnel">
+          <span class="ov-title">Wind tunnel recommissioning</span>
+          <span class="ov-role">Experimental Aerodynamics Test Engineer</span>
+          <span class="ov-date label">Aug 2026 &ndash; Present</span>
+          <span class="ov-fig label"><b>&plusmn;180&deg;</b>model yaw range</span>
+          <i class="ico ico-down" aria-hidden="true"></i>
+        </a></li>
+        <li><a class="ov-row" href="#garney">
+          <span class="ov-title">Garney Construction</span>
+          <span class="ov-role">Project Engineering Intern</span>
+          <span class="ov-date label">May &ndash; Aug 2026</span>
+          <span class="ov-fig label"><b>15</b>change orders &amp; submittals</span>
+          <i class="ico ico-down" aria-hidden="true"></i>
+        </a></li>
+      </ul>
     </div>
   </section>
 
@@ -579,7 +656,7 @@
   <section class="carousel-wrap" aria-label="Project photographs">
     <div class="wrap carousel-label">
       <h2>Photos from the work</h2>
-      <span class="label">Drag to browse &middot; tap a photo to open its project</span>
+      <span class="label">Drag to browse. Select a photo to open its project.</span>
     </div>
     <div class="carousel" id="carousel">
       <div class="carousel-loading label" aria-hidden="true">Loading photos&hellip;</div>
@@ -594,21 +671,18 @@
     <!-- =================================================================
          SECTION 01: FIXED-WING UAV
          ================================================================= -->
-    <section class="section" id="uas" data-label="01 &middot; Fixed-Wing UAV">
+    <section class="section" id="uas" data-label="Fixed-wing UAV">
       <div class="wrap sec-grid">
-        <aside class="rail">
-          <span class="idx">01</span>
-          <span class="kind label">Independent project</span>
-        </aside>
         <div class="sec-main">
+          <p class="kind label"><span>Independent project</span><span>Jul 2026 &ndash; Present</span></p>
           <h2>Fixed-Wing UAV: Design, Build &amp; Flight Analysis</h2>
-          <p class="summary">A 5&nbsp;ft pusher V-tail UAV running PX4, designed in Fusion360 and built by hand. The airframe, avionics and 6S propulsion are integrated by hand, and a custom flight analysis tool predicts how it will fly.</p>
+          <p class="summary">A 5&nbsp;ft wingspan pusher V-tail UAV with a NACA&nbsp;2412 wing, designed in Fusion360 with GD&amp;T drawings and now heading into assembly. A custom flight analysis tool predicts how it will fly before the first flight.</p>
           <!-- KEY NUMBERS: <dd> is the big number, <dt> the text under it -->
           <dl class="figures f4">
             <div><dt>Airframe mass cut (2.5 &rarr; 1.5&nbsp;kg)</dt><dd>40%</dd></div>
-            <div><dt>Spar limit load, sized in ANSYS</dt><dd>3&nbsp;g</dd></div>
+            <div><dt>Spar limit load, sized by hand calculation</dt><dd>3&nbsp;g</dd></div>
             <div><dt>Predicted spar tip deflection</dt><dd>7.4&nbsp;mm</dd></div>
-            <div><dt>Automated model checks</dt><dd>79</dd></div>
+            <div><dt>Automated checks on the analysis code</dt><dd>79</dd></div>
           </dl>
           <div class="btn-row">
             <button class="btn btn-solid" data-details="uas">Details &amp; files <i class="ico ico-right" aria-hidden="true"></i></button>
@@ -620,27 +694,28 @@
           <div class="media-frame">
             <img src="images/12-3.png" alt="Fixed-wing UAV build progress" onerror="this.closest('.section').classList.add('no-media')">
           </div>
-          <figcaption class="label"><b>Fig. 01</b><span>Airframe build progress</span></figcaption>
+          <figcaption class="label">Airframe build progress</figcaption>
         </figure>
       </div>
     </section>
 
     <!-- PANEL 01: opened by "Details & files" in Section 01 -->
-    <template id="details-uas" data-kicker="01 &middot; Independent project &middot; Jul 2026 – Present" data-title="Fixed-Wing UAV: Design, Build &amp; Flight Analysis">
+    <template id="details-uas" data-kicker="Independent project, Jul 2026 &ndash; Present" data-title="Fixed-Wing UAV: Design, Build &amp; Flight Analysis">
       <h5>Overview</h5>
-      <p>A 5&nbsp;ft wingspan pusher V-tail UAV running a PX4 autopilot. It was designed in Fusion360, integrating the airframe, avionics and 6S propulsion, with GD&amp;T drawings produced for the build.</p>
+      <p>A 5&nbsp;ft wingspan pusher V-tail UAV with a NACA&nbsp;2412 wing, hollow folded foamboard wings and tail, and an EMAX 2807 motor on 6S. It was designed in Fusion360 with GD&amp;T drawings (ASME Y14.5), using mechanical joints with minimal adhesive so the foam skin is never pierced.</p>
       <h5>Mass reduction</h5>
-      <p>Moving the fuselage from PLA to foamboard cut airframe mass by 40%, from 2.5 to 1.5&nbsp;kg. The lighter design was checked in Flow5 to confirm the wing still produces the required lift at 13&nbsp;m/s.</p>
+      <p>A material trade study moved the fuselage from PLA to foamboard, cutting predicted airframe mass by 40%, from 2.5 to 1.5&nbsp;kg. The lighter design was checked in Flow5 (3D panel method) to confirm the wing still produces enough lift at the 13&nbsp;m/s design airspeed. The printed wing-root shoulder, which sets incidence and resists root twist, went through 3 iterations and dropped from 149&nbsp;g to 43&nbsp;g.</p>
       <h5>Wing structure</h5>
-      <p>The wing uses a NACA 2412 airfoil. Its carbon fiber spar and splice were sized for a 3&nbsp;g limit load using FEA in ANSYS, which predicts 7.4&nbsp;mm of tip deflection.</p>
+      <p>The carbon fiber tube spars (8&nbsp;mm ID, 10&nbsp;mm OD) were sized by hand calculation for a 3&nbsp;g limit load, about 120&nbsp;MPa of bending stress, with a predicted tip deflection of 7.4&nbsp;mm. FEA in ANSYS is planned to verify the spar and its printed clamp once the real mass and thrust are measured.</p>
       <h5>Flight analysis tool</h5>
-      <p>The tool covers lifting-line aerodynamics, drag buildup, stability and 6-DOF dynamics. Propulsion and performance models built from motor bench data predict thrust, climb, top speed and battery endurance.</p>
+      <p>The tool covers lifting-line aerodynamics, drag buildup, stability and trim, and 6-DOF dynamics. Propulsion and performance models built from motor bench data predict thrust, climb, top speed and battery endurance.</p>
       <ul class="detail-list">
         <li>79 automated checks compare the models against exact solutions and hand calculations.</li>
         <li>Monte Carlo analysis puts uncertainty bounds on the predictions.</li>
+        <li>Predicted design point: cruise lift coefficient about 0.37, stall near 7.3&nbsp;m/s, L/D about 6.3 and 30 to 40&nbsp;minutes of endurance. These are predictions until flight data exists.</li>
       </ul>
       <h5>Status</h5>
-      <p>The full electrical system is being wired and soldered from scratch: 6S battery, ESC, motor, receiver and control surface servos.</p>
+      <p>The aircraft has not flown yet. Mechanical assembly, wiring, soldering and a wiring schematic are planned for December 2026, followed by bench checks of static thrust and servo travel. PX4 is the planned autopilot, and flight logs will be used to correct the drag model.</p>
       <h4>Links &amp; files</h4>
       <div class="file-list">
         <a class="file" href="https://crabbendam.net/uas" target="_blank" rel="noopener">
@@ -658,19 +733,17 @@
     <!-- =================================================================
          SECTION 02: SWAMP LAUNCH ROCKETRY
          ================================================================= -->
-    <section class="section" id="rocketry" data-label="02 &middot; Swamp Launch Rocketry">
+    <section class="section" id="rocketry" data-label="Swamp Launch Rocketry">
       <div class="wrap sec-grid">
-        <aside class="rail">
-          <span class="idx">02</span>
-          <span class="kind label">Collegiate rocketry</span>
-        </aside>
         <div class="sec-main">
-          <h2>Swamp Launch Rocketry: 2027 IREC Sensor Payload</h2>
-          <p class="summary">Responsible Engineer on UF&rsquo;s collegiate rocketry team for the 2027 IREC sensor payload, which flies on a two-stage supersonic rocket and has been taken from concept to prototype.</p>
-          <dl class="figures">
-            <div><dt>Payload temperature band</dt><dd>&plusmn;5&nbsp;&deg;C</dd></div>
-            <div><dt>Launch load the thermal system is built for</dt><dd>6&nbsp;g</dd></div>
-            <div><dt>Iterations of the 2025 deployment mechanism</dt><dd>3</dd></div>
+          <p class="kind label"><span>Responsible Engineer</span><span>Aug 2024 &ndash; Present</span></p>
+          <h2>Swamp Launch Rocketry: Flight Payloads for IREC</h2>
+          <p class="summary">Three years of payload work on UF&rsquo;s collegiate rocketry team, which competes at IREC (Spaceport America Cup). A 4U CubeSat biology payload was built and flown to 30,000&nbsp;ft, and the 2027 sensor suite for the team&rsquo;s first supersonic, two-stage rocket is heading into manufacturing.</p>
+          <dl class="figures f4">
+            <div><dt>Apogee reached by the flown biology payload</dt><dd>30,000&nbsp;ft</dd></div>
+            <div><dt>Design iterations with the biology team</dt><dd>20+</dd></div>
+            <div><dt>Ground tests firing all 6 sealed syringes</dt><dd>3/3</dd></div>
+            <div><dt>Temperature hold around 30&nbsp;&deg;C in ground tests</dt><dd>&plusmn;5&nbsp;&deg;C</dd></div>
           </dl>
           <div class="btn-row">
             <button class="btn btn-solid" data-details="rocketry">Details &amp; files <i class="ico ico-right" aria-hidden="true"></i></button>
@@ -681,42 +754,49 @@
             <img src="images/10-26.png" alt="Swamp Launch Rocketry sensor payload" onerror="this.parentNode.classList.add('missing')">
             <div class="frame-fallback"><span class="label">Photo coming soon</span></div>
           </div>
-          <figcaption class="label"><b>Fig. 02</b><span>2027 IREC sensor payload</span></figcaption>
+          <figcaption class="label">2027 IREC sensor payload</figcaption>
         </figure>
       </div>
     </section>
 
     <!-- PANEL 02 -->
-    <template id="details-rocketry" data-kicker="02 &middot; Responsible Engineer &middot; Aug 2024 – Present" data-title="Swamp Launch Rocketry: 2027 IREC Sensor Payload">
+    <template id="details-rocketry" data-kicker="Responsible Engineer, Aug 2024 &ndash; Present" data-title="Swamp Launch Rocketry: Flight Payloads for IREC">
       <h5>Role</h5>
-      <p>Responsible Engineer on UF&rsquo;s Swamp Launch Rocketry team since August 2024. The 2027 IREC sensor payload, which flies on a two-stage supersonic rocket, has been taken from concept to prototype within the payload mechanics subteam.</p>
-      <h5>Sensor suite and interfaces</h5>
-      <p>A reefing sensor suite was developed together with the electronics subteam, and its interface control documents (ICDs) were approved at the preliminary design review (PDR).</p>
-      <h5>Material trade study: PETG</h5>
-      <p>PETG was selected for the payload structure through a trade study that weighed heat deflection temperature, glass transition temperature and cost. The payload geometry was designed for additive manufacturing from the start.</p>
-      <h5>Thermal management</h5>
-      <p>A thermoelectric thermal management system holds the payloads within &plusmn;5&nbsp;&deg;C of 30&nbsp;&deg;C under 6&nbsp;g launch loads.</p>
-      <h5>2025 IREC: chase camera deployment</h5>
-      <p>For the 2025 competition, an aluminum and ABS chase camera deployment mechanism was designed, machined and tested, and refined through 3 iterations.</p>
+      <p>Responsible Engineer in the payload mechanics team of UF&rsquo;s Swamp Launch Rocketry, which competes at IREC (Spaceport America Cup). The work covers the payload, not the launch vehicle, and GD&amp;T drawings were produced for every part designed.</p>
+      <h5>2025&ndash;26: biology experiment payload, flown to 30,000&nbsp;ft</h5>
+      <p>A 4U CubeSat payload was designed to hold and run two biology experiments, a gene expression experiment in E.&nbsp;coli and a fluorometer light experiment. It went through more than 20 iterations as requirements changed in work with the biological engineers on the research team, then flew to a 30,000&nbsp;ft apogee. The temperature control held, the actuators performed as intended, and both experiments were carried out.</p>
+      <ul class="detail-list">
+        <li>The gene-insertion step first hit a pressure failure inside the airtight payload. It was redesigned as a syringe-to-syringe swap that holds constant pressure, driving one fluid into another with no loss and no mixing before actuation.</li>
+        <li>Linear actuators fired all 6 sealed syringes in 3 of 3 ground tests of the integrated assembly. A second actuator drove a syringe plunger to feed the fluorometer.</li>
+        <li>Two electrically powered refrigeration tablets held the payload within &plusmn;5&nbsp;&deg;C of 30&nbsp;&deg;C in ground tests, with the system designed for 6&nbsp;g launch loads.</li>
+        <li>Hardware included machined aluminum plates and rods and 3D printed PETG parts, carried through PDRs and manufacturing sessions.</li>
+      </ul>
+      <h5>2026&ndash;27: sensor suite for constant-velocity descent</h5>
+      <p>Responsible Engineer for the sensor suite segment of the payload. Its barometer, IMU and GPS support a parachute reefing system that holds a constant descent velocity, ejected from the team&rsquo;s first supersonic, two-stage rocket. The work covers mounting positions, material selection, battery constraints, PCB space, the electronics enclosure and wire routing, together with the payload electronics subteam.</p>
+      <ul class="detail-list">
+        <li>The first design was an airtight rotating cylinder inside a 4U CubeSat. Once black powder ejection was dropped, it became a 4&nbsp;in. diameter cylinder inside the reefing mechanism housing.</li>
+        <li>Material trade studies set aluminum for rods and plates and PETG for complex, non-conductive parts, chosen on heat deflection, glass transition temperature and cost over an earlier PA6-CF choice.</li>
+        <li>The interface control documents (ICDs) were approved at PDR, and the design iterations were presented again at CDR.</li>
+        <li>A pull-pin system to power the PCB on the launch pad is being developed. Prototype 1 of the structure is heading into manufacturing.</li>
+      </ul>
+      <h5>2024&ndash;25: chase camera payload</h5>
+      <p>As a first-year team member, helped design a 4U CubeSat chase camera payload over 3 iterations for the 2025 rocket, with a gimbaled camera meant to track the falling rocket body.</p>
       <!-- Add <h4>Images</h4> <div class="thumb-grid"> ... </div> or <h4>Documents</h4> <div class="file-list"> ... </div> here (see the guide at the top). -->
     </template>
 
     <!-- =================================================================
          SECTION 03: WIND TUNNEL
          ================================================================= -->
-    <section class="section" id="windtunnel" data-label="03 &middot; Wind Tunnel">
+    <section class="section" id="windtunnel" data-label="Wind tunnel recommissioning">
       <div class="wrap sec-grid">
-        <aside class="rail">
-          <span class="idx">03</span>
-          <span class="kind label">Research</span>
-        </aside>
         <div class="sec-main">
+          <p class="kind label"><span>Experimental Aerodynamics Test Engineer</span><span>Aug 2026 &ndash; Present</span></p>
           <h2>Recommissioning a Closed-Loop Wind Tunnel</h2>
-          <p class="summary">A 3&prime;5&Prime; &times; 3&prime;5&Prime; closed-loop wind tunnel is being brought back into service for model testing, including integration of its 4-axis model positioner.</p>
+          <p class="summary">A 3&prime;5&Prime; &times; 3&prime;5&Prime; closed-loop wind tunnel is being recommissioned for alula wing-mechanism testing, including installation and integration of its 4-axis model positioner.</p>
           <dl class="figures">
-            <div><dt>Yaw range from the split floor insert</dt><dd>&plusmn;180&deg;</dd></div>
+            <div><dt>Model yaw range from the split floor insert</dt><dd>&plusmn;180&deg;</dd></div>
+            <div><dt>Model mount position, set from NASA tunnel reports</dt><dd>0.75L</dd></div>
             <div><dt>Cut tolerance on 10 support members (in.)</dt><dd>&plusmn;0.1</dd></div>
-            <div><dt>Velocity data acquisition range</dt><dd>20&nbsp;m/s</dd></div>
           </dl>
           <div class="btn-row">
             <button class="btn btn-solid" data-details="windtunnel">Details &amp; files <i class="ico ico-right" aria-hidden="true"></i></button>
@@ -727,21 +807,24 @@
             <img src="images/IMG_9568.jpeg" alt="Wind tunnel test section and model positioner setup" onerror="this.parentNode.classList.add('missing')">
             <div class="frame-fallback"><span class="label">Photo coming soon</span></div>
           </div>
-          <figcaption class="label"><b>Fig. 03</b><span>Test section and positioner setup</span></figcaption>
+          <figcaption class="label">Test section and positioner setup</figcaption>
         </figure>
       </div>
     </section>
 
     <!-- PANEL 03 -->
-    <template id="details-windtunnel" data-kicker="03 &middot; Dr. Mohseni&rsquo;s Wind Tunnel Group, UF &middot; Aug 2026 – Present" data-title="Recommissioning a Closed-Loop Wind Tunnel">
+    <template id="details-windtunnel" data-kicker="Dr. Mohseni&rsquo;s Wind Tunnel Group, UF, Aug 2026 &ndash; Present" data-title="Recommissioning a Closed-Loop Wind Tunnel">
       <h5>Role</h5>
-      <p>Experimental Aerodynamics Test Engineer in Dr. Mohseni&rsquo;s wind tunnel group at the University of Florida. The group is recommissioning a closed-loop wind tunnel with a 3&prime;5&Prime; &times; 3&prime;5&Prime; (about 1.04&nbsp;m) test section for model testing, including integration of its 4-axis model positioner.</p>
+      <p>Experimental Aerodynamics Test Engineer in Dr. Mohseni&rsquo;s wind tunnel group at the University of Florida. The group is recommissioning a closed-loop wind tunnel with a 3&prime;5&Prime; &times; 3&prime;5&Prime; (about 1.04&nbsp;m) test section to test an alula mechanism, a feather structure on bird wings, sliding along a wing. Installation and integration of the 4-axis DYNAMO model positioner is owned within the group.</p>
       <h5>Positioner interference and the split insert</h5>
-      <p>The positioner could not move freely through the test section floor. The interference was traced to the floor itself and resolved with GD&amp;T drawings for a split insert that gives the model &plusmn;180&deg; of yaw.</p>
+      <p>The positioner did not fit the opening in the test section floor and needs full yaw control. The interference was traced to the floor opening and resolved with ASME Y14.5 GD&amp;T machining drawings for a split acrylic insert with a circular slot, clearing the model for &plusmn;180&deg; of yaw.</p>
+      <p>The UF mechanical engineering shop&rsquo;s mills were too small for the slab, so the cut was arranged on the CNC router in the UF architecture lab.</p>
+      <h5>Model mount location</h5>
+      <p>The streamwise position of the model mount was set at 0.75 of the test section length after analysis of 2 NASA wind tunnel reports, balancing boundary layer growth downstream against flow disturbances near the test section entry. Final confirmation follows flow characterization.</p>
       <h5>Support fixture</h5>
-      <p>The positioner support fixture was built from 10 Unistrut members, each cut to 20&nbsp;&plusmn;&nbsp;0.1&nbsp;in., and aligned under the test section.</p>
+      <p>The positioner support fixture was built from 10 Unistrut members, each cut to 20&nbsp;&plusmn;&nbsp;0.1&nbsp;in., and aligned under the test section so the positioner rods can move the model through all 4 axes.</p>
       <h5>Flow characterization</h5>
-      <p>Flow characterization and velocity data acquisition up to 20&nbsp;m/s are being developed using a Velmex 3-axis pitot-static traverse. The survey documents the flow the facility delivers and is the baseline for model testing.</p>
+      <p>Flow characterization and velocity data acquisition up to 20&nbsp;m/s with a Velmex 3-axis pitot-static traverse begin in Spring 2027. The survey will document the flow the facility delivers and set the baseline for model testing.</p>
       <h4>Images</h4>
       <div class="thumb-grid">
         <a class="thumb" href="images/IMG_9568.jpeg" target="_blank" rel="noopener"><img loading="lazy" src="images/IMG_9568.jpeg" alt=""><span>Test section and positioner setup</span></a>
@@ -751,19 +834,16 @@
     <!-- =================================================================
          SECTION 04: GARNEY CONSTRUCTION
          ================================================================= -->
-    <section class="section" id="garney" data-label="04 &middot; Garney Construction">
+    <section class="section" id="garney" data-label="Garney Construction">
       <div class="wrap sec-grid">
-        <aside class="rail">
-          <span class="idx">04</span>
-          <span class="kind label">Internship</span>
-        </aside>
         <div class="sec-main">
+          <p class="kind label"><span>Project Engineering Intern</span><span>May &ndash; Aug 2026</span></p>
           <h2>Garney Construction: Water Treatment Facility</h2>
-          <p class="summary">Project engineering on the David L. Tippin Water Treatment Facility, which supplies drinking water to the City of Tampa: verification, quality control, submittals and procurement tracking between field crews and vendors.</p>
+          <p class="summary">Project engineering on the David L. Tippin Water Treatment Facility for the City of Tampa, covering QC inspections, concrete pours, procurement, change orders and submittals between field crews, vendors and city inspectors.</p>
           <dl class="figures f4">
             <div><dt>Change orders &amp; submittals coordinated</dt><dd>15</dd></div>
-            <div><dt>Assemblies verified to &plusmn;2&nbsp;in.</dt><dd>11</dd></div>
-            <div><dt>Weekly production delays cut</dt><dd>20%</dd></div>
+            <div><dt>Concrete assemblies verified to &plusmn;2&nbsp;in.</dt><dd>11</dd></div>
+            <div><dt>Fewer emergency material runs (5 &rarr; 4 per week)</dt><dd>20%</dd></div>
             <div><dt>Technical verification reports</dt><dd>4</dd></div>
           </dl>
           <div class="btn-row">
@@ -774,21 +854,34 @@
           <div class="media-frame">
             <img src="images/Structural Beam Rebar - good catch.jpeg" alt="Structural beam rebar caught at inspection" onerror="this.closest('.section').classList.add('no-media')">
           </div>
-          <figcaption class="label"><b>Fig. 04</b><span>Beam rebar caught at QC inspection</span></figcaption>
+          <figcaption class="label">Beam rebar caught at QC inspection</figcaption>
         </figure>
       </div>
     </section>
 
     <!-- PANEL 04 -->
-    <template id="details-garney" data-kicker="04 &middot; Project Engineering Intern &middot; May – Aug 2026" data-title="Garney Construction: Water Treatment Facility">
+    <template id="details-garney" data-kicker="Project Engineering Intern, May &ndash; Aug 2026" data-title="Garney Construction: Water Treatment Facility">
       <h5>Role</h5>
-      <p>As a Project Engineering Intern on the David L. Tippin Water Treatment Facility in Tampa, the role sat between field crews and vendors on verification, quality control, submittals and procurement.</p>
+      <p>As a Project Engineering Intern on the David L. Tippin Water Treatment Facility in Tampa, the role sat between field crews, vendors, design engineers and City of Tampa inspectors on quality control, procurement, submittals and reporting.</p>
+      <h5>Inspections and quality control</h5>
+      <ul class="detail-list">
+        <li>On the upper beams inspection, rebar placed too close to the formwork was caught after the design engineers and city inspectors had missed it, and the corrections were made before the pour.</li>
+        <li>Pre-pour rebar and formwork inspections were run with design engineers and City of Tampa inspectors on curbs, a valley gutter, an electrical equipment slab, a transformer pad and a duct bank, checking spacing, clearance, grade, slope and depth.</li>
+        <li>Weekly QC inspections covered 4 structural assemblies, and GD&amp;T on assembly drawings was verified for 11 concrete assemblies to &plusmn;2&nbsp;in. design-to-production tolerances.</li>
+        <li>Slump and cylinder tests were overseen with the design engineer before concrete was released for placement, including two pours supervised at once.</li>
+      </ul>
+      <h5>Procurement and material control</h5>
+      <ul class="detail-list">
+        <li>An Excel Material Install Log, updated after daily check-ins with every foreman, cut emergency material runs by 20%, from 5 to 4 per week.</li>
+        <li>Material takeoffs were produced from shop drawings, including transformer pad rebar (120 rods, 5/8&nbsp;in. &times; 20&nbsp;ft) and grip paint for every staircase on site.</li>
+        <li>Stair nosings were inventoried against drawings, specs and submittals; 2 missing pieces were found and the order expedited.</li>
+      </ul>
+      <h5>Reporting and contracts</h5>
       <ul class="detail-list">
         <li>4 technical verification reports were authored and 15 change orders and submittals coordinated.</li>
-        <li>Weekly QC inspections covered 4 structural assemblies, including rebar placed within 2&nbsp;in. of the formwork, caught before concrete placement.</li>
-        <li>GD&amp;T on assembly drawings was verified for 11 concrete assemblies to &plusmn;2&nbsp;in. design-to-production tolerances.</li>
-        <li>An Excel procurement tracker cut weekly production delays by 20%.</li>
-        <li>Material takeoffs were produced for transformer pad rebar: 120 rods, 5/8&nbsp;in. &times; 20&nbsp;ft.</li>
+        <li>The agenda and report for the biweekly City of Tampa project meeting were written, covering construction, schedule and plan changes.</li>
+        <li>Cost, scope and schedule comparisons of 3 vendors were prepared for two road construction proposals presented to the City of Tampa.</li>
+        <li>A weekly 360&deg; video site survey was started so the site could be walked from the office.</li>
       </ul>
       <h4>Documents</h4>
       <div class="file-list">
@@ -820,13 +913,10 @@
          To add a report, copy one <li> ... </li> and change the label, title,
          description and file name.
          ================================================================= -->
-    <section class="section no-media" id="reports" data-label="05 &middot; Technical Reports">
+    <section class="section no-media" id="reports" data-label="Technical reports">
       <div class="wrap sec-grid">
-        <aside class="rail">
-          <span class="idx">05</span>
-          <span class="kind label">Coursework</span>
-        </aside>
         <div class="sec-main">
+          <p class="kind label"><span>Coursework</span></p>
           <h2>Technical Reports</h2>
           <ul class="doc-list">
             <li>
@@ -839,7 +929,7 @@
             </li>
             <li>
               <div>
-                <span class="label">Aircraft performance &middot; EAS2011</span>
+                <span class="label">Aircraft performance, EAS2011</span>
                 <h3>Aircraft Performance Analysis</h3>
                 <p>Aerodynamic efficiency, flight envelopes and structural data compared for two single-propeller aircraft.</p>
               </div>
@@ -847,7 +937,7 @@
             </li>
             <li>
               <div>
-                <span class="label">Lab 2 &middot; EML3301C</span>
+                <span class="label">EML3301C, Lab 2</span>
                 <h3>Instrumented Cantilever Beam Scale</h3>
                 <p>Calibrated a strain-gauged beam as a scale and compared methods, with Monte Carlo uncertainty on the calibration slope.</p>
               </div>
@@ -855,7 +945,7 @@
             </li>
             <li>
               <div>
-                <span class="label">Lab 3 &middot; EML3301C</span>
+                <span class="label">EML3301C, Lab 3</span>
                 <h3>Tensile &amp; Compressive Testing</h3>
                 <p>Displacement-controlled testing of four specimens, including ultimate tensile strength analysis.</p>
               </div>
@@ -864,7 +954,7 @@
             <!-- Lab 1 is hidden until the report is posted. To show it, delete the two comment marks around it and set the file name.
             <li>
               <div>
-                <span class="label">Lab 1 &middot; EML3301C</span>
+                <span class="label">EML3301C, Lab 1</span>
                 <h3>Radial Measurement with a Strain Gauge</h3>
                 <p>Radial measurement with a strain gauge and DAQ assembly.</p>
               </div>
@@ -879,16 +969,13 @@
     <!-- =================================================================
          SECTION 06: CERTIFICATIONS
          ================================================================= -->
-    <section class="section" id="certifications" data-label="06 &middot; Certifications">
+    <section class="section" id="certifications" data-label="Certifications">
       <div class="wrap sec-grid">
-        <aside class="rail">
-          <span class="idx">06</span>
-          <span class="kind label">Licenses &amp; credentials</span>
-        </aside>
         <div class="sec-main">
+          <p class="kind label"><span>Licenses and credentials</span></p>
           <h2>Certifications</h2>
           <dl class="cert-table">
-            <div><dt>FAA Private Pilot License, Part 61<small>Orlando Flight School &middot; 55 flight hours</small></dt><dd class="label">2026 &ndash; Present</dd></div>
+            <div><dt>FAA Private Pilot License, Part 61<small>Orlando Flight School, 55 flight hours</small></dt><dd class="label">2026 &ndash; Present</dd></div>
             <div><dt>FAA Remote Pilot License, Part 107<small>Commercial small unmanned aircraft</small></dt><dd class="label">2023 &ndash; Present</dd></div>
             <div><dt>Certified SolidWorks Associate (CSWA)<small>Mechanical design</small></dt><dd class="label">2025 &ndash; Present</dd></div>
             <div><dt>First Aid / AED / CPR</dt><dd class="label"></dd></div>
@@ -899,19 +986,50 @@
           <a class="media-frame" href="images/SolidWorks Certification.pdf" target="_blank" rel="noopener" aria-label="View CSWA SolidWorks certificate (opens PDF)" data-pdf-thumb="images/SolidWorks Certification.pdf">
             <canvas></canvas>
           </a>
-          <figcaption class="label"><b>Fig. 06</b><span>CSWA certificate (tap to open)</span></figcaption>
+          <figcaption class="label">CSWA certificate (select to open)</figcaption>
         </figure>
       </div>
     </section>
 
   </main>
 
+  <!-- ================= SKILLS (one <li> per skill) ================= -->
+  <section class="block" id="skills" aria-labelledby="skills-title">
+    <div class="wrap">
+      <div class="block-head"><h2 id="skills-title">Skills &amp; tools</h2></div>
+      <dl class="spec">
+        <div><dt class="label">CAD &amp; design</dt><dd><ul class="inline"><li>Fusion360</li><li>SolidWorks (CSWA)</li><li>Creo</li><li>GD&amp;T (ASME Y14.5)</li><li>Machining Drawings</li><li>Design for Manufacturing</li><li>Fixture Design</li></ul></dd></div>
+        <div><dt class="label">Analysis</dt><dd><ul class="inline"><li>Aerodynamics (Flow5, 3D panel)</li><li>Flight Dynamics &amp; Stability</li><li>6-DOF Simulation</li><li>Structural Hand Calculations</li><li>Monte Carlo Uncertainty</li><li>Material Trade Studies</li></ul></dd></div>
+        <div><dt class="label">Build &amp; test</dt><dd><ul class="inline"><li>Manual Machining (knee mill)</li><li>3D Printing</li><li>Soldering &amp; Wiring</li><li>Wind Tunnel Integration</li><li>Data Acquisition</li><li>Test Planning</li><li>QC Inspection</li></ul></dd></div>
+        <div><dt class="label">Software</dt><dd><ul class="inline"><li>MATLAB</li><li>Excel</li><li>LabVIEW</li><li>Python (basic)</li><li>Microsoft Office</li></ul></dd></div>
+        <div><dt class="label">Coursework</dt><dd><ul class="inline"><li>Aerodynamics</li><li>Thermodynamics</li><li>Numerical Methods</li><li>Dynamics</li><li>Mechanics of Materials &amp; Lab</li><li>Design &amp; Manufacturing Lab</li><li>Compressible Flow (Spring 2027)</li><li>Finite Element Analysis (Spring 2027)</li></ul></dd></div>
+        <div><dt class="label">Languages</dt><dd><ul class="inline"><li>English (fluent)</li><li>Spanish (intermediate)</li></ul></dd></div>
+      </dl>
+    </div>
+  </section>
+
+  <!-- ================= RESUME (replace images/Samuel Crabbendam.pdf to update) ================= -->
+  <section class="block resume" id="resume" aria-labelledby="resume-title">
+    <div class="wrap resume-body">
+      <div class="block-head">
+        <h2 id="resume-title">Resume</h2>
+        <div class="btn-row">
+          <a class="btn btn-solid btn-sm" href="images/Samuel Crabbendam.pdf" download>Download PDF <i class="ico ico-down" aria-hidden="true"></i></a>
+          <a class="btn btn-sm" href="images/Samuel Crabbendam.pdf" target="_blank" rel="noopener">Open full size <i class="ico ico-ne" aria-hidden="true"></i></a>
+        </div>
+      </div>
+      <div class="resume-frame" id="resume-frame" data-pdf="images/Samuel Crabbendam.pdf">
+        <div class="resume-msg">Loading resume&hellip;</div>
+      </div>
+      <noscript><p style="margin:18px 0 0"><a href="images/Samuel Crabbendam.pdf" target="_blank" rel="noopener">Open the resume (PDF)</a></p></noscript>
+    </div>
+  </section>
+
   <!-- ================= FOOTER ================= -->
-  <footer>
+  <footer id="contact">
     <div class="wrap">
       <div class="foot-grid">
-        <span class="label">Contact</span>
-        <h2>Get in touch.</h2>
+        <h2>Get in touch</h2>
         <a class="foot-mail" href="mailto:crabbendams@gmail.com">crabbendams@gmail.com</a>
         <div class="btn-row">
           <a class="btn btn-solid" href="images/Samuel Crabbendam.pdf" download>Download resume <i class="ico ico-down" aria-hidden="true"></i></a>
@@ -921,14 +1039,35 @@
         </div>
       </div>
       <div class="colophon label">
-        <span>Samuel Crabbendam &middot; Gainesville, FL</span>
-        <span>Newsreader &middot; IBM Plex</span>
+        <span>Samuel Crabbendam, Gainesville, FL</span>
       </div>
     </div>
   </footer>
 </div>
 
-<div class="toast label" id="toast" role="status" aria-live="polite"><span class="sq" aria-hidden="true"></span><span id="toast-text"></span></div>
+<div class="toast" id="toast" role="status" aria-live="polite"><span class="dot" aria-hidden="true"></span><span id="toast-text"></span></div>
+
+<!-- ================= CONTACT CARD (opened by any link with data-contact) =================
+     Without JavaScript those links jump to the footer instead. -->
+<dialog class="contact-card" id="contact-card" aria-labelledby="cc-title">
+  <div class="cc-sky" aria-hidden="true">
+    <svg viewBox="0 0 480 112" preserveAspectRatio="xMidYMid slice">
+      <path class="cc-trail" id="cc-path" d="M -30 96 C 60 104, 130 28, 220 44 S 300 82, 330 58"/>
+      <g id="cc-plane" transform="translate(-40 96)"><path class="cc-plane" d="M14 0 L-12 -9 L-6 0 L-12 9 Z"/><path class="cc-fold" d="M14 0 L-6 0"/></g>
+    </svg>
+  </div>
+  <button class="cc-close" id="cc-close" type="button" aria-label="Close contact card"><i class="ico ico-x" aria-hidden="true"></i></button>
+  <div class="cc-body">
+    <h2 id="cc-title">Get in touch</h2>
+    <p>Open to Summer 2027 engineering internships.</p>
+    <div class="cc-mail"><span>crabbendams@gmail.com</span><button class="btn btn-sm" id="cc-copy" type="button">Copy email</button></div>
+    <div class="btn-row">
+      <a class="btn btn-solid" href="mailto:crabbendams@gmail.com">Write an email <i class="ico ico-right" aria-hidden="true"></i></a>
+      <a class="btn" href="https://www.linkedin.com/in/samuel-crabbendam-93ab33349" target="_blank" rel="noopener">LinkedIn <i class="ico ico-ne" aria-hidden="true"></i></a>
+      <a class="btn" href="images/Samuel Crabbendam.pdf" download>Resume <i class="ico ico-down" aria-hidden="true"></i></a>
+    </div>
+  </div>
+</dialog>
 
 <!-- ================= PHOTO VIEWER (no need to edit) ================= -->
 <div class="viewer" id="viewer" role="dialog" aria-modal="true" aria-label="Photo viewer" aria-hidden="true">
@@ -960,78 +1099,50 @@
 </div>
 
 <!-- =====================================================================
-     SCRIPT: makes the page work (menu, resume viewer, photo strip, panels,
-     photo viewer, email copy, analytics). No need to edit anything below.
+     SCRIPT: makes the page work (header menu, resume viewer, photo strip,
+     panels, photo viewer, email copy, analytics). No need to edit anything below.
      ===================================================================== -->
 <script>
 (function () {
   var root = document.documentElement;
-  var body = document.body;
   var topbar = document.getElementById('topbar');
-  var skipPreloader = root.classList.contains('skip-pl');
 
   /* ---------- keep --nav-h equal to the real bar height ---------- */
-  function setNavH() { root.style.setProperty('--nav-h', topbar.offsetHeight + 'px'); }
-  setNavH();
-  window.addEventListener('resize', setNavH);
-  if (window.ResizeObserver) new ResizeObserver(setNavH).observe(topbar);
   function navH() { return topbar.offsetHeight; }
+  function setNavH() { root.style.setProperty('--nav-h', navH() + 'px'); }
+  setNavH();
+  if (window.ResizeObserver) new ResizeObserver(setNavH).observe(topbar);
 
-  /* ---------- PRELOADER SEQUENCE ---------- */
-  var circle = document.getElementById('progress-circle');
-  var started = false;
-  function openHash() {
-    if (location.hash && document.getElementById(location.hash.slice(1))) goTo(location.hash.slice(1), true);
-  }
-  function runPreloader() {
-    if (started) return;
-    started = true;
-    try { sessionStorage.setItem('sc_preloader_seen', '1'); } catch (e) {}
-    circle.style.strokeDashoffset = '0';
-    setTimeout(function () {
-      body.classList.add('takeoff-ready');
-      setTimeout(function () {
-        body.classList.add('elements-fade');
-        setTimeout(function () {
-          body.classList.add('takeoff-active');
-          setTimeout(function () { body.classList.add('loaded'); }, 450);
-          setTimeout(function () {
-            document.getElementById('preloader').style.display = 'none';
-            root.classList.remove('preloading');
-            setNavH();
-            openHash();
-          }, 1875);
-        }, 375);
-      }, 675);
-    }, 975);
-  }
-  if (skipPreloader) {
-    body.classList.add('loaded');
-    window.addEventListener('load', function () { setNavH(); openHash(); });
-  } else {
-    root.classList.add('preloading');
-    window.addEventListener('load', runPreloader);
-    setTimeout(runPreloader, 3000);
-  }
-
-  /* ---------- NAVIGATION ---------- */
-  var tabs = Array.prototype.slice.call(document.querySelectorAll('.tab'));
+  /* ---------- HEADER: menu, links, active-section marker ---------- */
+  var nav = document.getElementById('nav');
+  var ind = document.getElementById('nav-ind');
   var menuBtn = document.getElementById('menu-btn');
-  var menuCurrent = document.getElementById('menu-current');
+  var menuTxt = menuBtn.querySelector('.menu-txt');
+  var spyLinks = Array.prototype.slice.call(document.querySelectorAll('a[data-spy]'));
   var spyLock = false, spyTimer, userMoved = false;
+  var openContact = null;   /* set by the CONTACT CARD block below */
   ['wheel', 'touchstart', 'keydown'].forEach(function (ev) {
     window.addEventListener(ev, function () { userMoved = true; }, { passive: true });
   });
 
   function setMenu(open) {
     topbar.classList.toggle('open', open);
+    root.classList.toggle('menu-open', open);
     menuBtn.setAttribute('aria-expanded', open);
-    menuBtn.setAttribute('aria-label', open ? 'Close sections menu' : 'Open sections menu');
-    menuCurrent.setAttribute('aria-expanded', open);
+    menuTxt.textContent = open ? 'Close' : 'Menu';
   }
-  function toggleMenu() { setMenu(!topbar.classList.contains('open')); }
-  menuBtn.addEventListener('click', toggleMenu);
-  menuCurrent.addEventListener('click', toggleMenu);
+  menuBtn.addEventListener('click', function () { setMenu(!topbar.classList.contains('open')); });
+
+  function moveInd() {
+    var a = nav.querySelector('a.active');
+    if (!a || !nav.offsetParent) { ind.style.opacity = '0'; return; }
+    var wasHidden = ind.style.opacity !== '1';
+    if (wasHidden) { ind.style.transition = 'none'; }
+    ind.style.width = a.offsetWidth + 'px';
+    ind.style.transform = 'translateX(' + a.offsetLeft + 'px)';
+    if (wasHidden) { void ind.offsetWidth; ind.style.transition = ''; }
+    ind.style.opacity = '1';
+  }
 
   function goTo(id, instant) {
     var el = document.getElementById(id);
@@ -1050,7 +1161,7 @@
       } else { spyLock = false; updateSpy(); }
     }
     spyTimer = setTimeout(settle, instant ? 120 : 1000);
-    setActive(id === 'top' ? null : id);
+    setActive(id);
     try { window.scrollTo({ top: Math.max(0, y), behavior: instant ? 'auto' : 'smooth' }); }
     catch (e) { window.scrollTo(0, Math.max(0, y)); }
     if (history.replaceState) history.replaceState(null, '', '#' + id);
@@ -1058,37 +1169,36 @@
 
   document.addEventListener('click', function (e) {
     var a = e.target.closest && e.target.closest('a[href^="#"]');
-    if (a) {
-      var id = a.getAttribute('href').slice(1);
-      if (id && document.getElementById(id)) { e.preventDefault(); goTo(id); }
-      return;
-    }
-    if (topbar.classList.contains('open') && !topbar.contains(e.target)) setMenu(false);
+    if (!a) return;
+    if (a.hasAttribute('data-contact') && openContact) { e.preventDefault(); setMenu(false); openContact(); return; }
+    var id = a.getAttribute('href').slice(1);
+    if (id && document.getElementById(id)) { e.preventDefault(); goTo(id); }
   });
 
   /* ---------- SCROLL-SPY ---------- */
-  var sections = tabs
-    .filter(function (t) { return t.getAttribute('href') !== '#top'; })
-    .map(function (t) { return document.getElementById(t.getAttribute('href').slice(1)); });
+  var sections = [];
+  spyLinks.forEach(function (a) {
+    var s = document.getElementById(a.getAttribute('href').slice(1));
+    if (s && sections.indexOf(s) === -1) sections.push(s);
+  });
+  sections.sort(function (a, b) { return a.compareDocumentPosition(b) & Node.DOCUMENT_POSITION_FOLLOWING ? -1 : 1; });
+
   function setActive(id) {
-    var cur = id || 'top';
-    var label = '';
-    tabs.forEach(function (t) {
-      var on = t.getAttribute('href') === '#' + cur;
-      t.classList.toggle('active', on);
-      if (on) {
-        t.setAttribute('aria-current', 'true');
-        if (cur !== 'top') { var f = t.querySelector('.t-full'); label = (f || t).textContent; }
-      } else t.removeAttribute('aria-current');
+    spyLinks.forEach(function (a) {
+      var on = !!id && a.getAttribute('href') === '#' + id;
+      a.classList.toggle('active', on);
+      if (on) a.setAttribute('aria-current', 'true'); else a.removeAttribute('aria-current');
     });
-    menuCurrent.textContent = label || 'Tap for portfolio!';
+    moveInd();
   }
   function updateSpy() {
+    topbar.classList.toggle('scrolled', window.pageYOffset > 8);
     if (spyLock) return;
     var probe = navH() + window.innerHeight * 0.25;
     var current = null;
-    sections.forEach(function (s) { if (s && s.getBoundingClientRect().top <= probe) current = s.id; });
-    if (window.innerHeight + window.pageYOffset >= document.documentElement.scrollHeight - 4) current = sections[sections.length - 1].id;
+    sections.forEach(function (s) { if (s.getBoundingClientRect().top <= probe) current = s.id; });
+    var lastSec = sections[sections.length - 1];
+    if (current && window.innerHeight + window.pageYOffset >= document.documentElement.scrollHeight - 4) current = lastSec.id;
     setActive(current);
   }
   var ticking = false;
@@ -1096,7 +1206,18 @@
     if (ticking) return; ticking = true;
     requestAnimationFrame(function () { updateSpy(); ticking = false; });
   }, { passive: true });
+  window.addEventListener('resize', function () {
+    setNavH();
+    if (window.innerWidth >= 1100 && topbar.classList.contains('open')) setMenu(false);
+    moveInd();
+  });
   updateSpy();
+  if (document.fonts && document.fonts.ready) document.fonts.ready.then(moveInd);
+
+  window.addEventListener('load', function () {
+    setNavH();
+    if (location.hash && document.getElementById(location.hash.slice(1))) goTo(location.hash.slice(1), true);
+  });
 
   /* ---------- PDF.JS (resume viewer + PDF thumbnails) ---------- */
   var pdfPromise = null;
@@ -1342,38 +1463,377 @@
   })();
 
   /* ---------- EMAIL: copy address to clipboard + open mail app ---------- */
-  (function () {
-    var EMAIL = 'crabbendams@gmail.com';
-    var toast = document.getElementById('toast');
-    var toastText = document.getElementById('toast-text');
-    var tt;
-    function showToast(msg) {
-      toastText.textContent = msg;
-      toast.classList.add('show');
-      clearTimeout(tt);
-      tt = setTimeout(function () { toast.classList.remove('show'); }, 2600);
+  var EMAIL = 'crabbendams@gmail.com';
+  var REDUCE_MOTION = !!(window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches);
+  var toast = document.getElementById('toast');
+  var toastText = document.getElementById('toast-text');
+  var toastTimer;
+  function showToast(msg) {
+    toastText.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function () { toast.classList.remove('show'); }, 2600);
+  }
+  function copyText(text) {
+    if (navigator.clipboard && window.isSecureContext) {
+      return navigator.clipboard.writeText(text).catch(function () { return legacyCopy(text); });
     }
-    function copyText(text) {
-      if (navigator.clipboard && window.isSecureContext) return navigator.clipboard.writeText(text);
-      return new Promise(function (resolve, reject) {
-        try {
-          var ta = document.createElement('textarea');
-          ta.value = text; ta.setAttribute('readonly', '');
-          ta.style.cssText = 'position:fixed;top:0;left:0;opacity:0';
-          document.body.appendChild(ta); ta.select(); ta.setSelectionRange(0, text.length);
-          var ok = document.execCommand('copy');
-          document.body.removeChild(ta);
-          ok ? resolve() : reject();
-        } catch (e) { reject(e); }
-      });
-    }
-    Array.prototype.forEach.call(document.querySelectorAll('a[href^="mailto:"]'), function (a) {
-      a.addEventListener('click', function () {
-        copyText(EMAIL)
-          .then(function () { showToast('Email copied to clipboard'); })
-          .catch(function () { showToast(EMAIL); });
-      });
+    return legacyCopy(text);
+  }
+  function legacyCopy(text) {
+    return new Promise(function (resolve, reject) {
+      try {
+        var ta = document.createElement('textarea');
+        ta.value = text; ta.setAttribute('readonly', '');
+        ta.style.cssText = 'position:fixed;top:0;left:0;opacity:0';
+        document.body.appendChild(ta); ta.select(); ta.setSelectionRange(0, text.length);
+        var ok = document.execCommand('copy');
+        document.body.removeChild(ta);
+        ok ? resolve() : reject();
+      } catch (e) { reject(e); }
     });
+  }
+  Array.prototype.forEach.call(document.querySelectorAll('a[href^="mailto:"]'), function (a) {
+    a.addEventListener('click', function () {
+      copyText(EMAIL)
+        .then(function () { showToast('Email copied to clipboard'); })
+        .catch(function () { showToast(EMAIL); });
+    });
+  });
+
+  /* ---------- CONTACT CARD: pop-up with a paper plane flying along a trail ---------- */
+  (function () {
+    var card = document.getElementById('contact-card');
+    if (!card || typeof card.showModal !== 'function') return;   /* old browsers: data-contact links scroll to the footer */
+    var path = document.getElementById('cc-path');
+    var plane = document.getElementById('cc-plane');
+    var copyBtn = document.getElementById('cc-copy');
+    var raf = 0, labelTimer, flyTimer;
+
+    function place(x, y, deg) { plane.setAttribute('transform', 'translate(' + x.toFixed(1) + ' ' + y.toFixed(1) + ') rotate(' + deg.toFixed(1) + ')'); }
+    function heading(a, b) { return Math.atan2(b.y - a.y, b.x - a.x) * 180 / Math.PI; }
+    function easeInOut(k) { return k < 0.5 ? 4 * k * k * k : 1 - Math.pow(-2 * k + 2, 3) / 2; }
+
+    function flyIn() {
+      cancelAnimationFrame(raf); clearTimeout(flyTimer);
+      var len = path.getTotalLength();
+      path.style.strokeDasharray = len;
+      plane.style.opacity = '1';
+      if (REDUCE_MOTION) {
+        path.style.strokeDashoffset = 0;
+        var end = path.getPointAtLength(len);
+        place(end.x, end.y, heading(path.getPointAtLength(len - 2), end));
+        return;
+      }
+      var t0 = 0;
+      function frame(t) {
+        if (!t0) t0 = t;
+        var k = Math.min(1, (t - t0) / 1100), L = easeInOut(k) * len;
+        var p = path.getPointAtLength(L), q = path.getPointAtLength(Math.min(len, L + 2));
+        place(p.x, p.y, L >= len - 2 ? heading(path.getPointAtLength(len - 2), p) : heading(p, q));
+        path.style.strokeDashoffset = len - L;
+        if (k < 1) raf = requestAnimationFrame(frame);
+      }
+      raf = requestAnimationFrame(frame);
+    }
+    function flyOff(done) {
+      cancelAnimationFrame(raf);
+      if (REDUCE_MOTION) { done(); return; }
+      var len = path.getTotalLength(), s = path.getPointAtLength(len), t0 = 0;
+      function frame(t) {
+        if (!t0) t0 = t;
+        var k = Math.min(1, (t - t0) / 650), e = k * k * k;
+        place(s.x + e * 260, s.y - e * 110, -22 * Math.min(1, k * 3));
+        path.style.strokeDashoffset = len * e;
+        if (k < 1) raf = requestAnimationFrame(frame); else { plane.style.opacity = '0'; done(); }
+      }
+      raf = requestAnimationFrame(frame);
+    }
+
+    openContact = function () {
+      if (card.open) return;
+      copyBtn.textContent = 'Copy email';
+      place(-40, 96, 0);
+      path.style.strokeDashoffset = path.getTotalLength();
+      card.showModal();
+      root.classList.add('modal-open');
+      flyIn();
+      track('contact-open');
+    };
+    card.addEventListener('close', function () { cancelAnimationFrame(raf); clearTimeout(flyTimer); root.classList.remove('modal-open'); });
+    card.addEventListener('click', function (e) { if (e.target === card) card.close(); });   /* click on the dimmed backdrop */
+    document.getElementById('cc-close').addEventListener('click', function () { card.close(); });
+    copyBtn.addEventListener('click', function () {
+      clearTimeout(labelTimer);
+      copyText(EMAIL).then(function () {
+        copyBtn.textContent = 'Copied';
+        track('contact-copy-email');
+        flyOff(function () { flyTimer = setTimeout(flyIn, 500); });
+      }).catch(function () {
+        /* copying was blocked: select the address so it can be copied by hand */
+        var sel = window.getSelection(), range = document.createRange();
+        range.selectNodeContents(card.querySelector('.cc-mail span'));
+        sel.removeAllRanges(); sel.addRange(range);
+        copyBtn.textContent = 'Address selected';
+      });
+      labelTimer = setTimeout(function () { copyBtn.textContent = 'Copy email'; }, 2600);
+    });
+  })();
+
+  /* ---------- KEY NUMBERS: count up once, like an instrument needle settling ---------- */
+  (function () {
+    if (REDUCE_MOTION || !('IntersectionObserver' in window)) return;
+    var items = [];
+    Array.prototype.forEach.call(document.querySelectorAll('.figures dd, .ov-fig b'), function (el) {
+      var full = el.textContent, m = full.match(/\d[\d,]*(?:\.\d+)?/);
+      if (!m) return;
+      var num = m[0].replace(/,/g, '');
+      var it = { el: el, full: full, pre: full.slice(0, m.index), suf: full.slice(m.index + m[0].length), val: parseFloat(num), dec: (num.split('.')[1] || '').length, comma: m[0].indexOf(',') !== -1 };
+      el.setAttribute('aria-label', full);
+      el.textContent = it.pre + fmt(it, 0) + it.suf;
+      items.push(it);
+    });
+    function fmt(it, v) {
+      var s = v.toFixed(it.dec);
+      return it.comma ? Number(s).toLocaleString('en-US', { minimumFractionDigits: it.dec, maximumFractionDigits: it.dec }) : s;
+    }
+    function easeOutBack(k) { var c1 = 1.1, c3 = c1 + 1; return 1 + c3 * Math.pow(k - 1, 3) + c1 * Math.pow(k - 1, 2); }
+    function run(it) {
+      var t0 = 0;
+      function frame(t) {
+        if (!t0) t0 = t;
+        var k = Math.min(1, (t - t0) / 1100);
+        if (k < 1) { it.el.textContent = it.pre + fmt(it, Math.max(0, it.val * easeOutBack(k))) + it.suf; requestAnimationFrame(frame); }
+        else it.el.textContent = it.full;
+      }
+      requestAnimationFrame(frame);
+    }
+    var io = new IntersectionObserver(function (entries) {
+      entries.forEach(function (e) {
+        if (!e.isIntersecting) return;
+        io.unobserve(e.target);
+        items.forEach(function (it) { if (it.el === e.target) run(it); });
+      });
+    }, { threshold: 0.6 });
+    items.forEach(function (it) { io.observe(it.el); });
+  })();
+
+  /* ---------- AIRFOIL FLOW (hero) ----------
+     Potential flow around a Joukowski airfoil (about 12% thick, 2% camber, close to a
+     NACA 2412), with the Kutta condition setting the circulation. Particles are carried
+     by the exact velocity field; the lift coefficient comes from the same circulation.
+     Past the stall angle the separated wake is suggested by slowing and scattering the
+     particles above the upper surface. */
+  (function () {
+    var stage = document.getElementById('flow-stage');
+    if (!stage) return;
+    var cv = document.getElementById('flow-canvas'), fcv = document.getElementById('flow-foil');
+    var ctx = cv.getContext('2d'), fctx = fcv.getContext('2d');
+    if (!ctx || !fctx) return;
+    var outA = document.getElementById('flow-a'), outCL = document.getElementById('flow-cl'), hint = document.getElementById('flow-hint');
+    var css = getComputedStyle(root);
+    var ACCENT = css.getPropertyValue('--accent').trim() || '#1F4E79';
+    var INK = css.getPropertyValue('--ink').trim() || '#1D232B';
+    var TOUCH = !!(window.matchMedia && matchMedia('(hover: none)').matches);
+    var HINT = TOUCH ? 'Drag across the flow to change the angle of attack.' : 'Move across the flow to change the angle of attack.';
+    var STALL_HINT = 'Past about 14° the flow separates from the upper surface and the wing stalls.';
+
+    var MUX = -0.09, MUY = 0.04, U = 1, SPEED = 1.5;
+    var R = Math.hypot(1 - MUX, MUY), BETA = Math.asin(MUY / R);
+    var A_MIN = -4, A_MAX = 18, STALL = 14, D2R = Math.PI / 180;
+
+    /* airfoil outline: Joukowski map z = zeta + 1/zeta of the offset circle */
+    var foil = [], XMIN = 1e9, XMAX = -1e9;
+    for (var i = 0; i <= 200; i++) {
+      var th = 2 * Math.PI * i / 200, zx = MUX + R * Math.cos(th), zy = MUY + R * Math.sin(th), d = zx * zx + zy * zy;
+      var fx = zx + zx / d, fy = zy - zy / d;
+      foil.push([fx, fy]); XMIN = Math.min(XMIN, fx); XMAX = Math.max(XMAX, fx);
+    }
+    var XC = (XMIN + XMAX) / 2, CHORD = XMAX - XMIN;
+
+    function liftCoef(aDeg) {
+      var a = Math.min(aDeg, STALL) * D2R;
+      var c = 8 * Math.PI * R * Math.sin(a + BETA) / CHORD;
+      if (aDeg > STALL) c -= 0.09 * (aDeg - STALL);
+      return c;
+    }
+
+    /* velocity at screen-frame point (x, y), in chord units with y up, airfoil pitched by a (rad) */
+    function vel(x, y, ca, sa) {
+      var ax = x * ca - y * sa + XC, ay = x * sa + y * ca;
+      var zr = ax * ax - ay * ay - 4, zi = 2 * ax * ay;
+      var m = Math.sqrt(Math.hypot(zr, zi)), ph = Math.atan2(zi, zr) / 2;
+      var sr = m * Math.cos(ph), si = m * Math.sin(ph);
+      var z1r = (ax + sr) / 2, z1i = (ay + si) / 2, z2r = (ax - sr) / 2, z2i = (ay - si) / 2;
+      var d1 = Math.hypot(z1r - MUX, z1i - MUY), d2 = Math.hypot(z2r - MUX, z2i - MUY);
+      var qr = d1 >= d2 ? z1r : z2r, qi = d1 >= d2 ? z1i : z2i;
+      if (Math.max(d1, d2) < R * 1.002) return null;
+      var dr = qr - MUX, di = qi - MUY, nd = dr * dr + di * di;
+      var d2r = dr * dr - di * di, d2i = 2 * dr * di, n2 = d2r * d2r + d2i * d2i;
+      var ir = d2r / n2, ii = -d2i / n2;
+      var er = R * R * ca, ei = R * R * sa;
+      var t1r = er * ir - ei * ii, t1i = er * ii + ei * ir;
+      var g = 2 * U * R * Math.sin(Math.atan2(sa, ca) + BETA);
+      var t2r = g * di / nd, t2i = g * dr / nd;
+      var Wr = U * (ca - t1r) + t2r, Wi = U * (-sa - t1i) + t2i;
+      var q2r = qr * qr - qi * qi, q2i = 2 * qr * qi, qn = q2r * q2r + q2i * q2i;
+      var pr = 1 - q2r / qn, pi = q2i / qn, pn = pr * pr + pi * pi;
+      if (pn < 1e-6) return null;
+      var u = (Wr * pr + Wi * pi) / pn, v = -(Wi * pr - Wr * pi) / pn;
+      return [u * ca + v * sa, -u * sa + v * ca];
+    }
+
+    var W = 0, H = 0, dpr = 1, scale = 1, cx = 0, cy = 0, HX = 1, HY = 1;
+    var N = 0, px = [], py = [], age = [];
+    var alpha = REDUCE_MOTION ? 5 : 0, target = alpha, shownA = null;
+
+    /* particles are released along evenly spaced lanes, like smoke rakes in a wind tunnel,
+       so their trails trace streamlines */
+    var LANES = 26;
+    function spawn(i, edge) {
+      var lane = i % LANES;
+      px[i] = edge ? -HX - Math.random() * 0.4 : (Math.random() * 2 - 1) * HX;
+      py[i] = -HY * 1.05 + (lane + 0.5) * (2.1 * HY / LANES) + (Math.random() - 0.5) * 0.012;
+      age[i] = 0;
+    }
+    function resize() {
+      W = stage.clientWidth; H = stage.clientHeight;
+      if (!W || !H) return;
+      dpr = Math.min(window.devicePixelRatio || 1, 2);
+      [cv, fcv].forEach(function (c) { c.width = Math.round(W * dpr); c.height = Math.round(H * dpr); });
+      ctx.setTransform(dpr, 0, 0, dpr, 0, 0); fctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+      scale = Math.min(W * (W < 560 ? 0.64 : 0.5), H * 1.6) / CHORD;
+      cx = W * 0.5; cy = H * 0.5;
+      HX = cx / scale; HY = cy / scale;
+      N = Math.round(Math.max(140, Math.min(520, W * H / 900)));
+      px = []; py = []; age = [];
+      for (var i = 0; i < N; i++) spawn(i, false);
+      drawFoil();
+      if (REDUCE_MOTION) drawStatic();
+    }
+    function drawFoil() {
+      var a = alpha * D2R, ca = Math.cos(a), sa = Math.sin(a);
+      fctx.clearRect(0, 0, W, H);
+      fctx.beginPath();
+      foil.forEach(function (p, k) {
+        var x = (p[0] - XC) * ca + p[1] * sa, y = -(p[0] - XC) * sa + p[1] * ca;
+        var X = cx + x * scale, Y = cy - y * scale;
+        if (k) fctx.lineTo(X, Y); else fctx.moveTo(X, Y);
+      });
+      fctx.closePath();
+      fctx.fillStyle = INK; fctx.fill();
+    }
+    function readout() {
+      var shown = Math.round(alpha * 10) / 10;
+      if (shown === shownA) return;
+      shownA = shown;
+      var neg = function (s) { return s.replace('-', '−'); };
+      outA.textContent = neg(shown.toFixed(1)) + '°';
+      outCL.textContent = neg(liftCoef(alpha).toFixed(2));
+      stage.setAttribute('aria-valuenow', shown.toFixed(1));
+      stage.setAttribute('aria-valuetext', shown.toFixed(1) + ' degrees, lift coefficient ' + liftCoef(alpha).toFixed(2) + (alpha > STALL ? ', stalled' : ''));
+      hint.textContent = alpha > STALL ? STALL_HINT : HINT;
+    }
+    function drawStatic() {
+      var a = alpha * D2R, ca = Math.cos(a), sa = Math.sin(a), lines = 18;
+      ctx.clearRect(0, 0, W, H);
+      ctx.beginPath();
+      for (var k = 0; k < lines; k++) {
+        var x = -HX - 0.2, y = -HY + (k + 0.5) * (2 * HY / lines);
+        ctx.moveTo(cx + x * scale, cy - y * scale);
+        for (var s = 0; s < 1400 && x < HX + 0.2; s++) {
+          var v = vel(x, y, ca, sa);
+          if (!v) break;
+          x += v[0] * 0.02; y += v[1] * 0.02;
+          ctx.lineTo(cx + x * scale, cy - y * scale);
+        }
+      }
+      ctx.strokeStyle = ACCENT; ctx.globalAlpha = 0.6; ctx.lineWidth = 1.2; ctx.stroke(); ctx.globalAlpha = 1;
+    }
+    function step(dt) {
+      var a = alpha * D2R, ca = Math.cos(a), sa = Math.sin(a);
+      var stallK = alpha > STALL ? Math.min(1, (alpha - STALL) / 4) : 0;
+      ctx.beginPath();
+      for (var i = 0; i < N; i++) {
+        var x = px[i], y = py[i];
+        var v1 = vel(x, y, ca, sa);
+        if (!v1) { spawn(i, true); continue; }
+        var v2 = vel(x + v1[0] * dt / 2, y + v1[1] * dt / 2, ca, sa);
+        if (!v2) { spawn(i, true); continue; }
+        var nx = x + v2[0] * dt, ny = y + v2[1] * dt;
+        if (stallK) {
+          var bx = nx * ca - ny * sa + XC, by = nx * sa + ny * ca;
+          if (bx > XC - 0.6 && bx < XMAX + 3.2 && by > -0.05 && by < 1.4) {
+            nx -= v2[0] * dt * 0.55 * stallK;
+            ny += (Math.random() - 0.5) * 0.14 * stallK;
+          }
+        }
+        ctx.moveTo(cx + x * scale, cy - y * scale);
+        ctx.lineTo(cx + nx * scale, cy - ny * scale);
+        px[i] = nx; py[i] = ny; age[i] += dt;
+        if (nx > HX + 0.3 || Math.abs(ny) > HY + 0.6 || age[i] > 40) spawn(i, true);
+      }
+      ctx.strokeStyle = ACCENT; ctx.globalAlpha = 0.85; ctx.lineWidth = 1.3; ctx.lineCap = 'round';
+      ctx.stroke(); ctx.globalAlpha = 1;
+    }
+
+    var visible = false, running = false, last = 0, seen = false;
+    function frame(t) {
+      if (!visible || document.hidden) { running = false; return; }
+      var dt = last ? Math.min(0.05, (t - last) / 1000) : 0.016;
+      last = t;
+      var before = alpha;
+      alpha += (target - alpha) * Math.min(1, dt * 4);
+      if (Math.abs(target - alpha) < 0.005) alpha = target;
+      if (alpha !== before) drawFoil();
+      readout();
+      ctx.globalCompositeOperation = 'destination-out';
+      ctx.fillStyle = 'rgba(0,0,0,' + (1 - Math.pow(0.94, dt * 60)).toFixed(3) + ')';
+      ctx.fillRect(0, 0, W, H);
+      ctx.globalCompositeOperation = 'source-over';
+      step(dt * SPEED);
+      requestAnimationFrame(frame);
+    }
+    function start() {
+      if (running || REDUCE_MOTION || !visible) return;
+      running = true; last = 0;
+      requestAnimationFrame(frame);
+    }
+    function setTarget(v) {
+      target = Math.max(A_MIN, Math.min(A_MAX, v));
+      if (REDUCE_MOTION) { alpha = target; drawFoil(); readout(); drawStatic(); }
+    }
+
+    var dragging = false;
+    function fromPointer(e) {
+      var r = stage.getBoundingClientRect();
+      setTarget(A_MIN + Math.max(0, Math.min(1, (e.clientX - r.left) / r.width)) * (A_MAX - A_MIN));
+    }
+    stage.addEventListener('pointermove', function (e) { if (e.pointerType === 'mouse' || dragging) fromPointer(e); });
+    stage.addEventListener('pointerdown', function (e) { dragging = true; fromPointer(e); });
+    ['pointerup', 'pointercancel', 'pointerleave'].forEach(function (ev) { stage.addEventListener(ev, function () { dragging = false; }); });
+    stage.addEventListener('keydown', function (e) {
+      var k = e.key, now = Math.round(target);
+      if (k === 'ArrowRight' || k === 'ArrowUp') setTarget(now + 1);
+      else if (k === 'ArrowLeft' || k === 'ArrowDown') setTarget(now - 1);
+      else if (k === 'Home') setTarget(A_MIN);
+      else if (k === 'End') setTarget(A_MAX);
+      else return;
+      e.preventDefault();
+    });
+
+    resize();
+    readout();
+    if (window.ResizeObserver) new ResizeObserver(resize).observe(stage);
+    else window.addEventListener('resize', resize);
+    if ('IntersectionObserver' in window) {
+      new IntersectionObserver(function (entries) {
+        visible = entries[0].isIntersecting;
+        if (visible && !seen) { seen = true; if (!REDUCE_MOTION) target = 5; }   /* one gentle pitch-up on first view */
+        start();
+      }).observe(stage);
+    } else { visible = true; target = 5; start(); }
+    document.addEventListener('visibilitychange', start);
   })();
 
   /* ---------- ANALYTICS EVENTS (GoatCounter) ---------- */
@@ -1596,7 +2056,7 @@
   document.addEventListener('keydown', function (e) {
     if (e.key === 'Escape') {
       if (layers.length) { e.preventDefault(); closeTopSafe(); }
-      else if (topbar.classList.contains('open')) setMenu(false);
+      else if (topbar.classList.contains('open')) { setMenu(false); menuBtn.focus(); }
       return;
     }
     var top = layers[layers.length - 1];
