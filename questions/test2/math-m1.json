@@ -1,0 +1,651 @@
+{
+ "section": "math",
+ "module": "m1",
+ "time_minutes": 35,
+ "questions": [
+  {
+   "id": "t2-math-m1-01",
+   "number": 1,
+   "domain": "Algebra",
+   "skill": "Linear equations in one variable",
+   "difficulty": "easy",
+   "type": "mcq",
+   "passage": null,
+   "table": null,
+   "stem": "If 4x − 6 = 18, what is the value of x?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "3"
+    },
+    {
+     "id": "B",
+     "text": "4.5"
+    },
+    {
+     "id": "C",
+     "text": "6"
+    },
+    {
+     "id": "D",
+     "text": "24"
+    }
+   ],
+   "answer": "C",
+   "explanation": "Add 6 to both sides: 4x = 24. Divide by 4: x = 6.",
+   "review_note": null
+  },
+  {
+   "id": "t2-math-m1-02",
+   "number": 2,
+   "domain": "Problem-Solving and Data Analysis",
+   "skill": "Ratios, rates, proportional relationships, and units",
+   "difficulty": "easy",
+   "type": "mcq",
+   "passage": null,
+   "table": null,
+   "stem": "A recipe uses 2 cups of sugar for every 5 cups of flour. At this rate, how many cups of sugar are needed for 20 cups of flour?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "4"
+    },
+    {
+     "id": "B",
+     "text": "5"
+    },
+    {
+     "id": "C",
+     "text": "8"
+    },
+    {
+     "id": "D",
+     "text": "50"
+    }
+   ],
+   "answer": "C",
+   "explanation": "20 cups of flour is 4 times 5 cups, so the sugar is 4 times 2 cups: 8 cups.",
+   "review_note": null
+  },
+  {
+   "id": "t2-math-m1-03",
+   "number": 3,
+   "domain": "Problem-Solving and Data Analysis",
+   "skill": "Percentages",
+   "difficulty": "easy",
+   "type": "spr",
+   "passage": null,
+   "table": null,
+   "stem": "What is 15% of 80?",
+   "choices": null,
+   "answer": [
+    "12"
+   ],
+   "explanation": "15% of 80 is 0.15 × 80 = 12.",
+   "review_note": null
+  },
+  {
+   "id": "t2-math-m1-04",
+   "number": 4,
+   "domain": "Geometry and Trigonometry",
+   "skill": "Lines, angles, and triangles",
+   "difficulty": "easy",
+   "type": "mcq",
+   "passage": null,
+   "table": null,
+   "stem": "Two lines intersect at a point. One of the four angles formed measures 125°. What is the measure of an angle adjacent to it?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "55°"
+    },
+    {
+     "id": "B",
+     "text": "125°"
+    },
+    {
+     "id": "C",
+     "text": "145°"
+    },
+    {
+     "id": "D",
+     "text": "235°"
+    }
+   ],
+   "answer": "A",
+   "explanation": "Adjacent angles formed by two intersecting lines lie along a straight line, so they add to 180°: 180° − 125° = 55°. (The angle opposite the 125° angle also measures 125°, but it is not adjacent.)",
+   "review_note": null
+  },
+  {
+   "id": "t2-math-m1-05",
+   "number": 5,
+   "domain": "Algebra",
+   "skill": "Linear functions",
+   "difficulty": "easy",
+   "type": "mcq",
+   "passage": null,
+   "table": null,
+   "stem": "The function f is defined by f(x) = 3x + 2. What is the value of f(−4)?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "−14"
+    },
+    {
+     "id": "B",
+     "text": "−10"
+    },
+    {
+     "id": "C",
+     "text": "−2"
+    },
+    {
+     "id": "D",
+     "text": "14"
+    }
+   ],
+   "answer": "B",
+   "explanation": "f(−4) = 3(−4) + 2 = −12 + 2 = −10.",
+   "review_note": null
+  },
+  {
+   "id": "t2-math-m1-06",
+   "number": 6,
+   "domain": "Advanced Math",
+   "skill": "Equivalent expressions",
+   "difficulty": "easy",
+   "type": "mcq",
+   "passage": null,
+   "table": null,
+   "stem": "Which expression is equivalent to 5x² + 3x − 2x² + 4x?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "3x² + 7x"
+    },
+    {
+     "id": "B",
+     "text": "7x² + 7x"
+    },
+    {
+     "id": "C",
+     "text": "3x² − x"
+    },
+    {
+     "id": "D",
+     "text": "10x³"
+    }
+   ],
+   "answer": "A",
+   "explanation": "Combine like terms: 5x² − 2x² = 3x² and 3x + 4x = 7x. The result is 3x² + 7x. Terms with x² and x cannot be combined with each other.",
+   "review_note": null
+  },
+  {
+   "id": "t2-math-m1-07",
+   "number": 7,
+   "domain": "Algebra",
+   "skill": "Linear equations in two variables",
+   "difficulty": "medium",
+   "type": "mcq",
+   "passage": null,
+   "table": null,
+   "stem": "A line in the xy-plane has a slope of −2 and passes through the point (3, 1). Which equation represents this line?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "y = −2x − 5"
+    },
+    {
+     "id": "B",
+     "text": "y = −2x + 7"
+    },
+    {
+     "id": "C",
+     "text": "y = 2x − 5"
+    },
+    {
+     "id": "D",
+     "text": "y = −2x + 1"
+    }
+   ],
+   "answer": "B",
+   "explanation": "Use y = mx + b with m = −2: 1 = −2(3) + b, so 1 = −6 + b and b = 7. The equation is y = −2x + 7.",
+   "review_note": null
+  },
+  {
+   "id": "t2-math-m1-08",
+   "number": 8,
+   "domain": "Algebra",
+   "skill": "Systems of two linear equations in two variables",
+   "difficulty": "medium",
+   "type": "spr",
+   "passage": null,
+   "table": null,
+   "stem": "x + 2y = 10\n3x − 2y = 6\nIf (x, y) is the solution to the system of equations above, what is the value of x + y?",
+   "choices": null,
+   "answer": [
+    "7"
+   ],
+   "explanation": "Add the equations to eliminate y: 4x = 16, so x = 4. Substitute: 4 + 2y = 10, so y = 3. Then x + y = 7.",
+   "review_note": null
+  },
+  {
+   "id": "t2-math-m1-09",
+   "number": 9,
+   "domain": "Advanced Math",
+   "skill": "Nonlinear functions",
+   "difficulty": "medium",
+   "type": "mcq",
+   "passage": null,
+   "table": null,
+   "stem": "The function f is defined by f(x) = (x − 2)² + 5. What is the minimum value of f(x)?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "−2"
+    },
+    {
+     "id": "B",
+     "text": "2"
+    },
+    {
+     "id": "C",
+     "text": "5"
+    },
+    {
+     "id": "D",
+     "text": "7"
+    }
+   ],
+   "answer": "C",
+   "explanation": "A square is never negative, so (x − 2)² is smallest (0) when x = 2. Then f(2) = 0 + 5 = 5. The minimum value is 5 (it occurs at x = 2).",
+   "review_note": null
+  },
+  {
+   "id": "t2-math-m1-10",
+   "number": 10,
+   "domain": "Problem-Solving and Data Analysis",
+   "skill": "One-variable data: distributions and measures of center and spread",
+   "difficulty": "medium",
+   "type": "mcq",
+   "passage": null,
+   "table": null,
+   "stem": "A data set consists of the values 4, 6, 6, 8, and 11. A new value, 25, is added to the data set. Which statement about the mean and median of the data set is true?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "The mean increases, and the median stays the same."
+    },
+    {
+     "id": "B",
+     "text": "The mean increases, and the median decreases."
+    },
+    {
+     "id": "C",
+     "text": "Both the mean and the median increase, and the mean increases by more."
+    },
+    {
+     "id": "D",
+     "text": "Both the mean and the median increase by the same amount."
+    }
+   ],
+   "answer": "C",
+   "explanation": "Before: mean = 35 ÷ 5 = 7, median = 6. After adding 25: the values are 4, 6, 6, 8, 11, 25, so the mean = 60 ÷ 6 = 10 and the median = (6 + 8) ÷ 2 = 7. The mean rises by 3 and the median by 1. A large outlier pulls the mean much more than the median.",
+   "review_note": null
+  },
+  {
+   "id": "t2-math-m1-11",
+   "number": 11,
+   "domain": "Geometry and Trigonometry",
+   "skill": "Area and volume",
+   "difficulty": "medium",
+   "type": "spr",
+   "passage": null,
+   "table": null,
+   "stem": "A rectangular fish tank is 50 centimeters long, 30 centimeters wide, and 40 centimeters tall. It is filled with water to a depth of 30 centimeters. How many liters of water are in the tank? (1 liter = 1,000 cubic centimeters)",
+   "choices": null,
+   "answer": [
+    "45"
+   ],
+   "explanation": "The water forms a box 50 cm by 30 cm by 30 cm (use the water depth, not the tank height): 50 × 30 × 30 = 45,000 cubic centimeters. Divide by 1,000 to get 45 liters.",
+   "review_note": null
+  },
+  {
+   "id": "t2-math-m1-12",
+   "number": 12,
+   "domain": "Algebra",
+   "skill": "Linear inequalities in one or two variables",
+   "difficulty": "medium",
+   "type": "mcq",
+   "passage": null,
+   "table": null,
+   "stem": "Maria has $60 on a cafeteria card and spends $4.50 on lunch each school day. Which inequality represents the number of days, d, that Maria can buy lunch and still have at least $15 left on the card?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "60 − 4.5d ≤ 15"
+    },
+    {
+     "id": "B",
+     "text": "60 − 4.5d ≥ 15"
+    },
+    {
+     "id": "C",
+     "text": "4.5d − 60 ≥ 15"
+    },
+    {
+     "id": "D",
+     "text": "60 + 4.5d ≥ 15"
+    }
+   ],
+   "answer": "B",
+   "explanation": "After d lunches, the card has 60 − 4.5d dollars. “At least $15” means this amount is greater than or equal to 15.",
+   "review_note": null
+  },
+  {
+   "id": "t2-math-m1-13",
+   "number": 13,
+   "domain": "Advanced Math",
+   "skill": "Nonlinear equations in one variable and systems of equations in two variables",
+   "difficulty": "medium",
+   "type": "mcq",
+   "passage": null,
+   "table": null,
+   "stem": "What are the solutions to the equation x² − 2x − 15 = 0?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "x = 3 and x = −5"
+    },
+    {
+     "id": "B",
+     "text": "x = −3 and x = −5"
+    },
+    {
+     "id": "C",
+     "text": "x = 3 and x = 5"
+    },
+    {
+     "id": "D",
+     "text": "x = −3 and x = 5"
+    }
+   ],
+   "answer": "D",
+   "explanation": "Factor: find two numbers that multiply to −15 and add to −2. They are −5 and 3, so (x − 5)(x + 3) = 0, giving x = 5 or x = −3. Check: 25 − 10 − 15 = 0 and 9 + 6 − 15 = 0.",
+   "review_note": null
+  },
+  {
+   "id": "t2-math-m1-14",
+   "number": 14,
+   "domain": "Algebra",
+   "skill": "Linear functions",
+   "difficulty": "medium",
+   "type": "mcq",
+   "passage": null,
+   "table": null,
+   "stem": "The monthly cost C, in dollars, of a phone plan is given by C(m) = 0.10m + 25, where m is the number of minutes of international calls made that month. What is the best interpretation of 25 in this context?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "The cost of each minute of international calls"
+    },
+    {
+     "id": "B",
+     "text": "The cost of the plan for a month with no international calls"
+    },
+    {
+     "id": "C",
+     "text": "The number of minutes of international calls included each month"
+    },
+    {
+     "id": "D",
+     "text": "The total cost of the plan after 10 minutes of international calls"
+    }
+   ],
+   "answer": "B",
+   "explanation": "When m = 0, C(0) = 25. So 25 is the monthly cost before any international minutes are added. The cost per minute is 0.10, and 25 is not a number of minutes.",
+   "review_note": null
+  },
+  {
+   "id": "t2-math-m1-15",
+   "number": 15,
+   "domain": "Problem-Solving and Data Analysis",
+   "skill": "Probability and conditional probability",
+   "difficulty": "medium",
+   "type": "spr",
+   "passage": null,
+   "table": {
+    "title": "Survey Results",
+    "headers": [
+     "Grade",
+     "Plays on a team",
+     "Does not play",
+     "Total"
+    ],
+    "rows": [
+     [
+      "Ninth",
+      "42",
+      "38",
+      "80"
+     ],
+     [
+      "Tenth",
+      "50",
+      "30",
+      "80"
+     ],
+     [
+      "Total",
+      "92",
+      "68",
+      "160"
+     ]
+    ]
+   },
+   "stem": "A survey asked 160 students whether they play on a school sports team. The results are shown in the table. If one of the tenth-grade students surveyed is chosen at random, what is the probability that the student plays on a school sports team?",
+   "choices": null,
+   "answer": [
+    "5/8",
+    ".625",
+    "0.625"
+   ],
+   "explanation": "Only tenth graders count. There are 50 + 30 = 80 tenth graders, and 50 of them play on a team. The probability is 50/80 = 5/8 = 0.625.",
+   "review_note": null
+  },
+  {
+   "id": "t2-math-m1-16",
+   "number": 16,
+   "domain": "Advanced Math",
+   "skill": "Equivalent expressions",
+   "difficulty": "medium",
+   "type": "mcq",
+   "passage": null,
+   "table": null,
+   "stem": "Which expression is equivalent to (x³y²)(x²y)²?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "x⁶y⁴"
+    },
+    {
+     "id": "B",
+     "text": "x⁷y³"
+    },
+    {
+     "id": "C",
+     "text": "x¹²y⁴"
+    },
+    {
+     "id": "D",
+     "text": "x⁷y⁴"
+    }
+   ],
+   "answer": "D",
+   "explanation": "First square x²y: (x²y)² = x⁴y². Then multiply by x³y² and add exponents of like bases: x³⁺⁴ y²⁺² = x⁷y⁴.",
+   "review_note": null
+  },
+  {
+   "id": "t2-math-m1-17",
+   "number": 17,
+   "domain": "Geometry and Trigonometry",
+   "skill": "Right triangles and trigonometry",
+   "difficulty": "medium",
+   "type": "mcq",
+   "passage": null,
+   "table": null,
+   "stem": "In right triangle PQR, angle R is the right angle, PR = 8, and PQ = 17. What is the value of sin Q?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "8/17"
+    },
+    {
+     "id": "B",
+     "text": "8/15"
+    },
+    {
+     "id": "C",
+     "text": "15/17"
+    },
+    {
+     "id": "D",
+     "text": "17/8"
+    }
+   ],
+   "answer": "A",
+   "explanation": "PQ is the hypotenuse because it is opposite the right angle. The side opposite angle Q is PR = 8. So sin Q = opposite ÷ hypotenuse = 8/17. (The third side is QR = 15, since 8² + 15² = 17², but it is not needed.)",
+   "review_note": null
+  },
+  {
+   "id": "t2-math-m1-18",
+   "number": 18,
+   "domain": "Algebra",
+   "skill": "Systems of two linear equations in two variables",
+   "difficulty": "hard",
+   "type": "mcq",
+   "passage": null,
+   "table": null,
+   "stem": "4x − 6y = 10\ny = (2/3)x + c\nIn the system of equations above, c is a constant. For what value of c does the system have infinitely many solutions?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "−5/3"
+    },
+    {
+     "id": "B",
+     "text": "−3/5"
+    },
+    {
+     "id": "C",
+     "text": "5/3"
+    },
+    {
+     "id": "D",
+     "text": "10/3"
+    }
+   ],
+   "answer": "A",
+   "explanation": "Infinitely many solutions means both equations describe the same line. Solve the first for y: −6y = −4x + 10, so y = (2/3)x − 10/6 = (2/3)x − 5/3. The slopes already match, so c must equal −5/3.",
+   "review_note": null
+  },
+  {
+   "id": "t2-math-m1-19",
+   "number": 19,
+   "domain": "Advanced Math",
+   "skill": "Nonlinear functions",
+   "difficulty": "hard",
+   "type": "mcq",
+   "passage": null,
+   "table": null,
+   "stem": "The value V, in dollars, of a car t years after it was purchased is modeled by V(t) = 24,000(0.85)ᵗ. Which statement is the best interpretation of 0.85 in this context?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "The value of the car decreases by 85% each year."
+    },
+    {
+     "id": "B",
+     "text": "The value of the car decreases by $0.85 each year."
+    },
+    {
+     "id": "C",
+     "text": "The car will be worth 85% of its purchase price after 15 years."
+    },
+    {
+     "id": "D",
+     "text": "The value of the car decreases by 15% each year."
+    }
+   ],
+   "answer": "D",
+   "explanation": "Each year the value is multiplied by 0.85, so it keeps 85% of its value and loses 15%. It does not lose 85%, the decrease is a percent rather than a fixed dollar amount, and after one year (not 15) it is worth 85% of the purchase price.",
+   "review_note": null
+  },
+  {
+   "id": "t2-math-m1-20",
+   "number": 20,
+   "domain": "Geometry and Trigonometry",
+   "skill": "Circles",
+   "difficulty": "hard",
+   "type": "spr",
+   "passage": null,
+   "table": null,
+   "stem": "Points A and B lie on a circle with center O and radius 6. The length of arc AB (the shorter arc) is 4π. What is the measure, in degrees, of angle AOB?",
+   "choices": null,
+   "answer": [
+    "120"
+   ],
+   "explanation": "The circumference is 2π(6) = 12π. The arc is 4π ÷ 12π = 1/3 of the circle, so the central angle is 1/3 of 360°, which is 120°.",
+   "review_note": null
+  },
+  {
+   "id": "t2-math-m1-21",
+   "number": 21,
+   "domain": "Advanced Math",
+   "skill": "Nonlinear equations in one variable and systems of equations in two variables",
+   "difficulty": "hard",
+   "type": "mcq",
+   "passage": null,
+   "table": null,
+   "stem": "y = x² + 3\ny = 2x + k\nIn the system of equations above, k is a constant. For what value of k does the system have exactly one real solution?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "−2"
+    },
+    {
+     "id": "B",
+     "text": "0"
+    },
+    {
+     "id": "C",
+     "text": "1"
+    },
+    {
+     "id": "D",
+     "text": "2"
+    }
+   ],
+   "answer": "D",
+   "explanation": "Set the expressions equal: x² + 3 = 2x + k, or x² − 2x + (3 − k) = 0. Exactly one solution means the discriminant is 0: (−2)² − 4(1)(3 − k) = 0, so 4 − 12 + 4k = 0 and k = 2. (The line y = 2x + 2 touches the parabola only at (1, 4).)",
+   "review_note": null
+  },
+  {
+   "id": "t2-math-m1-22",
+   "number": 22,
+   "domain": "Advanced Math",
+   "skill": "Nonlinear functions",
+   "difficulty": "hard",
+   "type": "spr",
+   "passage": null,
+   "table": null,
+   "stem": "The function f is defined by f(x) = ax² + 12x + c, where a and c are constants. The vertex of the graph of y = f(x) in the xy-plane is (−2, 7). What is the value of a + c?",
+   "choices": null,
+   "answer": [
+    "22"
+   ],
+   "explanation": "The x-coordinate of the vertex is −b/(2a) = −12/(2a) = −2, so 2a = 6 and a = 3. Then f(−2) = 3(4) + 12(−2) + c = 12 − 24 + c = 7, so c = 19. a + c = 3 + 19 = 22.",
+   "review_note": null
+  }
+ ]
+}

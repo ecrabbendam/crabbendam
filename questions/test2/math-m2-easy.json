@@ -1,0 +1,621 @@
+{
+ "section": "math",
+ "module": "m2-easy",
+ "time_minutes": 35,
+ "questions": [
+  {
+   "id": "t2-math-m2-easy-01",
+   "number": 1,
+   "domain": "Algebra",
+   "skill": "Linear equations in one variable",
+   "difficulty": "easy",
+   "type": "mcq",
+   "passage": null,
+   "table": null,
+   "stem": "If 7 + 2x = 19, what is the value of x?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "6"
+    },
+    {
+     "id": "B",
+     "text": "12"
+    },
+    {
+     "id": "C",
+     "text": "13"
+    },
+    {
+     "id": "D",
+     "text": "24"
+    }
+   ],
+   "answer": "A",
+   "explanation": "Subtract 7 from both sides: 2x = 12. Divide by 2: x = 6.",
+   "review_note": null
+  },
+  {
+   "id": "t2-math-m2-easy-02",
+   "number": 2,
+   "domain": "Problem-Solving and Data Analysis",
+   "skill": "Percentages",
+   "difficulty": "easy",
+   "type": "mcq",
+   "passage": null,
+   "table": null,
+   "stem": "A school has 600 students. If 45% of the students walk to school, how many students walk to school?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "45"
+    },
+    {
+     "id": "B",
+     "text": "135"
+    },
+    {
+     "id": "C",
+     "text": "270"
+    },
+    {
+     "id": "D",
+     "text": "330"
+    }
+   ],
+   "answer": "C",
+   "explanation": "45% of 600 is 0.45 × 600 = 270. (330 is the number who do not walk.)",
+   "review_note": null
+  },
+  {
+   "id": "t2-math-m2-easy-03",
+   "number": 3,
+   "domain": "Problem-Solving and Data Analysis",
+   "skill": "Ratios, rates, proportional relationships, and units",
+   "difficulty": "easy",
+   "type": "spr",
+   "passage": null,
+   "table": null,
+   "stem": "A printer prints 12 pages per minute. At this rate, how many minutes will it take to print 180 pages?",
+   "choices": null,
+   "answer": [
+    "15"
+   ],
+   "explanation": "Divide the pages by the rate: 180 ÷ 12 = 15 minutes.",
+   "review_note": null
+  },
+  {
+   "id": "t2-math-m2-easy-04",
+   "number": 4,
+   "domain": "Geometry and Trigonometry",
+   "skill": "Lines, angles, and triangles",
+   "difficulty": "easy",
+   "type": "mcq",
+   "passage": null,
+   "table": null,
+   "stem": "In an isosceles triangle, the two base angles each measure 40°. What is the measure of the third angle?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "40°"
+    },
+    {
+     "id": "B",
+     "text": "50°"
+    },
+    {
+     "id": "C",
+     "text": "80°"
+    },
+    {
+     "id": "D",
+     "text": "100°"
+    }
+   ],
+   "answer": "D",
+   "explanation": "The angles of a triangle add to 180°. The two base angles total 80°, so the third angle is 180° − 80° = 100°.",
+   "review_note": null
+  },
+  {
+   "id": "t2-math-m2-easy-05",
+   "number": 5,
+   "domain": "Advanced Math",
+   "skill": "Equivalent expressions",
+   "difficulty": "easy",
+   "type": "mcq",
+   "passage": null,
+   "table": null,
+   "stem": "Which expression is equivalent to 4(2x − 3) + 5?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "8x + 2"
+    },
+    {
+     "id": "B",
+     "text": "6x + 2"
+    },
+    {
+     "id": "C",
+     "text": "8x − 12"
+    },
+    {
+     "id": "D",
+     "text": "8x − 7"
+    }
+   ],
+   "answer": "D",
+   "explanation": "Distribute: 4(2x − 3) = 8x − 12. Then add 5: 8x − 12 + 5 = 8x − 7.",
+   "review_note": null
+  },
+  {
+   "id": "t2-math-m2-easy-06",
+   "number": 6,
+   "domain": "Algebra",
+   "skill": "Linear functions",
+   "difficulty": "easy",
+   "type": "mcq",
+   "passage": null,
+   "table": null,
+   "stem": "The function f is defined by f(x) = 10 − 3x. What is the value of f(2)?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "4"
+    },
+    {
+     "id": "B",
+     "text": "7"
+    },
+    {
+     "id": "C",
+     "text": "13"
+    },
+    {
+     "id": "D",
+     "text": "16"
+    }
+   ],
+   "answer": "A",
+   "explanation": "f(2) = 10 − 3(2) = 10 − 6 = 4.",
+   "review_note": null
+  },
+  {
+   "id": "t2-math-m2-easy-07",
+   "number": 7,
+   "domain": "Algebra",
+   "skill": "Linear equations in two variables",
+   "difficulty": "easy",
+   "type": "mcq",
+   "passage": null,
+   "table": null,
+   "stem": "In the xy-plane, at which point does the graph of y = 5x − 8 cross the y-axis?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "(0, 5)"
+    },
+    {
+     "id": "B",
+     "text": "(−8, 0)"
+    },
+    {
+     "id": "C",
+     "text": "(5, −8)"
+    },
+    {
+     "id": "D",
+     "text": "(0, −8)"
+    }
+   ],
+   "answer": "D",
+   "explanation": "A graph crosses the y-axis where x = 0. Then y = 5(0) − 8 = −8, so the point is (0, −8).",
+   "review_note": null
+  },
+  {
+   "id": "t2-math-m2-easy-08",
+   "number": 8,
+   "domain": "Problem-Solving and Data Analysis",
+   "skill": "One-variable data: distributions and measures of center and spread",
+   "difficulty": "easy",
+   "type": "spr",
+   "passage": null,
+   "table": null,
+   "stem": "A soccer team scored the following numbers of goals in six games: 2, 0, 3, 1, 3, 3. What is the mean number of goals per game?",
+   "choices": null,
+   "answer": [
+    "2"
+   ],
+   "explanation": "Add the goals: 2 + 0 + 3 + 1 + 3 + 3 = 12. Divide by the 6 games: 12 ÷ 6 = 2.",
+   "review_note": null
+  },
+  {
+   "id": "t2-math-m2-easy-09",
+   "number": 9,
+   "domain": "Advanced Math",
+   "skill": "Nonlinear functions",
+   "difficulty": "easy",
+   "type": "spr",
+   "passage": null,
+   "table": null,
+   "stem": "The function g is defined by g(x) = 2x². What is the value of g(−3)?",
+   "choices": null,
+   "answer": [
+    "18"
+   ],
+   "explanation": "Square first, then multiply: (−3)² = 9, and 2 × 9 = 18. (A negative number squared is positive.)",
+   "review_note": null
+  },
+  {
+   "id": "t2-math-m2-easy-10",
+   "number": 10,
+   "domain": "Algebra",
+   "skill": "Systems of two linear equations in two variables",
+   "difficulty": "medium",
+   "type": "mcq",
+   "passage": null,
+   "table": null,
+   "stem": "y = x + 4\n2x + y = 19\nWhat is the solution (x, y) to the system of equations above?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "(9, 5)"
+    },
+    {
+     "id": "B",
+     "text": "(3, 7)"
+    },
+    {
+     "id": "C",
+     "text": "(5, 9)"
+    },
+    {
+     "id": "D",
+     "text": "(5, 1)"
+    }
+   ],
+   "answer": "C",
+   "explanation": "Substitute y = x + 4 into the second equation: 2x + x + 4 = 19, so 3x = 15 and x = 5. Then y = 5 + 4 = 9. Check: 2(5) + 9 = 19.",
+   "review_note": null
+  },
+  {
+   "id": "t2-math-m2-easy-11",
+   "number": 11,
+   "domain": "Geometry and Trigonometry",
+   "skill": "Area and volume",
+   "difficulty": "medium",
+   "type": "spr",
+   "passage": null,
+   "table": null,
+   "stem": "A triangle has a base of 14 centimeters and an area of 63 square centimeters. What is the height of the triangle, in centimeters?",
+   "choices": null,
+   "answer": [
+    "9"
+   ],
+   "explanation": "Area = (1/2) × base × height, so 63 = (1/2)(14)(h) = 7h. Then h = 63 ÷ 7 = 9.",
+   "review_note": null
+  },
+  {
+   "id": "t2-math-m2-easy-12",
+   "number": 12,
+   "domain": "Algebra",
+   "skill": "Linear inequalities in one or two variables",
+   "difficulty": "medium",
+   "type": "mcq",
+   "passage": null,
+   "table": null,
+   "stem": "Which of the following values of x is a solution to the inequality 2x + 9 < 3?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "−5"
+    },
+    {
+     "id": "B",
+     "text": "−3"
+    },
+    {
+     "id": "C",
+     "text": "0"
+    },
+    {
+     "id": "D",
+     "text": "3"
+    }
+   ],
+   "answer": "A",
+   "explanation": "Subtract 9: 2x < −6. Divide by 2: x < −3. Only −5 is less than −3. (x = −3 makes both sides equal, so it is not a solution.)",
+   "review_note": null
+  },
+  {
+   "id": "t2-math-m2-easy-13",
+   "number": 13,
+   "domain": "Advanced Math",
+   "skill": "Equivalent expressions",
+   "difficulty": "medium",
+   "type": "mcq",
+   "passage": null,
+   "table": null,
+   "stem": "Which expression is equivalent to x² − 25?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "(x − 5)²"
+    },
+    {
+     "id": "B",
+     "text": "(x + 5)²"
+    },
+    {
+     "id": "C",
+     "text": "(x − 5)(x + 5)"
+    },
+    {
+     "id": "D",
+     "text": "(x − 25)(x + 1)"
+    }
+   ],
+   "answer": "C",
+   "explanation": "x² − 25 is a difference of squares: a² − b² = (a − b)(a + b) with a = x and b = 5. Check: (x − 5)(x + 5) = x² + 5x − 5x − 25 = x² − 25.",
+   "review_note": null
+  },
+  {
+   "id": "t2-math-m2-easy-14",
+   "number": 14,
+   "domain": "Problem-Solving and Data Analysis",
+   "skill": "Probability and conditional probability",
+   "difficulty": "medium",
+   "type": "mcq",
+   "passage": null,
+   "table": null,
+   "stem": "A spinner is divided into 8 equal sections numbered 1 through 8. If the spinner is spun once, what is the probability that it lands on a number greater than 5?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "1/8"
+    },
+    {
+     "id": "B",
+     "text": "3/8"
+    },
+    {
+     "id": "C",
+     "text": "1/2"
+    },
+    {
+     "id": "D",
+     "text": "5/8"
+    }
+   ],
+   "answer": "B",
+   "explanation": "The numbers greater than 5 are 6, 7, and 8: three of the eight equally likely outcomes. The probability is 3/8.",
+   "review_note": null
+  },
+  {
+   "id": "t2-math-m2-easy-15",
+   "number": 15,
+   "domain": "Algebra",
+   "skill": "Linear functions",
+   "difficulty": "medium",
+   "type": "mcq",
+   "passage": null,
+   "table": null,
+   "stem": "A tree was 4 feet tall when it was planted and grows 1.5 feet each year. Which function gives the tree's height h, in feet, t years after it was planted?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "h(t) = 1.5 + 4t"
+    },
+    {
+     "id": "B",
+     "text": "h(t) = 4 + 1.5t"
+    },
+    {
+     "id": "C",
+     "text": "h(t) = 4(1.5)ᵗ"
+    },
+    {
+     "id": "D",
+     "text": "h(t) = 5.5t"
+    }
+   ],
+   "answer": "B",
+   "explanation": "The tree starts at 4 feet and adds 1.5 feet per year, a constant rate, so h(t) = 4 + 1.5t. The other choices swap the start and rate, use a growth factor instead of a constant rate, or ignore the starting height.",
+   "review_note": null
+  },
+  {
+   "id": "t2-math-m2-easy-16",
+   "number": 16,
+   "domain": "Advanced Math",
+   "skill": "Nonlinear equations in one variable and systems of equations in two variables",
+   "difficulty": "medium",
+   "type": "spr",
+   "passage": null,
+   "table": null,
+   "stem": "What is the positive solution to the equation 2x² = 50?",
+   "choices": null,
+   "answer": [
+    "5"
+   ],
+   "explanation": "Divide both sides by 2: x² = 25. So x = 5 or x = −5, and the positive solution is 5.",
+   "review_note": null
+  },
+  {
+   "id": "t2-math-m2-easy-17",
+   "number": 17,
+   "domain": "Geometry and Trigonometry",
+   "skill": "Right triangles and trigonometry",
+   "difficulty": "medium",
+   "type": "mcq",
+   "passage": null,
+   "table": null,
+   "stem": "The legs of a right triangle have lengths 9 and 12. What is the length of the hypotenuse?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "15"
+    },
+    {
+     "id": "B",
+     "text": "18"
+    },
+    {
+     "id": "C",
+     "text": "21"
+    },
+    {
+     "id": "D",
+     "text": "225"
+    }
+   ],
+   "answer": "A",
+   "explanation": "By the Pythagorean theorem, c² = 9² + 12² = 81 + 144 = 225, so c = 15. (This is a 3-4-5 triangle scaled by 3.)",
+   "review_note": null
+  },
+  {
+   "id": "t2-math-m2-easy-18",
+   "number": 18,
+   "domain": "Problem-Solving and Data Analysis",
+   "skill": "Two-variable data: models and scatterplots",
+   "difficulty": "medium",
+   "type": "mcq",
+   "passage": null,
+   "table": null,
+   "stem": "For a group of students, the line of best fit relating hours spent studying, h, to test score, s, is s = 4.5h + 62. Which statement is the best interpretation of 4.5 in this context?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "A student who does not study is predicted to score 4.5 points."
+    },
+    {
+     "id": "B",
+     "text": "For each additional hour spent studying, the predicted test score increases by 4.5 points."
+    },
+    {
+     "id": "C",
+     "text": "Each student studied for 4.5 hours."
+    },
+    {
+     "id": "D",
+     "text": "The highest predicted test score is 4.5 points above 62."
+    }
+   ],
+   "answer": "B",
+   "explanation": "4.5 is the slope: the change in predicted score for each one-unit (one-hour) increase in h. The predicted score with no studying is 62, the y-intercept.",
+   "review_note": null
+  },
+  {
+   "id": "t2-math-m2-easy-19",
+   "number": 19,
+   "domain": "Advanced Math",
+   "skill": "Nonlinear equations in one variable and systems of equations in two variables",
+   "difficulty": "medium",
+   "type": "spr",
+   "passage": null,
+   "table": null,
+   "stem": "If 2ˣ = 32, what is the value of x?",
+   "choices": null,
+   "answer": [
+    "5"
+   ],
+   "explanation": "Write 32 as a power of 2: 32 = 2 × 2 × 2 × 2 × 2 = 2⁵. So x = 5.",
+   "review_note": null
+  },
+  {
+   "id": "t2-math-m2-easy-20",
+   "number": 20,
+   "domain": "Advanced Math",
+   "skill": "Nonlinear functions",
+   "difficulty": "medium",
+   "type": "mcq",
+   "passage": null,
+   "table": null,
+   "stem": "In the xy-plane, the graph of y = (x + 1)(x − 7) is a parabola. What is the x-coordinate of the vertex of the parabola?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "−1"
+    },
+    {
+     "id": "B",
+     "text": "3"
+    },
+    {
+     "id": "C",
+     "text": "4"
+    },
+    {
+     "id": "D",
+     "text": "7"
+    }
+   ],
+   "answer": "B",
+   "explanation": "The parabola crosses the x-axis at x = −1 and x = 7. The vertex lies halfway between them: (−1 + 7) ÷ 2 = 3.",
+   "review_note": null
+  },
+  {
+   "id": "t2-math-m2-easy-21",
+   "number": 21,
+   "domain": "Geometry and Trigonometry",
+   "skill": "Circles",
+   "difficulty": "medium",
+   "type": "mcq",
+   "passage": null,
+   "table": null,
+   "stem": "A circle has a diameter of 10 centimeters. What is the area of the circle, in square centimeters?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "10π"
+    },
+    {
+     "id": "B",
+     "text": "20π"
+    },
+    {
+     "id": "C",
+     "text": "25π"
+    },
+    {
+     "id": "D",
+     "text": "100π"
+    }
+   ],
+   "answer": "C",
+   "explanation": "The radius is half the diameter: 5 cm. Area = πr² = π(5²) = 25π square centimeters. (100π comes from using the diameter as the radius, and 10π is the circumference.)",
+   "review_note": null
+  },
+  {
+   "id": "t2-math-m2-easy-22",
+   "number": 22,
+   "domain": "Algebra",
+   "skill": "Linear equations in one variable",
+   "difficulty": "medium",
+   "type": "mcq",
+   "passage": null,
+   "table": null,
+   "stem": "What value of x satisfies the equation 3(x − 2) = x + 10?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "2"
+    },
+    {
+     "id": "B",
+     "text": "4"
+    },
+    {
+     "id": "C",
+     "text": "6"
+    },
+    {
+     "id": "D",
+     "text": "8"
+    }
+   ],
+   "answer": "D",
+   "explanation": "Distribute: 3x − 6 = x + 10. Subtract x and add 6: 2x = 16, so x = 8. Check: 3(6) = 18 and 8 + 10 = 18.",
+   "review_note": null
+  }
+ ]
+}

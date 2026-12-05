@@ -1,0 +1,919 @@
+{
+ "section": "rw",
+ "module": "m1",
+ "time_minutes": 32,
+ "questions": [
+  {
+   "id": "t2-rw-m1-01",
+   "number": 1,
+   "domain": "Craft and Structure",
+   "skill": "Words in Context",
+   "difficulty": "easy",
+   "type": "mcq",
+   "passage": "The science museum's new exhibit is designed to be ______: visitors are encouraged to touch the fossils, operate replicas of ancient tools, and sort real rock samples by type.",
+   "table": null,
+   "stem": "Which choice completes the text with the most logical and precise word or phrase?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "permanent"
+    },
+    {
+     "id": "B",
+     "text": "interactive"
+    },
+    {
+     "id": "C",
+     "text": "fragile"
+    },
+    {
+     "id": "D",
+     "text": "temporary"
+    }
+   ],
+   "answer": "B",
+   "explanation": "Everything the text describes involves visitors doing something with their hands, so “interactive” fits. Nothing in the text concerns how long the exhibit will last (“permanent,” “temporary”), and an exhibit that invites touching is not described as “fragile.”",
+   "review_note": null
+  },
+  {
+   "id": "t2-rw-m1-02",
+   "number": 2,
+   "domain": "Craft and Structure",
+   "skill": "Words in Context",
+   "difficulty": "medium",
+   "type": "mcq",
+   "passage": "Although the committee's report was meant to settle the dispute over the new park's design, its conclusions were so ______ that both sides claimed the report supported their position.",
+   "table": null,
+   "stem": "Which choice completes the text with the most logical and precise word or phrase?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "ambiguous"
+    },
+    {
+     "id": "B",
+     "text": "decisive"
+    },
+    {
+     "id": "C",
+     "text": "persuasive"
+    },
+    {
+     "id": "D",
+     "text": "belated"
+    }
+   ],
+   "answer": "A",
+   "explanation": "If both opposing sides could read the report as agreeing with them, its conclusions must have been open to more than one interpretation, which is what “ambiguous” means. A “decisive” report would have favored one side. “Persuasive” and “belated” (late) do not explain why both sides could claim it.",
+   "review_note": null
+  },
+  {
+   "id": "t2-rw-m1-03",
+   "number": 3,
+   "domain": "Craft and Structure",
+   "skill": "Words in Context",
+   "difficulty": "medium",
+   "type": "mcq",
+   "passage": "Heavy spring rains checked the spread of the wildfire, giving firefighters several days to clear brush and build barriers before the dry winds returned.",
+   "table": null,
+   "stem": "As used in the text, what does the word “checked” most nearly mean?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "inspected"
+    },
+    {
+     "id": "B",
+     "text": "slowed"
+    },
+    {
+     "id": "C",
+     "text": "marked"
+    },
+    {
+     "id": "D",
+     "text": "tested"
+    }
+   ],
+   "answer": "B",
+   "explanation": "The rains gave firefighters extra time, so they must have held back the fire's spread. “Checked” here means slowed or restrained. The other choices are meanings of “checked” that make no sense for rain acting on a fire.",
+   "review_note": null
+  },
+  {
+   "id": "t2-rw-m1-04",
+   "number": 4,
+   "domain": "Craft and Structure",
+   "skill": "Words in Context",
+   "difficulty": "hard",
+   "type": "mcq",
+   "passage": "Historian Lucia Ferrer argues that a nineteenth-century merchant's diary, long dismissed by scholars as ______, deserves closer attention: beneath its seemingly trivial entries about grain prices and the weather lies a detailed record of how a regional drought reshaped trade.",
+   "table": null,
+   "stem": "Which choice completes the text with the most logical and precise word or phrase?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "fraudulent"
+    },
+    {
+     "id": "B",
+     "text": "illegible"
+    },
+    {
+     "id": "C",
+     "text": "comprehensive"
+    },
+    {
+     "id": "D",
+     "text": "inconsequential"
+    }
+   ],
+   "answer": "D",
+   "explanation": "Ferrer says the entries only seem “trivial” but actually matter, so scholars must have dismissed the diary as unimportant: “inconsequential.” Nothing suggests scholars thought it was fake (“fraudulent”) or unreadable (“illegible”), and “comprehensive” (thorough) is not a reason to dismiss something.",
+   "review_note": null
+  },
+  {
+   "id": "t2-rw-m1-05",
+   "number": 5,
+   "domain": "Craft and Structure",
+   "skill": "Words in Context",
+   "difficulty": "medium",
+   "type": "mcq",
+   "passage": "Because the Pinocchio lizard is ______ to a small region of cloud forest in Ecuador and is found nowhere else on Earth, the loss of that one forest could threaten the entire species.",
+   "table": null,
+   "stem": "Which choice completes the text with the most logical and precise word or phrase?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "indifferent"
+    },
+    {
+     "id": "B",
+     "text": "endemic"
+    },
+    {
+     "id": "C",
+     "text": "foreign"
+    },
+    {
+     "id": "D",
+     "text": "attracted"
+    }
+   ],
+   "answer": "B",
+   "explanation": "“Endemic” means native to and found only in a particular place, which matches “found nowhere else on Earth.” “Foreign” means the opposite, and “indifferent” and “attracted” describe attitudes, not where a species lives.",
+   "review_note": null
+  },
+  {
+   "id": "t2-rw-m1-06",
+   "number": 6,
+   "domain": "Craft and Structure",
+   "skill": "Text Structure and Purpose",
+   "difficulty": "medium",
+   "type": "mcq",
+   "passage": "Sea turtles hatch on sandy beaches and almost immediately crawl toward the ocean. For years, many scientists believed that hatchlings found the water by sensing the downward slope of the beach. Experiments in which hatchlings were placed on flat, artificially lit sand, however, showed that they crawl toward the brightest part of the horizon, which on a natural beach is usually the open sea. This finding helps explain why hatchlings on beaches near brightly lit hotels sometimes wander inland.",
+   "table": null,
+   "stem": "Which choice best describes the function of the third sentence in the overall structure of the text?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "It offers an example that supports the explanation described in the previous sentence."
+    },
+    {
+     "id": "B",
+     "text": "It presents evidence that challenges the explanation described in the previous sentence."
+    },
+    {
+     "id": "C",
+     "text": "It describes a problem that is solved in the final sentence."
+    },
+    {
+     "id": "D",
+     "text": "It restates the main claim made in the first sentence."
+    }
+   ],
+   "answer": "B",
+   "explanation": "The second sentence gives the old explanation (slope). The third sentence, introduced by “however,” reports experiments showing that light, not slope, guides the hatchlings, so it challenges that explanation. It does not support the old view, and the final sentence applies the finding rather than solving a problem.",
+   "review_note": null
+  },
+  {
+   "id": "t2-rw-m1-07",
+   "number": 7,
+   "domain": "Craft and Structure",
+   "skill": "Text Structure and Purpose",
+   "difficulty": "hard",
+   "type": "mcq",
+   "passage": "Orla had expected the city to be loud. She had not expected it to be loud at night, when the farm would have been silent except for the creak of the windmill. Lying awake in her aunt's narrow apartment, she listed the sounds to herself: a bus sighing at the corner, someone laughing in the street below, a radio playing a song she half knew. By the third night, she noticed that she was lying awake listening for them.",
+   "table": null,
+   "stem": "Which choice best states the main purpose of the text?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "To contrast the personalities of a character and her aunt"
+    },
+    {
+     "id": "B",
+     "text": "To explain why a character decided to leave her family's farm"
+    },
+    {
+     "id": "C",
+     "text": "To show how a character's attitude toward an unfamiliar place begins to change"
+    },
+    {
+     "id": "D",
+     "text": "To argue that cities are too noisy for people to sleep well"
+    }
+   ],
+   "answer": "C",
+   "explanation": "At first Orla is kept awake by the unexpected noise. By the third night she is “listening for” the sounds, which shows she has begun to welcome them. The aunt is only mentioned, no reason for leaving the farm is given, and the text tells a story rather than making an argument.",
+   "review_note": null
+  },
+  {
+   "id": "t2-rw-m1-08",
+   "number": 8,
+   "domain": "Craft and Structure",
+   "skill": "Cross-Text Connections",
+   "difficulty": "hard",
+   "type": "mcq",
+   "passage": "Text 1\nWhen gray wolves were reintroduced to Yellowstone National Park in 1995, they began hunting elk, which had been eating young willow trees along the park's streams. Many ecologists describe what followed as a chain reaction: with fewer elk browsing, willows grew back, and the recovering willows provided habitat for birds and other animals.\n\nText 2\nEcologist Dana Whitcomb has found that willow recovery in Yellowstone has been uneven. Along streams where beavers disappeared decades ago, the water has cut deep channels and the water table has dropped, leaving the soil too dry for willows. In those places, willows remain stunted even where elk now rarely browse.",
+   "table": null,
+   "stem": "Based on the texts, how would Whitcomb (Text 2) most likely respond to the chain reaction described in Text 1?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "By arguing that wolves have had no effect on the number of elk in Yellowstone"
+    },
+    {
+     "id": "B",
+     "text": "By agreeing that willows have recovered along nearly every stream in the park"
+    },
+    {
+     "id": "C",
+     "text": "By claiming that beavers, rather than elk, are the main animals that eat willows"
+    },
+    {
+     "id": "D",
+     "text": "By suggesting that fewer elk is not, on its own, enough to explain or guarantee the recovery of willows"
+    }
+   ],
+   "answer": "D",
+   "explanation": "Whitcomb found that where streams have dried out, willows stay stunted even with little elk browsing. That suggests reduced browsing alone does not ensure recovery. She says nothing about wolves' effect on elk, she reports that recovery is uneven (not nearly universal), and she does not say beavers eat willows.",
+   "review_note": null
+  },
+  {
+   "id": "t2-rw-m1-09",
+   "number": 9,
+   "domain": "Information and Ideas",
+   "skill": "Central Ideas and Details",
+   "difficulty": "easy",
+   "type": "mcq",
+   "passage": "In low-lying parts of Bangladesh, some farmers grow vegetables on floating gardens: thick rafts woven from water hyacinth and other plants and topped with soil and compost. When monsoon floods cover the surrounding fields, the rafts rise with the water, so the crops on them keep growing.",
+   "table": null,
+   "stem": "Which choice best states the main idea of the text?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "Water hyacinth is the most common plant in Bangladesh."
+    },
+    {
+     "id": "B",
+     "text": "Monsoon floods in Bangladesh have become more frequent in recent years."
+    },
+    {
+     "id": "C",
+     "text": "Floating gardens allow some farmers in Bangladesh to keep growing crops during floods."
+    },
+    {
+     "id": "D",
+     "text": "Farmers in Bangladesh prefer floating gardens to fields because they need less compost."
+    }
+   ],
+   "answer": "C",
+   "explanation": "The text explains what floating gardens are and how they let crops survive floods. It does not rank water hyacinth among plants, discuss changes in flood frequency, or compare the amount of compost needed.",
+   "review_note": null
+  },
+  {
+   "id": "t2-rw-m1-10",
+   "number": 10,
+   "domain": "Information and Ideas",
+   "skill": "Central Ideas and Details",
+   "difficulty": "medium",
+   "type": "mcq",
+   "passage": "Every summer, Mrs. Abernathy entered her roses in the county fair, and every summer she lost to the Pruitt sisters. She told anyone who asked that she grew roses only for the pleasure of it and did not care about ribbons. Her neighbors noticed, however, that each spring she was in her garden before sunrise, and that this year she had been seen reading, with great seriousness, a thick book on soil chemistry.",
+   "table": null,
+   "stem": "Based on the text, what is most likely true about Mrs. Abernathy?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "She has decided to stop entering her roses in the county fair."
+    },
+    {
+     "id": "B",
+     "text": "She has become friends with the Pruitt sisters through the fair."
+    },
+    {
+     "id": "C",
+     "text": "Although she claims not to care about winning, her actions suggest she is determined to win."
+    },
+    {
+     "id": "D",
+     "text": "She knows more about soil chemistry than anyone else in town."
+    }
+   ],
+   "answer": "C",
+   "explanation": "The word “however” contrasts what she says (she doesn't care about ribbons) with what she does (gardens before sunrise, studies soil chemistry), suggesting she wants to win. Nothing suggests she is quitting or is friends with her rivals, and reading a book does not make her the town's top expert.",
+   "review_note": null
+  },
+  {
+   "id": "t2-rw-m1-11",
+   "number": 11,
+   "domain": "Information and Ideas",
+   "skill": "Command of Evidence (Textual)",
+   "difficulty": "medium",
+   "type": "mcq",
+   "passage": "Ecologist Mariam Haddad hypothesizes that city squirrels are bolder around people than rural squirrels are mainly because city squirrels encounter people very often, and those people rarely harm them.",
+   "table": null,
+   "stem": "Which finding, if true, would most directly support Haddad's hypothesis?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "Rural squirrels living beside a busy hiking trail, where hikers pass often without bothering them, let people approach more closely than rural squirrels in areas with few visitors."
+    },
+    {
+     "id": "B",
+     "text": "City squirrels eat a wider variety of foods than rural squirrels do."
+    },
+    {
+     "id": "C",
+     "text": "Rural squirrels are, on average, slightly larger than city squirrels."
+    },
+    {
+     "id": "D",
+     "text": "City squirrels run from dogs just as quickly as rural squirrels do."
+    }
+   ],
+   "answer": "A",
+   "explanation": "Haddad's hypothesis says frequent harmless contact with people causes boldness. Rural squirrels that get frequent harmless contact being bolder than other rural squirrels supports exactly that, and it rules out “living in a city” as the only explanation. Diet, size, and reactions to dogs do not address contact with people.",
+   "review_note": null
+  },
+  {
+   "id": "t2-rw-m1-12",
+   "number": 12,
+   "domain": "Information and Ideas",
+   "skill": "Command of Evidence (Quantitative)",
+   "difficulty": "easy",
+   "type": "mcq",
+   "passage": "A student is writing about visits to three city parks. The student claims that at each of the parks, the average number of daily visitors is higher on weekends than on weekdays.",
+   "table": {
+    "title": "Average Daily Visitors at Three City Parks",
+    "headers": [
+     "Park",
+     "Weekdays",
+     "Weekend days"
+    ],
+    "rows": [
+     [
+      "Oak Hill",
+      "320",
+      "890"
+     ],
+     [
+      "Riverside",
+      "540",
+      "1,210"
+     ],
+     [
+      "Lakeview",
+      "410",
+      "760"
+     ]
+    ]
+   },
+   "stem": "Which choice best uses data from the table to support the student's claim?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "Oak Hill, Riverside, and Lakeview average 890, 1,210, and 760 visitors per weekend day, compared with 320, 540, and 410 visitors per weekday."
+    },
+    {
+     "id": "B",
+     "text": "Riverside has the most visitors of the three parks on both weekdays and weekend days."
+    },
+    {
+     "id": "C",
+     "text": "On weekdays, Oak Hill averages 320 visitors, Riverside averages 540, and Lakeview averages 410."
+    },
+    {
+     "id": "D",
+     "text": "Oak Hill averages more visitors per weekend day than Lakeview does."
+    }
+   ],
+   "answer": "A",
+   "explanation": "The claim is about every park having more weekend visitors than weekday visitors, so the support must compare weekend and weekday numbers for all three. Only the first choice does. The others compare parks with each other or give only weekday figures.",
+   "review_note": null
+  },
+  {
+   "id": "t2-rw-m1-13",
+   "number": 13,
+   "domain": "Information and Ideas",
+   "skill": "Command of Evidence (Quantitative)",
+   "difficulty": "hard",
+   "type": "mcq",
+   "passage": "Researchers tested whether spreading wood-chip mulch on garden soil reduces water loss. They measured soil moisture in plots with different depths of mulch after 14 days without rain. The researchers concluded that adding mulch increases soil moisture but that the benefit levels off once the mulch reaches a certain depth.",
+   "table": {
+    "title": "Soil Moisture after 14 Days without Rain",
+    "headers": [
+     "Mulch depth",
+     "Soil moisture (%)"
+    ],
+    "rows": [
+     [
+      "None",
+      "12"
+     ],
+     [
+      "2 cm",
+      "19"
+     ],
+     [
+      "5 cm",
+      "26"
+     ],
+     [
+      "10 cm",
+      "27"
+     ]
+    ]
+   },
+   "stem": "Which choice best describes data from the table that support the researchers' conclusion?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "Soil moisture was 19% with 2 cm of mulch, which was higher than the 12% measured with no mulch."
+    },
+    {
+     "id": "B",
+     "text": "The plots with 10 cm of mulch had the highest soil moisture, 27%."
+    },
+    {
+     "id": "C",
+     "text": "Soil moisture rose from 12% with no mulch to 26% with 5 cm of mulch but rose only to 27% with 10 cm of mulch."
+    },
+    {
+     "id": "D",
+     "text": "Soil moisture with 5 cm of mulch was more than twice as high as soil moisture with no mulch."
+    }
+   ],
+   "answer": "C",
+   "explanation": "The conclusion has two parts: mulch helps, and the benefit levels off. The first choice shows both: a big rise from 0 to 5 cm (12% to 26%) and almost no further gain from 5 to 10 cm (26% to 27%). The other choices show only that mulch helps, not that the benefit levels off.",
+   "review_note": null
+  },
+  {
+   "id": "t2-rw-m1-14",
+   "number": 14,
+   "domain": "Information and Ideas",
+   "skill": "Inferences",
+   "difficulty": "medium",
+   "type": "mcq",
+   "passage": "Many desert plants open the tiny pores on their leaves, called stomata, only at night. The plants take in carbon dioxide through open stomata, but water vapor also escapes through them, and far more water escapes in hot, dry air than in cool, humid air. Since desert nights are much cooler and more humid than desert days, opening stomata only at night allows these plants to ______",
+   "table": null,
+   "stem": "Which choice most logically completes the text?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "avoid taking in carbon dioxide altogether."
+    },
+    {
+     "id": "B",
+     "text": "lose more water at night than they lose during the day."
+    },
+    {
+     "id": "C",
+     "text": "take in the carbon dioxide they need while losing less water than they would during the day."
+    },
+    {
+     "id": "D",
+     "text": "grow faster than plants that live in wetter climates."
+    }
+   ],
+   "answer": "C",
+   "explanation": "The text says stomata let in carbon dioxide but also let out water, and that less water escapes in cool, humid air. So opening only at cool, humid night lets the plants get carbon dioxide while conserving water. The plants do take in carbon dioxide, they lose less water at night, not more, and growth speed is never discussed.",
+   "review_note": null
+  },
+  {
+   "id": "t2-rw-m1-15",
+   "number": 15,
+   "domain": "Information and Ideas",
+   "skill": "Inferences",
+   "difficulty": "hard",
+   "type": "mcq",
+   "passage": "Linguists studying a language spoken in a remote mountain valley found that it contains dozens of words borrowed from a coastal language spoken more than 300 kilometers away, including words for salt, several kinds of fish, and fishing nets. Because the valley and the coast are separated by a mountain range that today has no roads, some scholars had assumed that the two populations had little contact in the past. The borrowed words, however, suggest that ______",
+   "table": null,
+   "stem": "Which choice most logically completes the text?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "the two populations had sustained contact at some point in the past, possibly through trade."
+    },
+    {
+     "id": "B",
+     "text": "the mountain language is older than the coastal language."
+    },
+    {
+     "id": "C",
+     "text": "people from the mountain valley once lived on the coast and fished there."
+    },
+    {
+     "id": "D",
+     "text": "the coastal language also borrowed many words from the mountain language."
+    }
+   ],
+   "answer": "A",
+   "explanation": "Borrowing dozens of words, especially for coastal goods such as salt and fish, implies regular contact, which contradicts the assumption of little contact; trade is a reasonable way that contact could have happened. The text gives no information about which language is older or about borrowing in the other direction, and saying the valley people lived on the coast goes beyond the evidence.",
+   "review_note": null
+  },
+  {
+   "id": "t2-rw-m1-16",
+   "number": 16,
+   "domain": "Standard English Conventions",
+   "skill": "Boundaries",
+   "difficulty": "easy",
+   "type": "mcq",
+   "passage": "The Great Barrier Reef, the largest coral reef system in the ______ stretches for more than 2,300 kilometers along the northeastern coast of Australia.",
+   "table": null,
+   "stem": "Which choice completes the text so that it conforms to the conventions of Standard English?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "world,"
+    },
+    {
+     "id": "B",
+     "text": "world"
+    },
+    {
+     "id": "C",
+     "text": "world;"
+    },
+    {
+     "id": "D",
+     "text": "world."
+    }
+   ],
+   "answer": "A",
+   "explanation": "“The largest coral reef system in the world” is extra information about the reef. It begins with a comma, so it must end with a comma before the verb “stretches.” A semicolon or period would cut the subject off from its verb, and no punctuation leaves the phrase unclosed.",
+   "review_note": null
+  },
+  {
+   "id": "t2-rw-m1-17",
+   "number": 17,
+   "domain": "Standard English Conventions",
+   "skill": "Boundaries",
+   "difficulty": "medium",
+   "type": "mcq",
+   "passage": "Jazz pianist Mary Lou Williams composed and arranged music for many famous bandleaders, including Duke ______ she also mentored younger musicians such as Thelonious Monk.",
+   "table": null,
+   "stem": "Which choice completes the text so that it conforms to the conventions of Standard English?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "Ellington,"
+    },
+    {
+     "id": "B",
+     "text": "Ellington"
+    },
+    {
+     "id": "C",
+     "text": "Ellington and"
+    },
+    {
+     "id": "D",
+     "text": "Ellington;"
+    }
+   ],
+   "answer": "D",
+   "explanation": "Both parts are complete sentences (“Jazz pianist ... Duke Ellington” and “she also mentored ...”). A semicolon can join two independent clauses. A comma alone creates a comma splice, no punctuation creates a run-on, and “and” without a comma reads as though Duke Ellington and “she” were both bandleaders in the list.",
+   "review_note": null
+  },
+  {
+   "id": "t2-rw-m1-18",
+   "number": 18,
+   "domain": "Standard English Conventions",
+   "skill": "Boundaries",
+   "difficulty": "medium",
+   "type": "mcq",
+   "passage": "Saturn's largest moon, Titan, is unusual in one important ______ it is the only moon in the solar system known to have a thick atmosphere.",
+   "table": null,
+   "stem": "Which choice completes the text so that it conforms to the conventions of Standard English?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "respect,"
+    },
+    {
+     "id": "B",
+     "text": "respect:"
+    },
+    {
+     "id": "C",
+     "text": "respect"
+    },
+    {
+     "id": "D",
+     "text": "respect, that"
+    }
+   ],
+   "answer": "B",
+   "explanation": "The second part explains what the “one important respect” is. A colon introduces such an explanation after a complete sentence. A comma alone is a comma splice, no punctuation is a run-on, and “respect, that it is” is not a complete, grammatical sentence.",
+   "review_note": null
+  },
+  {
+   "id": "t2-rw-m1-19",
+   "number": 19,
+   "domain": "Standard English Conventions",
+   "skill": "Boundaries",
+   "difficulty": "hard",
+   "type": "mcq",
+   "passage": "Physicist and author Lisa ______ has written several books that explain ideas about extra dimensions and the structure of the universe to general readers.",
+   "table": null,
+   "stem": "Which choice completes the text so that it conforms to the conventions of Standard English?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "Randall,"
+    },
+    {
+     "id": "B",
+     "text": "Randall—"
+    },
+    {
+     "id": "C",
+     "text": "Randall"
+    },
+    {
+     "id": "D",
+     "text": "Randall;"
+    }
+   ],
+   "answer": "C",
+   "explanation": "“Physicist and author” is a title placed directly before the name, so it is not set off with punctuation, and nothing should separate the subject “Physicist and author Lisa Randall” from its verb “has written.” A comma, dash, or semicolon would wrongly split the subject from the verb.",
+   "review_note": null
+  },
+  {
+   "id": "t2-rw-m1-20",
+   "number": 20,
+   "domain": "Standard English Conventions",
+   "skill": "Form, Structure, and Sense",
+   "difficulty": "easy",
+   "type": "mcq",
+   "passage": "The flowers in the garden behind the old public library ______ every spring, drawing photographers from across the city.",
+   "table": null,
+   "stem": "Which choice completes the text so that it conforms to the conventions of Standard English?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "blooms"
+    },
+    {
+     "id": "B",
+     "text": "has bloomed"
+    },
+    {
+     "id": "C",
+     "text": "bloom"
+    },
+    {
+     "id": "D",
+     "text": "is blooming"
+    }
+   ],
+   "answer": "C",
+   "explanation": "The subject is “flowers” (plural), not “garden” or “library,” so the verb must be plural: “bloom.” The other choices are singular. “Every spring” also calls for the simple present tense.",
+   "review_note": null
+  },
+  {
+   "id": "t2-rw-m1-21",
+   "number": 21,
+   "domain": "Standard English Conventions",
+   "skill": "Form, Structure, and Sense",
+   "difficulty": "medium",
+   "type": "mcq",
+   "passage": "By the time the expedition reached the summit in May 1953, its members ______ for nearly seven weeks.",
+   "table": null,
+   "stem": "Which choice completes the text so that it conforms to the conventions of Standard English?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "have been climbing"
+    },
+    {
+     "id": "B",
+     "text": "are climbing"
+    },
+    {
+     "id": "C",
+     "text": "will have climbed"
+    },
+    {
+     "id": "D",
+     "text": "had been climbing"
+    }
+   ],
+   "answer": "D",
+   "explanation": "The climbing happened before another past event (reaching the summit in 1953), so the past perfect “had been climbing” is needed. “Have been climbing” and “are climbing” are present-tense forms, and “will have climbed” refers to the future.",
+   "review_note": null
+  },
+  {
+   "id": "t2-rw-m1-22",
+   "number": 22,
+   "domain": "Standard English Conventions",
+   "skill": "Form, Structure, and Sense",
+   "difficulty": "hard",
+   "type": "mcq",
+   "passage": "Built in the fifteenth century from stones cut to fit together so tightly that no mortar was needed, ______",
+   "table": null,
+   "stem": "Which choice completes the text so that it conforms to the conventions of Standard English?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "the walls of Machu Picchu have survived centuries of earthquakes."
+    },
+    {
+     "id": "B",
+     "text": "centuries of earthquakes have been survived by the walls of Machu Picchu."
+    },
+    {
+     "id": "C",
+     "text": "Machu Picchu's builders created walls that have survived centuries of earthquakes."
+    },
+    {
+     "id": "D",
+     "text": "earthquakes have struck Machu Picchu for centuries, but its walls have survived."
+    }
+   ],
+   "answer": "A",
+   "explanation": "The opening phrase describes something that was built from stones. Whatever comes right after the comma must be that thing: “the walls of Machu Picchu.” The other choices place “earthquakes” or “builders” after the phrase, which would mean the earthquakes or the builders were built from stones.",
+   "review_note": null
+  },
+  {
+   "id": "t2-rw-m1-23",
+   "number": 23,
+   "domain": "Expression of Ideas",
+   "skill": "Transitions",
+   "difficulty": "easy",
+   "type": "mcq",
+   "passage": "Hummingbirds can beat their wings dozens of times per second and rotate them in a figure-eight pattern. ______ they can hover in one spot while drinking nectar from a flower.",
+   "table": null,
+   "stem": "Which choice completes the text with the most logical transition?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "As a result,"
+    },
+    {
+     "id": "B",
+     "text": "However,"
+    },
+    {
+     "id": "C",
+     "text": "For example,"
+    },
+    {
+     "id": "D",
+     "text": "In contrast,"
+    }
+   ],
+   "answer": "A",
+   "explanation": "The second sentence describes what the fast, rotating wingbeats make possible, so it is a result of the first. “However” and “In contrast” signal opposition, and hovering is not an example of wingbeats.",
+   "review_note": null
+  },
+  {
+   "id": "t2-rw-m1-24",
+   "number": 24,
+   "domain": "Expression of Ideas",
+   "skill": "Transitions",
+   "difficulty": "medium",
+   "type": "mcq",
+   "passage": "When the telephone first became popular, every call had to be connected by hand by an operator who plugged cords into a switchboard. ______ by the middle of the twentieth century, automatic switching equipment had replaced most operators in large cities.",
+   "table": null,
+   "stem": "Which choice completes the text with the most logical transition?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "Similarly,"
+    },
+    {
+     "id": "B",
+     "text": "For instance,"
+    },
+    {
+     "id": "C",
+     "text": "In other words,"
+    },
+    {
+     "id": "D",
+     "text": "Eventually,"
+    }
+   ],
+   "answer": "D",
+   "explanation": "The second sentence describes a later change in the way calls were connected, so a time transition fits: “Eventually.” The second sentence is not similar to, an example of, or a restatement of the first.",
+   "review_note": null
+  },
+  {
+   "id": "t2-rw-m1-25",
+   "number": 25,
+   "domain": "Expression of Ideas",
+   "skill": "Rhetorical Synthesis",
+   "difficulty": "easy",
+   "type": "mcq",
+   "passage": "While researching a topic, a student has taken the following notes:\n• Mary Jackson was a mathematician and aerospace engineer.\n• She worked at the National Advisory Committee for Aeronautics (NACA), which later became NASA.\n• In 1958, she became NASA's first Black female engineer.\n• In 2020, NASA announced that its headquarters building in Washington, DC, would be named in her honor.",
+   "table": null,
+   "stem": "The student wants to identify the honor that NASA announced in 2020. Which choice most effectively uses relevant information from the notes to accomplish this goal?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "Mary Jackson, a mathematician, became NASA's first Black female engineer in 1958."
+    },
+    {
+     "id": "B",
+     "text": "In 2020, NASA announced that its headquarters in Washington, DC, would be named after Mary Jackson."
+    },
+    {
+     "id": "C",
+     "text": "Mary Jackson worked at the National Advisory Committee for Aeronautics."
+    },
+    {
+     "id": "D",
+     "text": "The National Advisory Committee for Aeronautics later became NASA."
+    }
+   ],
+   "answer": "B",
+   "explanation": "The goal is the 2020 honor. Only the first choice mentions it. The others describe her career or the history of the agency.",
+   "review_note": null
+  },
+  {
+   "id": "t2-rw-m1-26",
+   "number": 26,
+   "domain": "Expression of Ideas",
+   "skill": "Rhetorical Synthesis",
+   "difficulty": "medium",
+   "type": "mcq",
+   "passage": "While researching a topic, a student has taken the following notes:\n• The Komodo dragon is the largest living lizard.\n• Adult Komodo dragons can be about 3 meters long.\n• Komodo dragons live on a few islands in Indonesia.\n• Sphaerodactylus ariasae, a dwarf gecko from the Caribbean, is one of the smallest known lizards.\n• Adults of this gecko are about 16 millimeters long.",
+   "table": null,
+   "stem": "The student wants to emphasize the difference in size between two lizards. Which choice most effectively uses relevant information from the notes to accomplish this goal?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "The Komodo dragon, the largest living lizard, lives on a few islands in Indonesia."
+    },
+    {
+     "id": "B",
+     "text": "Sphaerodactylus ariasae is a dwarf gecko found in the Caribbean."
+    },
+    {
+     "id": "C",
+     "text": "Both the Komodo dragon and Sphaerodactylus ariasae are lizards that live on islands."
+    },
+    {
+     "id": "D",
+     "text": "Adult Komodo dragons can be about 3 meters long, while adults of the dwarf gecko Sphaerodactylus ariasae are only about 16 millimeters long."
+    }
+   ],
+   "answer": "D",
+   "explanation": "To emphasize a difference in size, the sentence should give both sizes. Only the first choice does. The others give only one animal's location or a similarity.",
+   "review_note": null
+  },
+  {
+   "id": "t2-rw-m1-27",
+   "number": 27,
+   "domain": "Expression of Ideas",
+   "skill": "Rhetorical Synthesis",
+   "difficulty": "hard",
+   "type": "mcq",
+   "passage": "While researching a topic, a student has taken the following notes:\n• The Svalbard Global Seed Vault opened in 2008 on a Norwegian island far north of the Arctic Circle.\n• It stores backup copies of seeds from gene banks around the world.\n• It holds more than one million seed samples.\n• The vault is dug deep into a mountain, inside permafrost (ground that stays frozen all year).\n• Refrigeration keeps the seeds at about −18°C, but if the power failed, the surrounding permafrost would still keep them frozen.",
+   "table": null,
+   "stem": "The student wants to explain why the vault's location helps protect the seeds. Which choice most effectively uses relevant information from the notes to accomplish this goal?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "The Svalbard Global Seed Vault, which opened in 2008, holds more than one million seed samples."
+    },
+    {
+     "id": "B",
+     "text": "Because the vault is dug into permafrost, the seeds would stay frozen even if its refrigeration system lost power."
+    },
+    {
+     "id": "C",
+     "text": "The vault stores backup copies of seeds from gene banks around the world."
+    },
+    {
+     "id": "D",
+     "text": "The vault, on a Norwegian island far north of the Arctic Circle, opened in 2008."
+    }
+   ],
+   "answer": "B",
+   "explanation": "The goal is to explain how the location protects the seeds. Only the first choice connects the location (inside permafrost) to a protective effect (the seeds stay frozen without power). The other choices give facts about the vault's size, purpose, or location without explaining any protective benefit.",
+   "review_note": null
+  }
+ ]
+}

@@ -1,0 +1,924 @@
+{
+ "section": "rw",
+ "module": "m2-easy",
+ "time_minutes": 32,
+ "questions": [
+  {
+   "id": "t2-rw-m2-easy-01",
+   "number": 1,
+   "domain": "Craft and Structure",
+   "skill": "Words in Context",
+   "difficulty": "easy",
+   "type": "mcq",
+   "passage": "The school's robotics club has grown ______ this year: it started in September with six members and now has more than forty.",
+   "table": null,
+   "stem": "Which choice completes the text with the most logical and precise word or phrase?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "slightly"
+    },
+    {
+     "id": "B",
+     "text": "quietly"
+    },
+    {
+     "id": "C",
+     "text": "rapidly"
+    },
+    {
+     "id": "D",
+     "text": "unevenly"
+    }
+   ],
+   "answer": "C",
+   "explanation": "Going from six members to more than forty in a few months is fast growth, so “rapidly” fits. “Slightly” is the opposite, and nothing in the text suggests the growth was “quiet” or “uneven.”",
+   "review_note": null
+  },
+  {
+   "id": "t2-rw-m2-easy-02",
+   "number": 2,
+   "domain": "Craft and Structure",
+   "skill": "Words in Context",
+   "difficulty": "easy",
+   "type": "mcq",
+   "passage": "Lighthouse keepers had to be ______: every night, in every kind of weather, they climbed the tower to light the lamp and keep it burning until dawn.",
+   "table": null,
+   "stem": "Which choice completes the text with the most logical and precise word or phrase?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "dependable"
+    },
+    {
+     "id": "B",
+     "text": "forgetful"
+    },
+    {
+     "id": "C",
+     "text": "talkative"
+    },
+    {
+     "id": "D",
+     "text": "wealthy"
+    }
+   ],
+   "answer": "A",
+   "explanation": "Doing the same task every night in any weather requires someone who can be counted on: “dependable.” A “forgetful” keeper would fail at the job, and nothing in the text concerns talking or money.",
+   "review_note": null
+  },
+  {
+   "id": "t2-rw-m2-easy-03",
+   "number": 3,
+   "domain": "Craft and Structure",
+   "skill": "Words in Context",
+   "difficulty": "easy",
+   "type": "mcq",
+   "passage": "The two scientists ______ on the project for more than a decade, sharing their data and publishing many of their papers together.",
+   "table": null,
+   "stem": "Which choice completes the text with the most logical and precise word or phrase?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "collaborated"
+    },
+    {
+     "id": "B",
+     "text": "competed"
+    },
+    {
+     "id": "C",
+     "text": "argued"
+    },
+    {
+     "id": "D",
+     "text": "retired"
+    }
+   ],
+   "answer": "A",
+   "explanation": "Sharing data and publishing together means working together, which is what “collaborated” means. “Competed” and “argued” suggest opposition, and “retired” does not fit someone who kept working on a project for a decade.",
+   "review_note": null
+  },
+  {
+   "id": "t2-rw-m2-easy-04",
+   "number": 4,
+   "domain": "Craft and Structure",
+   "skill": "Words in Context",
+   "difficulty": "medium",
+   "type": "mcq",
+   "passage": "Coach Ramirez told the team that the first half had been a fair test of their skills, but that the second half, played in pouring rain on a muddy field, would be a much stiffer one.",
+   "table": null,
+   "stem": "As used in the text, what does the word “stiffer” most nearly mean?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "more difficult"
+    },
+    {
+     "id": "B",
+     "text": "less flexible"
+    },
+    {
+     "id": "C",
+     "text": "more formal"
+    },
+    {
+     "id": "D",
+     "text": "less comfortable to wear"
+    }
+   ],
+   "answer": "A",
+   "explanation": "The rain and mud would make the second half harder to play well, so a “stiffer” test is a more difficult one. The other choices are meanings of “stiff” that apply to objects, manners, or clothing, not to a test.",
+   "review_note": null
+  },
+  {
+   "id": "t2-rw-m2-easy-05",
+   "number": 5,
+   "domain": "Craft and Structure",
+   "skill": "Words in Context",
+   "difficulty": "medium",
+   "type": "mcq",
+   "passage": "Although the inventor's early designs for a solar-powered water pump were ______, each failed version taught her something that she used to improve the next one.",
+   "table": null,
+   "stem": "Which choice completes the text with the most logical and precise word or phrase?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "expensive"
+    },
+    {
+     "id": "B",
+     "text": "unsuccessful"
+    },
+    {
+     "id": "C",
+     "text": "admired"
+    },
+    {
+     "id": "D",
+     "text": "complete"
+    }
+   ],
+   "answer": "B",
+   "explanation": "The text calls them “failed” versions, so the early designs were “unsuccessful.” “Although” sets up a contrast between failing and learning, which “admired” or “complete” would not create, and cost is not discussed.",
+   "review_note": null
+  },
+  {
+   "id": "t2-rw-m2-easy-06",
+   "number": 6,
+   "domain": "Craft and Structure",
+   "skill": "Text Structure and Purpose",
+   "difficulty": "easy",
+   "type": "mcq",
+   "passage": "Every spring, thousands of people visit Washington, DC, to see its cherry trees in bloom. The trees were a gift from the city of Tokyo, Japan, in 1912. Today, the National Cherry Blossom Festival celebrates both the blossoms and the friendship between the United States and Japan with parades, concerts, and other events.",
+   "table": null,
+   "stem": "Which choice best states the main purpose of the text?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "To explain how cherry trees are cared for in cold weather"
+    },
+    {
+     "id": "B",
+     "text": "To describe the origin of Washington, DC's cherry trees and the festival that celebrates them"
+    },
+    {
+     "id": "C",
+     "text": "To compare cherry trees in Washington, DC, with cherry trees in Tokyo"
+    },
+    {
+     "id": "D",
+     "text": "To argue that more cities should plant cherry trees"
+    }
+   ],
+   "answer": "B",
+   "explanation": "The text tells where the trees came from and describes the festival. It says nothing about caring for the trees, does not compare them with Tokyo's trees, and does not argue for planting more.",
+   "review_note": null
+  },
+  {
+   "id": "t2-rw-m2-easy-07",
+   "number": 7,
+   "domain": "Craft and Structure",
+   "skill": "Text Structure and Purpose",
+   "difficulty": "medium",
+   "type": "mcq",
+   "passage": "Camels can go for days without drinking water. Part of the reason is their unusual blood cells. Most mammals have round red blood cells, but camels' red blood cells are oval, which allows them to keep flowing even when a camel is dehydrated and its blood becomes thick. The cells can also swell a great deal without bursting when the camel finally drinks a large amount of water at once.",
+   "table": null,
+   "stem": "Which choice best describes the function of the third sentence in the overall structure of the text?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "It argues that camels are more closely related to other mammals than people think."
+    },
+    {
+     "id": "B",
+     "text": "It describes how camels find water in the desert."
+    },
+    {
+     "id": "C",
+     "text": "It explains one way that camels' blood cells help them survive without water."
+    },
+    {
+     "id": "D",
+     "text": "It introduces a claim that the last sentence disproves."
+    }
+   ],
+   "answer": "C",
+   "explanation": "The second sentence says the blood cells are “part of the reason” camels can go without water, and the third sentence explains how the oval shape helps. The text does not discuss relationships among mammals or finding water, and the last sentence adds a second advantage rather than disproving anything.",
+   "review_note": null
+  },
+  {
+   "id": "t2-rw-m2-easy-08",
+   "number": 8,
+   "domain": "Craft and Structure",
+   "skill": "Cross-Text Connections",
+   "difficulty": "medium",
+   "type": "mcq",
+   "passage": "Text 1\nMany teachers believe that students learn best when they study a topic in one long session, focusing on a single subject until they master it.\n\nText 2\nPsychologists have repeatedly found that students who spread their studying across several shorter sessions on different days remember more weeks later than students who spend the same total time studying in one long session. This advantage, called the spacing effect, has appeared in studies of everything from vocabulary to math.",
+   "table": null,
+   "stem": "Based on the texts, how would the psychologists in Text 2 most likely respond to the belief described in Text 1?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "They would argue that studying in several shorter sessions generally leads to better long-term memory than studying in one long session."
+    },
+    {
+     "id": "B",
+     "text": "They would agree that one long session is the best way to study."
+    },
+    {
+     "id": "C",
+     "text": "They would claim that studying has no effect on how much students remember."
+    },
+    {
+     "id": "D",
+     "text": "They would argue that the spacing effect applies only to vocabulary."
+    }
+   ],
+   "answer": "A",
+   "explanation": "Text 2 reports that spaced study leads to better memory weeks later, which disputes the belief in Text 1. The psychologists do not agree with that belief, they clearly think study matters, and Text 2 says the effect appears for many subjects, not just vocabulary.",
+   "review_note": null
+  },
+  {
+   "id": "t2-rw-m2-easy-09",
+   "number": 9,
+   "domain": "Information and Ideas",
+   "skill": "Central Ideas and Details",
+   "difficulty": "easy",
+   "type": "mcq",
+   "passage": "In 1955, Jonas Salk's polio vaccine was declared safe and effective after one of the largest medical trials in history. Salk chose not to patent the vaccine. As a result, drug companies could make it cheaply, and millions of children were vaccinated within a few years.",
+   "table": null,
+   "stem": "Which choice best states the main idea of the text?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "Salk tested his polio vaccine on fewer people than other scientists did."
+    },
+    {
+     "id": "B",
+     "text": "Salk's decision not to patent his polio vaccine helped make it widely available."
+    },
+    {
+     "id": "C",
+     "text": "Drug companies refused to make Salk's polio vaccine."
+    },
+    {
+     "id": "D",
+     "text": "Polio vaccines were too expensive for most families until the 1990s."
+    }
+   ],
+   "answer": "B",
+   "explanation": "The text connects Salk's choice not to patent the vaccine with cheap production and rapid, widespread vaccination. It says the trial was one of the largest ever, that companies did make the vaccine, and nothing about the 1990s.",
+   "review_note": null
+  },
+  {
+   "id": "t2-rw-m2-easy-10",
+   "number": 10,
+   "domain": "Information and Ideas",
+   "skill": "Central Ideas and Details",
+   "difficulty": "easy",
+   "type": "mcq",
+   "passage": "Lena had walked past the bakery on Elm Street every morning for two years without going in. On Monday, the smell of cinnamon bread was so strong that she stopped, hesitated at the door, and finally stepped inside. She left with a warm loaf and a promise to the baker that she would be back the next day.",
+   "table": null,
+   "stem": "Based on the text, what is true about Lena?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "She works at the bakery on Elm Street."
+    },
+    {
+     "id": "B",
+     "text": "She has bought bread at the bakery every morning for two years."
+    },
+    {
+     "id": "C",
+     "text": "She decided she did not like cinnamon bread."
+    },
+    {
+     "id": "D",
+     "text": "She visited the bakery for the first time and enjoyed the experience."
+    }
+   ],
+   "answer": "D",
+   "explanation": "Lena had never gone in before Monday, and she promised to come back, which shows she enjoyed it. She is a customer, not a worker, she had walked past without entering, and nothing suggests she disliked the bread.",
+   "review_note": null
+  },
+  {
+   "id": "t2-rw-m2-easy-11",
+   "number": 11,
+   "domain": "Information and Ideas",
+   "skill": "Command of Evidence (Textual)",
+   "difficulty": "easy",
+   "type": "mcq",
+   "passage": "In the short story “Harbor Lights,” the narrator's grandfather is described as a man who finds beauty in ordinary things.",
+   "table": null,
+   "stem": "Which quotation from the story most effectively illustrates this description?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "“He had worked on the fishing boats since he was fourteen years old.”"
+    },
+    {
+     "id": "B",
+     "text": "“He would stop on the dock at dusk just to watch the gulls settle on the pilings, smiling as if he had never seen anything so lovely.”"
+    },
+    {
+     "id": "C",
+     "text": "“He rarely spoke at dinner, preferring to let the rest of the family talk.”"
+    },
+    {
+     "id": "D",
+     "text": "“His hands were rough and scarred from decades of hauling nets.”"
+    }
+   ],
+   "answer": "B",
+   "explanation": "Watching ordinary gulls land on the dock and smiling at how lovely they are shows him finding beauty in everyday things. The other quotations describe his work history, his quietness, or his hands.",
+   "review_note": null
+  },
+  {
+   "id": "t2-rw-m2-easy-12",
+   "number": 12,
+   "domain": "Information and Ideas",
+   "skill": "Command of Evidence (Quantitative)",
+   "difficulty": "easy",
+   "type": "mcq",
+   "passage": "A student is writing about a school's bake sale. The student claims that brownies earned the most money of any item sold.",
+   "table": {
+    "title": "Bake Sale Earnings by Item",
+    "headers": [
+     "Item",
+     "Money earned"
+    ],
+    "rows": [
+     [
+      "Brownies",
+      "$96"
+     ],
+     [
+      "Cookies",
+      "$72"
+     ],
+     [
+      "Muffins",
+      "$54"
+     ],
+     [
+      "Lemon bars",
+      "$40"
+     ]
+    ]
+   },
+   "stem": "Which choice best uses data from the table to support the student's claim?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "Cookies earned $72, and muffins earned $54."
+    },
+    {
+     "id": "B",
+     "text": "Lemon bars earned $40, the least of any item."
+    },
+    {
+     "id": "C",
+     "text": "Muffins and lemon bars together earned $94."
+    },
+    {
+     "id": "D",
+     "text": "Brownies earned $96, more than cookies ($72), muffins ($54), or lemon bars ($40)."
+    }
+   ],
+   "answer": "D",
+   "explanation": "To show that brownies earned the most, the sentence should compare brownies with every other item. Only the first choice does that. The others leave out brownies or give a total that is not the claim.",
+   "review_note": null
+  },
+  {
+   "id": "t2-rw-m2-easy-13",
+   "number": 13,
+   "domain": "Information and Ideas",
+   "skill": "Command of Evidence (Quantitative)",
+   "difficulty": "medium",
+   "type": "mcq",
+   "passage": "A town tracked how residents traveled to work in 2014 and 2024. A student claims that over that period, more residents switched to traveling by bicycle than to any other form of transportation shown, measured by change in percentage points.",
+   "table": {
+    "title": "How Residents Traveled to Work (percent of residents)",
+    "headers": [
+     "Form of transportation",
+     "2014",
+     "2024"
+    ],
+    "rows": [
+     [
+      "Car",
+      "68",
+      "57"
+     ],
+     [
+      "Bus",
+      "18",
+      "20"
+     ],
+     [
+      "Bicycle",
+      "3",
+      "12"
+     ],
+     [
+      "Walking",
+      "11",
+      "11"
+     ]
+    ]
+   },
+   "stem": "Which choice best describes data from the table that support the student's claim?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "The share of residents who biked rose by 9 percentage points, from 3% to 12%, a larger increase than for any other form of transportation."
+    },
+    {
+     "id": "B",
+     "text": "The share of residents who drove fell from 68% to 57%."
+    },
+    {
+     "id": "C",
+     "text": "In 2024, more residents drove to work than biked to work."
+    },
+    {
+     "id": "D",
+     "text": "The share of residents who took the bus rose from 18% to 20%."
+    }
+   ],
+   "answer": "A",
+   "explanation": "The claim is that biking grew more than any other form of travel. Biking rose 9 points, more than the bus (2 points) or walking (0 points), while driving fell. Only the first choice makes that comparison.",
+   "review_note": null
+  },
+  {
+   "id": "t2-rw-m2-easy-14",
+   "number": 14,
+   "domain": "Information and Ideas",
+   "skill": "Inferences",
+   "difficulty": "easy",
+   "type": "mcq",
+   "passage": "A student planted two identical groups of bean seeds. She watered both groups the same amount and kept them at the same temperature, but she placed one group by a sunny window and the other in a dark closet. After two weeks, the plants by the window were tall and green, while the plants in the closet were short and pale. This result suggests that ______",
+   "table": null,
+   "stem": "Which choice most logically completes the text?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "bean plants need more water in a closet than by a window."
+    },
+    {
+     "id": "B",
+     "text": "temperature is the most important factor in plant growth."
+    },
+    {
+     "id": "C",
+     "text": "bean seeds will not sprout without being watered every day."
+    },
+    {
+     "id": "D",
+     "text": "light affects how bean plants grow."
+    }
+   ],
+   "answer": "D",
+   "explanation": "The only difference between the groups was light, so the difference in growth suggests light matters. Water and temperature were kept the same, so the experiment says nothing about them.",
+   "review_note": null
+  },
+  {
+   "id": "t2-rw-m2-easy-15",
+   "number": 15,
+   "domain": "Information and Ideas",
+   "skill": "Inferences",
+   "difficulty": "medium",
+   "type": "mcq",
+   "passage": "When a town installed electronic signs that showed drivers their own speed as they passed, average speeds on the road dropped by about 5 miles per hour, even though the signs did not issue tickets. Researchers who studied the signs noted that many drivers do not realize how fast they are going until it is pointed out. This suggests that the signs worked mainly by ______",
+   "table": null,
+   "stem": "Which choice most logically completes the text?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "threatening drivers with fines."
+    },
+    {
+     "id": "B",
+     "text": "making the road narrower."
+    },
+    {
+     "id": "C",
+     "text": "reducing the number of cars on the road."
+    },
+    {
+     "id": "D",
+     "text": "making drivers aware of their speed."
+    }
+   ],
+   "answer": "D",
+   "explanation": "The signs gave no tickets, and the researchers said drivers often don't know their speed until it's shown to them, so the signs probably worked by making drivers aware. The text rules out fines and mentions nothing about the road's width or traffic volume.",
+   "review_note": null
+  },
+  {
+   "id": "t2-rw-m2-easy-16",
+   "number": 16,
+   "domain": "Standard English Conventions",
+   "skill": "Boundaries",
+   "difficulty": "easy",
+   "type": "mcq",
+   "passage": "Ada Lovelace is often called the first computer ______ in the 1840s, she wrote what many consider the first published program for a machine.",
+   "table": null,
+   "stem": "Which choice completes the text so that it conforms to the conventions of Standard English?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "programmer,"
+    },
+    {
+     "id": "B",
+     "text": "programmer"
+    },
+    {
+     "id": "C",
+     "text": "programmer;"
+    },
+    {
+     "id": "D",
+     "text": "programmer and"
+    }
+   ],
+   "answer": "C",
+   "explanation": "Both parts are complete sentences, so they can be joined with a semicolon. A comma alone creates a comma splice, no punctuation creates a run-on, and “and” without a comma creates an unclear run-on.",
+   "review_note": null
+  },
+  {
+   "id": "t2-rw-m2-easy-17",
+   "number": 17,
+   "domain": "Standard English Conventions",
+   "skill": "Boundaries",
+   "difficulty": "easy",
+   "type": "mcq",
+   "passage": "The marching band practices three days a ______ Monday, Wednesday, and Friday.",
+   "table": null,
+   "stem": "Which choice completes the text so that it conforms to the conventions of Standard English?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "week;"
+    },
+    {
+     "id": "B",
+     "text": "week."
+    },
+    {
+     "id": "C",
+     "text": "week:"
+    },
+    {
+     "id": "D",
+     "text": "week, and"
+    }
+   ],
+   "answer": "C",
+   "explanation": "A list follows a complete sentence, so a colon introduces it. A semicolon or period would leave “Monday, Wednesday, and Friday” as a fragment, and “and” makes no sense before the list.",
+   "review_note": null
+  },
+  {
+   "id": "t2-rw-m2-easy-18",
+   "number": 18,
+   "domain": "Standard English Conventions",
+   "skill": "Boundaries",
+   "difficulty": "medium",
+   "type": "mcq",
+   "passage": "The giant sequoias of California, some of which are more than 3,000 years ______ among the oldest living things on Earth.",
+   "table": null,
+   "stem": "Which choice completes the text so that it conforms to the conventions of Standard English?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "old are"
+    },
+    {
+     "id": "B",
+     "text": "old, are"
+    },
+    {
+     "id": "C",
+     "text": "old; are"
+    },
+    {
+     "id": "D",
+     "text": "old. Are"
+    }
+   ],
+   "answer": "B",
+   "explanation": "“Some of which are more than 3,000 years old” is extra information set off by commas. It begins with a comma after “California,” so it must also end with a comma before the main verb “are.” A semicolon or period would separate the subject from its verb.",
+   "review_note": null
+  },
+  {
+   "id": "t2-rw-m2-easy-19",
+   "number": 19,
+   "domain": "Standard English Conventions",
+   "skill": "Boundaries",
+   "difficulty": "medium",
+   "type": "mcq",
+   "passage": "When the rain finally stopped, the hikers ______ and set off toward the summit again.",
+   "table": null,
+   "stem": "Which choice completes the text so that it conforms to the conventions of Standard English?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "packed up their tents,"
+    },
+    {
+     "id": "B",
+     "text": "packed up, their tents"
+    },
+    {
+     "id": "C",
+     "text": "packed up; their tents"
+    },
+    {
+     "id": "D",
+     "text": "packed up their tents"
+    }
+   ],
+   "answer": "D",
+   "explanation": "“Packed up their tents and set off” is one clause with two verbs that share the subject “hikers.” No comma is needed between two verbs joined by “and,” and none belongs between a verb and its object.",
+   "review_note": null
+  },
+  {
+   "id": "t2-rw-m2-easy-20",
+   "number": 20,
+   "domain": "Standard English Conventions",
+   "skill": "Form, Structure, and Sense",
+   "difficulty": "easy",
+   "type": "mcq",
+   "passage": "Each of the students in the art class ______ a self-portrait for the school's spring show.",
+   "table": null,
+   "stem": "Which choice completes the text so that it conforms to the conventions of Standard English?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "have painted"
+    },
+    {
+     "id": "B",
+     "text": "has painted"
+    },
+    {
+     "id": "C",
+     "text": "are painting"
+    },
+    {
+     "id": "D",
+     "text": "were painting"
+    }
+   ],
+   "answer": "B",
+   "explanation": "The subject is “Each,” which is singular (“students” is part of a phrase describing it). A singular subject needs a singular verb: “has painted.” The other choices are plural.",
+   "review_note": null
+  },
+  {
+   "id": "t2-rw-m2-easy-21",
+   "number": 21,
+   "domain": "Standard English Conventions",
+   "skill": "Form, Structure, and Sense",
+   "difficulty": "easy",
+   "type": "mcq",
+   "passage": "When the museum reopened after its renovation, visitors were amazed by the new glass roof, which flooded the halls with natural ______",
+   "table": null,
+   "stem": "Which choice completes the text so that it conforms to the conventions of Standard English?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "lights'."
+    },
+    {
+     "id": "B",
+     "text": "light's."
+    },
+    {
+     "id": "C",
+     "text": "lights's."
+    },
+    {
+     "id": "D",
+     "text": "light."
+    }
+   ],
+   "answer": "D",
+   "explanation": "No possession is involved, so no apostrophe is needed: the roof flooded the halls with natural “light.” The other choices add apostrophes that make the word possessive.",
+   "review_note": null
+  },
+  {
+   "id": "t2-rw-m2-easy-22",
+   "number": 22,
+   "domain": "Standard English Conventions",
+   "skill": "Form, Structure, and Sense",
+   "difficulty": "medium",
+   "type": "mcq",
+   "passage": "The twins, Rosa and Marco, both play in the school orchestra; ______ instruments are the cello and the violin.",
+   "table": null,
+   "stem": "Which choice completes the text so that it conforms to the conventions of Standard English?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "they're"
+    },
+    {
+     "id": "B",
+     "text": "there"
+    },
+    {
+     "id": "C",
+     "text": "their"
+    },
+    {
+     "id": "D",
+     "text": "its"
+    }
+   ],
+   "answer": "C",
+   "explanation": "The instruments belong to the twins, so the plural possessive pronoun “their” is needed. “They're” means “they are,” “there” refers to a place, and “its” is singular.",
+   "review_note": null
+  },
+  {
+   "id": "t2-rw-m2-easy-23",
+   "number": 23,
+   "domain": "Expression of Ideas",
+   "skill": "Transitions",
+   "difficulty": "easy",
+   "type": "mcq",
+   "passage": "Penguins are birds, and they have feathers and lay eggs like other birds. ______ penguins cannot fly; instead, they use their wings as flippers to swim.",
+   "table": null,
+   "stem": "Which choice completes the text with the most logical transition?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "However,"
+    },
+    {
+     "id": "B",
+     "text": "Therefore,"
+    },
+    {
+     "id": "C",
+     "text": "For example,"
+    },
+    {
+     "id": "D",
+     "text": "Similarly,"
+    }
+   ],
+   "answer": "A",
+   "explanation": "The second sentence names a way penguins differ from other birds, which contrasts with the first sentence's similarities. “However” signals that contrast. The others signal a result, an example, or a similarity.",
+   "review_note": null
+  },
+  {
+   "id": "t2-rw-m2-easy-24",
+   "number": 24,
+   "domain": "Expression of Ideas",
+   "skill": "Transitions",
+   "difficulty": "medium",
+   "type": "mcq",
+   "passage": "To make paper by hand, workers first soak plant fibers in water until they form a thick pulp. ______ they spread the pulp in a thin layer across a screen and press out the water.",
+   "table": null,
+   "stem": "Which choice completes the text with the most logical transition?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "Instead,"
+    },
+    {
+     "id": "B",
+     "text": "In contrast,"
+    },
+    {
+     "id": "C",
+     "text": "Next,"
+    },
+    {
+     "id": "D",
+     "text": "Nevertheless,"
+    }
+   ],
+   "answer": "C",
+   "explanation": "The text describes steps in a process, and spreading the pulp comes after making it, so “Next” fits. The other choices signal a replacement or a contrast.",
+   "review_note": null
+  },
+  {
+   "id": "t2-rw-m2-easy-25",
+   "number": 25,
+   "domain": "Expression of Ideas",
+   "skill": "Rhetorical Synthesis",
+   "difficulty": "easy",
+   "type": "mcq",
+   "passage": "While researching a topic, a student has taken the following notes:\n• The Great Wall of China is a series of walls and fortifications in northern China.\n• Parts of it were built more than 2,000 years ago.\n• Most of the wall that stands today was built during the Ming dynasty (1368–1644).\n• The wall and its branches together stretch more than 20,000 kilometers.",
+   "table": null,
+   "stem": "The student wants to state when most of the wall that stands today was built. Which choice most effectively uses relevant information from the notes to accomplish this goal?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "The Great Wall of China is a series of walls and fortifications."
+    },
+    {
+     "id": "B",
+     "text": "Parts of the Great Wall were built more than 2,000 years ago."
+    },
+    {
+     "id": "C",
+     "text": "Most of the Great Wall that stands today was built during the Ming dynasty, between 1368 and 1644."
+    },
+    {
+     "id": "D",
+     "text": "The Great Wall and its branches stretch more than 20,000 kilometers."
+    }
+   ],
+   "answer": "C",
+   "explanation": "Only the first choice tells when most of the standing wall was built. The second choice gives no date, the third is about only some parts, and the fourth is about length.",
+   "review_note": null
+  },
+  {
+   "id": "t2-rw-m2-easy-26",
+   "number": 26,
+   "domain": "Expression of Ideas",
+   "skill": "Rhetorical Synthesis",
+   "difficulty": "easy",
+   "type": "mcq",
+   "passage": "While researching a topic, a student has taken the following notes:\n• The cheetah is the fastest land animal.\n• It can reach speeds of about 100 kilometers per hour.\n• It can keep up its top speed for only about 30 seconds.\n• The pronghorn, a North American mammal, can reach about 88 kilometers per hour.\n• The pronghorn can run at high speed for several minutes.",
+   "table": null,
+   "stem": "The student wants to contrast the two animals' endurance (how long they can run fast). Which choice most effectively uses relevant information from the notes to accomplish this goal?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "The cheetah can keep up its top speed for only about 30 seconds, but the pronghorn can run at high speed for several minutes."
+    },
+    {
+     "id": "B",
+     "text": "The cheetah, the fastest land animal, can reach about 100 kilometers per hour."
+    },
+    {
+     "id": "C",
+     "text": "The pronghorn is a mammal that lives in North America."
+    },
+    {
+     "id": "D",
+     "text": "The cheetah and the pronghorn can both run faster than 80 kilometers per hour."
+    }
+   ],
+   "answer": "A",
+   "explanation": "Endurance is about how long each animal can run fast. Only the first choice compares those lengths of time. The others discuss top speed, location, or a similarity.",
+   "review_note": null
+  },
+  {
+   "id": "t2-rw-m2-easy-27",
+   "number": 27,
+   "domain": "Expression of Ideas",
+   "skill": "Rhetorical Synthesis",
+   "difficulty": "medium",
+   "type": "mcq",
+   "passage": "While researching a topic, a student has taken the following notes:\n• A rain garden is a shallow garden bed planted in a low spot in a yard.\n• Rainwater from roofs and driveways flows into it.\n• Plants and soil in the garden soak up the water and filter out pollutants.\n• This keeps polluted runoff from flowing into storm drains and, eventually, streams.",
+   "table": null,
+   "stem": "The student wants to explain how rain gardens benefit streams. Which choice most effectively uses relevant information from the notes to accomplish this goal?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "A rain garden is a shallow garden bed planted in a low spot in a yard."
+    },
+    {
+     "id": "B",
+     "text": "By soaking up rainwater and filtering out pollutants, rain gardens keep polluted runoff from reaching storm drains and streams."
+    },
+    {
+     "id": "C",
+     "text": "Rainwater from roofs and driveways flows into rain gardens."
+    },
+    {
+     "id": "D",
+     "text": "Rain gardens are planted in yards, and streams are often found nearby."
+    }
+   ],
+   "answer": "B",
+   "explanation": "The goal is to explain a benefit to streams. Only the first choice connects what the garden does (soaks up and filters water) to that benefit (less polluted runoff reaching streams). The others define a rain garden or describe water flow without the benefit.",
+   "review_note": null
+  }
+ ]
+}

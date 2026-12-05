@@ -1,0 +1,624 @@
+{
+ "section": "math",
+ "module": "m2-hard",
+ "time_minutes": 35,
+ "questions": [
+  {
+   "id": "t2-math-m2-hard-01",
+   "number": 1,
+   "domain": "Algebra",
+   "skill": "Linear equations in one variable",
+   "difficulty": "medium",
+   "type": "spr",
+   "passage": null,
+   "table": null,
+   "stem": "What value of x satisfies the equation x/4 − 3 = x/6 + 1?",
+   "choices": null,
+   "answer": [
+    "48"
+   ],
+   "explanation": "Multiply every term by 12 to clear the fractions: 3x − 36 = 2x + 12. Subtract 2x and add 36: x = 48. Check: 48/4 − 3 = 9 and 48/6 + 1 = 9.",
+   "review_note": null
+  },
+  {
+   "id": "t2-math-m2-hard-02",
+   "number": 2,
+   "domain": "Problem-Solving and Data Analysis",
+   "skill": "Percentages",
+   "difficulty": "medium",
+   "type": "mcq",
+   "passage": null,
+   "table": null,
+   "stem": "A store raises the wholesale price of a lamp by 40% to set its regular price. During a sale, the lamp is sold for 25% off the regular price, for a sale price of $84. What was the wholesale price of the lamp?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "$60"
+    },
+    {
+     "id": "B",
+     "text": "$70"
+    },
+    {
+     "id": "C",
+     "text": "$80"
+    },
+    {
+     "id": "D",
+     "text": "$84"
+    }
+   ],
+   "answer": "C",
+   "explanation": "The sale price is the wholesale price W times 1.40 times 0.75: 1.05W = 84, so W = 84 ÷ 1.05 = $80. Check: $80 × 1.40 = $112, and 75% of $112 is $84.",
+   "review_note": null
+  },
+  {
+   "id": "t2-math-m2-hard-03",
+   "number": 3,
+   "domain": "Algebra",
+   "skill": "Linear equations in two variables",
+   "difficulty": "medium",
+   "type": "mcq",
+   "passage": null,
+   "table": null,
+   "stem": "In the xy-plane, line ℓ is parallel to the line 3x − 4y = 12 and passes through the point (8, 1). What is the y-coordinate of the y-intercept of line ℓ?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "−5"
+    },
+    {
+     "id": "B",
+     "text": "−3"
+    },
+    {
+     "id": "C",
+     "text": "3"
+    },
+    {
+     "id": "D",
+     "text": "5"
+    }
+   ],
+   "answer": "A",
+   "explanation": "Rewrite 3x − 4y = 12 as y = (3/4)x − 3, so the slope is 3/4. Parallel lines have equal slopes: y − 1 = (3/4)(x − 8), so y = (3/4)x − 6 + 1 = (3/4)x − 5. The y-intercept is (0, −5).",
+   "review_note": null
+  },
+  {
+   "id": "t2-math-m2-hard-04",
+   "number": 4,
+   "domain": "Advanced Math",
+   "skill": "Equivalent expressions",
+   "difficulty": "medium",
+   "type": "mcq",
+   "passage": null,
+   "table": null,
+   "stem": "Which expression is equivalent to (x + 3)/(x − 1) − 4/(x − 1), for x ≠ 1?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "1"
+    },
+    {
+     "id": "B",
+     "text": "x − 1"
+    },
+    {
+     "id": "C",
+     "text": "(x + 7)/(x − 1)"
+    },
+    {
+     "id": "D",
+     "text": "(x − 1)/(x + 3)"
+    }
+   ],
+   "answer": "A",
+   "explanation": "The fractions have the same denominator, so subtract the numerators: (x + 3 − 4)/(x − 1) = (x − 1)/(x − 1). Since x ≠ 1, this equals 1.",
+   "review_note": null
+  },
+  {
+   "id": "t2-math-m2-hard-05",
+   "number": 5,
+   "domain": "Geometry and Trigonometry",
+   "skill": "Area and volume",
+   "difficulty": "medium",
+   "type": "mcq",
+   "passage": null,
+   "table": null,
+   "stem": "A sphere has a volume of 36π cubic inches. What is the radius of the sphere, in inches?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "1.5"
+    },
+    {
+     "id": "B",
+     "text": "3"
+    },
+    {
+     "id": "C",
+     "text": "9"
+    },
+    {
+     "id": "D",
+     "text": "27"
+    }
+   ],
+   "answer": "B",
+   "explanation": "V = (4/3)πr³, so (4/3)πr³ = 36π. Divide by π and multiply by 3/4: r³ = 27, so r = 3.",
+   "review_note": null
+  },
+  {
+   "id": "t2-math-m2-hard-06",
+   "number": 6,
+   "domain": "Algebra",
+   "skill": "Systems of two linear equations in two variables",
+   "difficulty": "medium",
+   "type": "spr",
+   "passage": null,
+   "table": null,
+   "stem": "A theater sold 200 tickets for a show. Adult tickets cost $12 each, and student tickets cost $8 each. If the total amount collected was $2,040, how many adult tickets were sold?",
+   "choices": null,
+   "answer": [
+    "110"
+   ],
+   "explanation": "Let a be adult tickets and s student tickets: a + s = 200 and 12a + 8s = 2,040. Substitute s = 200 − a: 12a + 1,600 − 8a = 2,040, so 4a = 440 and a = 110. (Check: 110 × 12 + 90 × 8 = 1,320 + 720 = 2,040.)",
+   "review_note": null
+  },
+  {
+   "id": "t2-math-m2-hard-07",
+   "number": 7,
+   "domain": "Problem-Solving and Data Analysis",
+   "skill": "Ratios, rates, proportional relationships, and units",
+   "difficulty": "medium",
+   "type": "mcq",
+   "passage": null,
+   "table": null,
+   "stem": "A runner completes a 10-kilometer race in 50 minutes. Using 1 mile = 1.6 kilometers, what was the runner's average speed, in miles per hour?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "5.2"
+    },
+    {
+     "id": "B",
+     "text": "7.5"
+    },
+    {
+     "id": "C",
+     "text": "9.6"
+    },
+    {
+     "id": "D",
+     "text": "12"
+    }
+   ],
+   "answer": "B",
+   "explanation": "10 km ÷ 1.6 = 6.25 miles. 50 minutes is 50/60 = 5/6 of an hour. Speed = 6.25 ÷ (5/6) = 6.25 × 6/5 = 7.5 miles per hour. (12 is the speed in kilometers per hour.)",
+   "review_note": null
+  },
+  {
+   "id": "t2-math-m2-hard-08",
+   "number": 8,
+   "domain": "Advanced Math",
+   "skill": "Nonlinear functions",
+   "difficulty": "hard",
+   "type": "mcq",
+   "passage": null,
+   "table": null,
+   "stem": "The function f is defined by f(x) = 2(x − 3)² − 8. Which statement about the graph of y = f(x) in the xy-plane is true?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "Its vertex is (3, −8), and it crosses the x-axis at x = 1 and x = 5."
+    },
+    {
+     "id": "B",
+     "text": "Its vertex is (−3, −8), and it crosses the x-axis at x = −5 and x = −1."
+    },
+    {
+     "id": "C",
+     "text": "Its vertex is (3, −8), and it does not cross the x-axis."
+    },
+    {
+     "id": "D",
+     "text": "Its vertex is (3, 8), and it crosses the x-axis at x = 1 and x = 5."
+    }
+   ],
+   "answer": "A",
+   "explanation": "In vertex form a(x − h)² + k, the vertex is (h, k) = (3, −8). Since a = 2 is positive and the vertex is below the x-axis, the graph crosses it. Solve 2(x − 3)² = 8: (x − 3)² = 4, so x − 3 = ±2, giving x = 1 and x = 5.",
+   "review_note": null
+  },
+  {
+   "id": "t2-math-m2-hard-09",
+   "number": 9,
+   "domain": "Algebra",
+   "skill": "Linear inequalities in one or two variables",
+   "difficulty": "hard",
+   "type": "mcq",
+   "passage": null,
+   "table": null,
+   "stem": "A delivery van can carry at most 2,000 pounds of cargo. It is loaded with x boxes weighing 40 pounds each and y boxes weighing 25 pounds each. If the van must carry at least 10 of the 40-pound boxes, what is the greatest possible number of 25-pound boxes it can carry?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "48"
+    },
+    {
+     "id": "B",
+     "text": "64"
+    },
+    {
+     "id": "C",
+     "text": "70"
+    },
+    {
+     "id": "D",
+     "text": "80"
+    }
+   ],
+   "answer": "B",
+   "explanation": "The weight limit is 40x + 25y ≤ 2,000 with x ≥ 10. To leave the most room for 25-pound boxes, use the fewest 40-pound boxes, x = 10: 400 + 25y ≤ 2,000, so 25y ≤ 1,600 and y ≤ 64.",
+   "review_note": null
+  },
+  {
+   "id": "t2-math-m2-hard-10",
+   "number": 10,
+   "domain": "Problem-Solving and Data Analysis",
+   "skill": "One-variable data: distributions and measures of center and spread",
+   "difficulty": "hard",
+   "type": "mcq",
+   "passage": null,
+   "table": null,
+   "stem": "Data set A: 10, 20, 30, 40, 50\nData set B: 28, 29, 30, 31, 32\nWhich statement about data sets A and B is true?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "The means are equal, and the standard deviation of data set B is greater."
+    },
+    {
+     "id": "B",
+     "text": "The mean of data set A is greater, and the standard deviations are equal."
+    },
+    {
+     "id": "C",
+     "text": "The means are equal, and the standard deviation of data set A is greater."
+    },
+    {
+     "id": "D",
+     "text": "The means are equal, and the standard deviations are equal."
+    }
+   ],
+   "answer": "C",
+   "explanation": "Both sets are symmetric around 30, so both means are 30. Standard deviation measures spread: A's values are spread far from 30, while B's are all within 2 of 30, so A has the greater standard deviation.",
+   "review_note": null
+  },
+  {
+   "id": "t2-math-m2-hard-11",
+   "number": 11,
+   "domain": "Algebra",
+   "skill": "Linear functions",
+   "difficulty": "hard",
+   "type": "spr",
+   "passage": null,
+   "table": null,
+   "stem": "The function f is linear. If f(−1) = 9 and the graph of y = f(x) crosses the x-axis at x = 2, what is the value of f(5)?",
+   "choices": null,
+   "answer": [
+    "-9",
+    "−9"
+   ],
+   "explanation": "The graph passes through (−1, 9) and (2, 0). Slope = (0 − 9) ÷ (2 − (−1)) = −9 ÷ 3 = −3. From x = 2 to x = 5, x increases by 3, so f changes by −3 × 3 = −9: f(5) = 0 − 9 = −9.",
+   "review_note": null
+  },
+  {
+   "id": "t2-math-m2-hard-12",
+   "number": 12,
+   "domain": "Advanced Math",
+   "skill": "Nonlinear equations in one variable and systems of equations in two variables",
+   "difficulty": "hard",
+   "type": "mcq",
+   "passage": null,
+   "table": null,
+   "stem": "x² + y² = 25\ny = x + 1\nWhich ordered pair (x, y) is a solution to the system of equations above?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "(4, 3)"
+    },
+    {
+     "id": "B",
+     "text": "(−3, −4)"
+    },
+    {
+     "id": "C",
+     "text": "(4, 5)"
+    },
+    {
+     "id": "D",
+     "text": "(3, 4)"
+    }
+   ],
+   "answer": "D",
+   "explanation": "Substitute y = x + 1: x² + (x + 1)² = 25, so 2x² + 2x + 1 = 25, 2x² + 2x − 24 = 0, and x² + x − 12 = 0. Factor: (x + 4)(x − 3) = 0, so x = 3 or x = −4. The solutions are (3, 4) and (−4, −3). Only (3, 4) is listed. (Each of the other choices fails y = x + 1.)",
+   "review_note": null
+  },
+  {
+   "id": "t2-math-m2-hard-13",
+   "number": 13,
+   "domain": "Geometry and Trigonometry",
+   "skill": "Right triangles and trigonometry",
+   "difficulty": "hard",
+   "type": "spr",
+   "passage": null,
+   "table": null,
+   "stem": "In right triangle ABC, angle C is the right angle and sin A = 0.6. What is the value of tan B?",
+   "choices": null,
+   "answer": [
+    "4/3",
+    "1.333",
+    "1.334"
+   ],
+   "explanation": "sin A = 0.6 = 3/5, so the side opposite A is 3 and the hypotenuse is 5; the remaining side is 4 (a 3-4-5 triangle). The side opposite A is adjacent to B, and the side adjacent to A is opposite B. So tan B = opposite ÷ adjacent = 4/3.",
+   "review_note": null
+  },
+  {
+   "id": "t2-math-m2-hard-14",
+   "number": 14,
+   "domain": "Problem-Solving and Data Analysis",
+   "skill": "Inference from sample statistics and margin of error",
+   "difficulty": "hard",
+   "type": "mcq",
+   "passage": null,
+   "table": null,
+   "stem": "A polling firm surveyed a random sample of 400 likely voters in a city and estimated that 52% of likely voters support a proposed park, with a margin of error of 4 percentage points. Which statement is most appropriate based on this information?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "Exactly 52% of all likely voters in the city support the park."
+    },
+    {
+     "id": "B",
+     "text": "The park proposal is certain to pass, because 52% is greater than 50%."
+    },
+    {
+     "id": "C",
+     "text": "Surveying a larger random sample would likely produce a larger margin of error."
+    },
+    {
+     "id": "D",
+     "text": "It is plausible that between 48% and 56% of all likely voters in the city support the park."
+    }
+   ],
+   "answer": "D",
+   "explanation": "The margin of error gives a range of plausible values: 52% ± 4% is 48% to 56%. A sample estimate is not exact, the range includes values below 50%, so passage is not certain, and larger samples usually give smaller margins of error, not larger ones.",
+   "review_note": null
+  },
+  {
+   "id": "t2-math-m2-hard-15",
+   "number": 15,
+   "domain": "Advanced Math",
+   "skill": "Equivalent expressions",
+   "difficulty": "hard",
+   "type": "mcq",
+   "passage": null,
+   "table": null,
+   "stem": "If (x² − kx + 12)/(x − 3) = x − 4 for all x ≠ 3, where k is a constant, what is the value of k?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "1"
+    },
+    {
+     "id": "B",
+     "text": "4"
+    },
+    {
+     "id": "C",
+     "text": "7"
+    },
+    {
+     "id": "D",
+     "text": "12"
+    }
+   ],
+   "answer": "C",
+   "explanation": "Multiply both sides by (x − 3): x² − kx + 12 = (x − 3)(x − 4) = x² − 7x + 12. Matching the x terms gives k = 7.",
+   "review_note": null
+  },
+  {
+   "id": "t2-math-m2-hard-16",
+   "number": 16,
+   "domain": "Problem-Solving and Data Analysis",
+   "skill": "Evaluating statistical claims: observational studies and experiments",
+   "difficulty": "hard",
+   "type": "mcq",
+   "passage": null,
+   "table": null,
+   "stem": "A researcher selected 300 students at random from a large high school. She randomly assigned half of them to use a new vocabulary app for one month; the other half did not use the app. At the end of the month, the students who used the app showed significantly greater improvement on a vocabulary test. Which conclusion is best supported by the study?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "Using the app likely causes greater vocabulary improvement for all high school students in the country."
+    },
+    {
+     "id": "B",
+     "text": "No conclusion about cause and effect can be drawn, because the students were not chosen from several schools."
+    },
+    {
+     "id": "C",
+     "text": "Using the app likely causes greater vocabulary improvement for students at this high school."
+    },
+    {
+     "id": "D",
+     "text": "Every student at the school who uses the app will improve more than every student who does not."
+    }
+   ],
+   "answer": "C",
+   "explanation": "Random assignment to groups supports a cause-and-effect conclusion, and random selection from this school lets the result be generalized to this school's students, but not to students everywhere. The study shows an average effect, not a guarantee for every individual.",
+   "review_note": null
+  },
+  {
+   "id": "t2-math-m2-hard-17",
+   "number": 17,
+   "domain": "Geometry and Trigonometry",
+   "skill": "Circles",
+   "difficulty": "hard",
+   "type": "mcq",
+   "passage": null,
+   "table": null,
+   "stem": "In the xy-plane, a circle has center (2, 3), and the point (5, 7) lies on the circle. What is the slope of the line tangent to the circle at (5, 7)?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "−4/3"
+    },
+    {
+     "id": "B",
+     "text": "−3/4"
+    },
+    {
+     "id": "C",
+     "text": "3/4"
+    },
+    {
+     "id": "D",
+     "text": "4/3"
+    }
+   ],
+   "answer": "B",
+   "explanation": "A tangent line is perpendicular to the radius at the point of tangency. The radius from (2, 3) to (5, 7) has slope (7 − 3) ÷ (5 − 2) = 4/3. The perpendicular slope is the negative reciprocal: −3/4.",
+   "review_note": null
+  },
+  {
+   "id": "t2-math-m2-hard-18",
+   "number": 18,
+   "domain": "Advanced Math",
+   "skill": "Nonlinear functions",
+   "difficulty": "hard",
+   "type": "spr",
+   "passage": null,
+   "table": null,
+   "stem": "An app had 1,500 users when it launched, and the number of users triples every 4 months. How many months after launch will the app have 13,500 users?",
+   "choices": null,
+   "answer": [
+    "8"
+   ],
+   "explanation": "13,500 ÷ 1,500 = 9 = 3², so the number of users must triple twice. Each tripling takes 4 months, so it takes 2 × 4 = 8 months.",
+   "review_note": null
+  },
+  {
+   "id": "t2-math-m2-hard-19",
+   "number": 19,
+   "domain": "Geometry and Trigonometry",
+   "skill": "Lines, angles, and triangles",
+   "difficulty": "hard",
+   "type": "mcq",
+   "passage": null,
+   "table": null,
+   "stem": "In triangle ABC, AB = AC, and the measure of angle A is 3 times the measure of angle B. What is the measure of angle A?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "36°"
+    },
+    {
+     "id": "B",
+     "text": "72°"
+    },
+    {
+     "id": "C",
+     "text": "90°"
+    },
+    {
+     "id": "D",
+     "text": "108°"
+    }
+   ],
+   "answer": "D",
+   "explanation": "AB = AC means the angles opposite those sides, angles C and B, are equal. Let angle B = angle C = b. Then angle A = 3b, and 3b + b + b = 180°, so b = 36° and angle A = 108°.",
+   "review_note": null
+  },
+  {
+   "id": "t2-math-m2-hard-20",
+   "number": 20,
+   "domain": "Advanced Math",
+   "skill": "Nonlinear equations in one variable and systems of equations in two variables",
+   "difficulty": "hard",
+   "type": "spr",
+   "passage": null,
+   "table": null,
+   "stem": "What value of x satisfies the equation √(2x + 7) = x + 2?",
+   "choices": null,
+   "answer": [
+    "1"
+   ],
+   "explanation": "Square both sides: 2x + 7 = x² + 4x + 4, so x² + 2x − 3 = 0 and (x + 3)(x − 1) = 0. Check both: x = 1 gives √9 = 3 and 1 + 2 = 3 (works). x = −3 gives √1 = 1 but −3 + 2 = −1 (fails, because a square root cannot be negative). So x = 1.",
+   "review_note": null
+  },
+  {
+   "id": "t2-math-m2-hard-21",
+   "number": 21,
+   "domain": "Algebra",
+   "skill": "Systems of two linear equations in two variables",
+   "difficulty": "hard",
+   "type": "mcq",
+   "passage": null,
+   "table": null,
+   "stem": "3x + ay = 12\nbx + 4y = 16\nIn the system of equations above, a and b are constants. If the system has infinitely many solutions, what is the value of a + b?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "1"
+    },
+    {
+     "id": "B",
+     "text": "4"
+    },
+    {
+     "id": "C",
+     "text": "6"
+    },
+    {
+     "id": "D",
+     "text": "7"
+    }
+   ],
+   "answer": "D",
+   "explanation": "Infinitely many solutions means the second equation is a multiple of the first. The constants give the multiple: 16 ÷ 12 = 4/3. So b = 3 × 4/3 = 4 and 4 = a × 4/3, giving a = 3. Then a + b = 7.",
+   "review_note": null
+  },
+  {
+   "id": "t2-math-m2-hard-22",
+   "number": 22,
+   "domain": "Advanced Math",
+   "skill": "Nonlinear functions",
+   "difficulty": "hard",
+   "type": "mcq",
+   "passage": null,
+   "table": null,
+   "stem": "The function f is defined by f(x) = a(x − 2)(x − 8), where a is a negative constant. Which statement must be true?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "f has a maximum value at x = 5."
+    },
+    {
+     "id": "B",
+     "text": "f has a minimum value at x = 5."
+    },
+    {
+     "id": "C",
+     "text": "f has a maximum value at x = 2."
+    },
+    {
+     "id": "D",
+     "text": "f(0) is greater than 0."
+    }
+   ],
+   "answer": "A",
+   "explanation": "The zeros are x = 2 and x = 8, so the vertex is halfway between, at x = 5. Because a is negative, the parabola opens downward, so the vertex is a maximum. Also f(0) = a(−2)(−8) = 16a, which is negative.",
+   "review_note": null
+  }
+ ]
+}

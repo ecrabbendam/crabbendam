@@ -1,0 +1,919 @@
+{
+ "section": "rw",
+ "module": "m2-hard",
+ "time_minutes": 32,
+ "questions": [
+  {
+   "id": "t2-rw-m2-hard-01",
+   "number": 1,
+   "domain": "Craft and Structure",
+   "skill": "Words in Context",
+   "difficulty": "medium",
+   "type": "mcq",
+   "passage": "Though the mayor's budget proposal was presented as a dramatic overhaul, analysts noted that its changes were largely ______: most departments would see their funding shift by less than two percent.",
+   "table": null,
+   "stem": "Which choice completes the text with the most logical and precise word or phrase?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "sweeping"
+    },
+    {
+     "id": "B",
+     "text": "unprecedented"
+    },
+    {
+     "id": "C",
+     "text": "incremental"
+    },
+    {
+     "id": "D",
+     "text": "controversial"
+    }
+   ],
+   "answer": "C",
+   "explanation": "Changes of less than two percent are small, step-by-step adjustments, which is what “incremental” means. “Though” sets up a contrast with “dramatic overhaul,” so “sweeping” and “unprecedented” would repeat the claim rather than contrast with it, and “controversial” does not describe the size of the changes.",
+   "review_note": null
+  },
+  {
+   "id": "t2-rw-m2-hard-02",
+   "number": 2,
+   "domain": "Craft and Structure",
+   "skill": "Words in Context",
+   "difficulty": "hard",
+   "type": "mcq",
+   "passage": "Biographers have tended to portray the inventor as a solitary genius, but her surviving letters ______ that image: they show her consulting constantly with a wide circle of machinists, chemists, and fellow inventors.",
+   "table": null,
+   "stem": "Which choice completes the text with the most logical and precise word or phrase?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "corroborate"
+    },
+    {
+     "id": "B",
+     "text": "belie"
+    },
+    {
+     "id": "C",
+     "text": "embellish"
+    },
+    {
+     "id": "D",
+     "text": "anticipate"
+    }
+   ],
+   "answer": "B",
+   "explanation": "The letters show constant collaboration, which contradicts the picture of a “solitary genius.” “Belie” means to show something to be false. “Corroborate” (confirm) and “embellish” (add detail to) would support the image, and “anticipate” makes no sense here.",
+   "review_note": null
+  },
+  {
+   "id": "t2-rw-m2-hard-03",
+   "number": 3,
+   "domain": "Craft and Structure",
+   "skill": "Words in Context",
+   "difficulty": "medium",
+   "type": "mcq",
+   "passage": "The committee's decision to postpone the vote was not a sign of indifference, the chair insisted, but a measure of how seriously the members took the question; they simply wanted more time to weigh the evidence.",
+   "table": null,
+   "stem": "As used in the text, what does the word “measure” most nearly mean?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "quantity"
+    },
+    {
+     "id": "B",
+     "text": "regulation"
+    },
+    {
+     "id": "C",
+     "text": "rhythm"
+    },
+    {
+     "id": "D",
+     "text": "indication"
+    }
+   ],
+   "answer": "D",
+   "explanation": "The chair says the delay shows how seriously the members took the question, so “measure” means a sign or “indication.” “Quantity,” “regulation,” and “rhythm” are other meanings of “measure” that do not fit.",
+   "review_note": null
+  },
+  {
+   "id": "t2-rw-m2-hard-04",
+   "number": 4,
+   "domain": "Craft and Structure",
+   "skill": "Words in Context",
+   "difficulty": "hard",
+   "type": "mcq",
+   "passage": "Marine ecologist Tomás Vidal warns against treating a single season of strong salmon returns as proof that the river has recovered; such a result, he argues, may be ______, produced by unusually favorable ocean conditions that are unlikely to repeat.",
+   "table": null,
+   "stem": "Which choice completes the text with the most logical and precise word or phrase?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "inevitable"
+    },
+    {
+     "id": "B",
+     "text": "cumulative"
+    },
+    {
+     "id": "C",
+     "text": "deliberate"
+    },
+    {
+     "id": "D",
+     "text": "anomalous"
+    }
+   ],
+   "answer": "D",
+   "explanation": "Vidal says the good season may be caused by unusual conditions that won't repeat, so it is an exception to the normal pattern: “anomalous.” “Inevitable” and “cumulative” (built up over time) suggest a lasting trend, the opposite of his point, and fish returns are not “deliberate.”",
+   "review_note": null
+  },
+  {
+   "id": "t2-rw-m2-hard-05",
+   "number": 5,
+   "domain": "Craft and Structure",
+   "skill": "Words in Context",
+   "difficulty": "hard",
+   "type": "mcq",
+   "passage": "The novelist's prose is so ______ that readers often overlook how much it accomplishes: in a single plain sentence about a kitchen table, she can reveal a family's poverty, its pride, and a long-buried quarrel.",
+   "table": null,
+   "stem": "Which choice completes the text with the most logical and precise word or phrase?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "ornate"
+    },
+    {
+     "id": "B",
+     "text": "inscrutable"
+    },
+    {
+     "id": "C",
+     "text": "unassuming"
+    },
+    {
+     "id": "D",
+     "text": "verbose"
+    }
+   ],
+   "answer": "C",
+   "explanation": "Readers overlook the prose's power because it seems plain and modest, which is what “unassuming” means. “Ornate” and “verbose” (wordy) contradict the “single plain sentence,” and “inscrutable” (impossible to understand) does not fit prose that clearly reveals so much.",
+   "review_note": null
+  },
+  {
+   "id": "t2-rw-m2-hard-06",
+   "number": 6,
+   "domain": "Craft and Structure",
+   "skill": "Text Structure and Purpose",
+   "difficulty": "hard",
+   "type": "mcq",
+   "passage": "Astronomers have long known that some stars dim briefly at regular intervals, a sign that a planet may be passing in front of them. But a star that dims irregularly poses a puzzle. When the star KIC 8462852 was found to dim by as much as 22 percent at unpredictable times, researchers proposed explanations ranging from swarms of comets to clouds of dust. Later observations showed that the star dimmed more at blue wavelengths than at red ones, a pattern typical of fine dust and inconsistent with a large solid object.",
+   "table": null,
+   "stem": "Which choice best describes the function of the last sentence in the overall structure of the text?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "It introduces a second puzzle unrelated to the star's irregular dimming."
+    },
+    {
+     "id": "B",
+     "text": "It explains why astronomers search for planets by watching for regular dimming."
+    },
+    {
+     "id": "C",
+     "text": "It presents evidence that helps narrow down the possible explanations for the puzzle described earlier."
+    },
+    {
+     "id": "D",
+     "text": "It shows that the explanations proposed by researchers were all incorrect."
+    }
+   ],
+   "answer": "C",
+   "explanation": "The text introduces the puzzle of irregular dimming and lists possible causes. The last sentence reports an observation that fits dust and rules out a large solid object, narrowing the options. It is about the same puzzle, not a new one, and it supports one of the proposed explanations rather than rejecting them all.",
+   "review_note": null
+  },
+  {
+   "id": "t2-rw-m2-hard-07",
+   "number": 7,
+   "domain": "Craft and Structure",
+   "skill": "Text Structure and Purpose",
+   "difficulty": "hard",
+   "type": "mcq",
+   "passage": "The letter lay on the hall table for three days. Each evening Mr. Okafor picked it up, turned it over to look again at the return address, and set it back down exactly where it had been. On the fourth evening his daughter, passing through the hall, noticed that it was gone, and that the small brass letter opener, which had sat untouched in its drawer for years, was lying on the table in its place.",
+   "table": null,
+   "stem": "Which choice best describes the overall structure of the text?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "It describes a family argument and then explains how it was resolved."
+    },
+    {
+     "id": "B",
+     "text": "It introduces a mystery about a missing object and then reveals who took it."
+    },
+    {
+     "id": "C",
+     "text": "It contrasts a character's feelings about a letter with his daughter's feelings about it."
+    },
+    {
+     "id": "D",
+     "text": "It shows a character repeatedly hesitating to do something and then hints, without stating it directly, that he finally did it."
+    }
+   ],
+   "answer": "D",
+   "explanation": "For three evenings Mr. Okafor picks up the letter and puts it back, showing hesitation. On the fourth, the letter is gone and the letter opener is out, suggesting (but not stating) that he finally opened it. There is no argument, no thief is revealed, and the daughter's feelings are never described.",
+   "review_note": null
+  },
+  {
+   "id": "t2-rw-m2-hard-08",
+   "number": 8,
+   "domain": "Craft and Structure",
+   "skill": "Cross-Text Connections",
+   "difficulty": "hard",
+   "type": "mcq",
+   "passage": "Text 1\nEconomist Hannah Lindqvist argues that a city's minimum-wage increase reduced employment at restaurants. She notes that in the year after the increase, the number of restaurant jobs in the city fell by 3 percent.\n\nText 2\nRestaurant employment in the region surrounding the city, where the minimum wage did not change, fell by about 3 percent in the same year, apparently because of a broader economic slowdown. Economists who study minimum-wage policy stress that the effect of such a policy can be judged only by comparing places that adopted it with similar places that did not.",
+   "table": null,
+   "stem": "Based on the texts, how would the economists in Text 2 most likely respond to Lindqvist's argument in Text 1?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "They would agree that the minimum-wage increase caused restaurant employment to fall by 3 percent."
+    },
+    {
+     "id": "B",
+     "text": "They would argue that restaurant employment in the city actually increased after the wage change."
+    },
+    {
+     "id": "C",
+     "text": "They would claim that minimum-wage policies have never affected employment anywhere."
+    },
+    {
+     "id": "D",
+     "text": "They would argue that the decline she cites does not by itself show that the wage increase caused job losses, since a similar decline occurred where wages did not change."
+    }
+   ],
+   "answer": "D",
+   "explanation": "Text 2 shows that a comparable region without a wage change saw the same 3 percent drop, so the decline Lindqvist cites could be explained by the slowdown rather than the wage increase. Text 2 does not deny that the city's jobs fell, and it makes no sweeping claim that wage policies never matter.",
+   "review_note": null
+  },
+  {
+   "id": "t2-rw-m2-hard-09",
+   "number": 9,
+   "domain": "Information and Ideas",
+   "skill": "Central Ideas and Details",
+   "difficulty": "hard",
+   "type": "mcq",
+   "passage": "For decades, ecologists assumed that the tiny shrews of the genus Sorex survive northern winters by eating more to stay warm. Studies of several Sorex species, however, have revealed something stranger: as winter approaches, the shrews' skulls, brains, and some internal organs actually shrink, in some cases by roughly 20 percent, and then partly regrow in spring. Because brain tissue uses a great deal of energy, a smaller body and brain may help the shrews survive when food is scarce.",
+   "table": null,
+   "stem": "Which choice best states the main idea of the text?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "Some shrews appear to cope with winter by temporarily shrinking parts of their bodies, which may reduce the energy they need."
+    },
+    {
+     "id": "B",
+     "text": "Shrews eat more in winter than any other small mammal does."
+    },
+    {
+     "id": "C",
+     "text": "Shrews with larger brains are more likely to survive northern winters."
+    },
+    {
+     "id": "D",
+     "text": "Ecologists have confirmed that shrews survive winter mainly by eating more food."
+    }
+   ],
+   "answer": "A",
+   "explanation": "The text describes a surprising discovery (seasonal shrinking) and suggests why it helps (lower energy needs). It contradicts the old assumption about eating more, and it implies smaller, not larger, brains help in winter.",
+   "review_note": null
+  },
+  {
+   "id": "t2-rw-m2-hard-10",
+   "number": 10,
+   "domain": "Information and Ideas",
+   "skill": "Central Ideas and Details",
+   "difficulty": "hard",
+   "type": "mcq",
+   "passage": "Grandmother had never trusted the new road. When the county finished paving it, she went on taking the old cart track along the river to market, though it added nearly an hour each way. When asked why, she said only that the river had never once moved, whereas the county had already changed its mind about the road twice.",
+   "table": null,
+   "stem": "Based on the text, what is the most likely reason the grandmother continues to use the old cart track?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "She finds that the old cart track is actually faster than the new road."
+    },
+    {
+     "id": "B",
+     "text": "She values the reliability of a familiar route more than the convenience of a faster one."
+    },
+    {
+     "id": "C",
+     "text": "She enjoys looking at the river during her trips to market."
+    },
+    {
+     "id": "D",
+     "text": "She was not allowed to travel on the new road."
+    }
+   ],
+   "answer": "B",
+   "explanation": "Her answer contrasts the unchanging river with the county's changes of plan, showing that she trusts what is steady even though the track takes longer. The text says the track is slower, never mentions the view, and gives no rule against using the road.",
+   "review_note": null
+  },
+  {
+   "id": "t2-rw-m2-hard-11",
+   "number": 11,
+   "domain": "Information and Ideas",
+   "skill": "Command of Evidence (Textual)",
+   "difficulty": "hard",
+   "type": "mcq",
+   "passage": "Anthropologist Keiko Morimoto claims that the spread of rice farming into a region of ancient Japan was driven mainly by migrants who brought the practice with them, rather than by local foragers who learned it from neighbors.",
+   "table": null,
+   "stem": "Which finding, if true, would most directly support Morimoto's claim?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "Rice-farming villages in the region were larger, on average, than the camps of earlier foragers."
+    },
+    {
+     "id": "B",
+     "text": "Foragers in the region had used stone tools for thousands of years before rice farming appeared."
+    },
+    {
+     "id": "C",
+     "text": "Skeletons from the earliest rice-farming villages in the region share genetic markers with populations from the area where rice farming began, markers that are rare in skeletons of earlier local foragers."
+    },
+    {
+     "id": "D",
+     "text": "Rice grown in the region produced more food per acre than any wild plant the foragers had gathered."
+    }
+   ],
+   "answer": "C",
+   "explanation": "If the earliest farmers were genetically related to people from where rice farming started, and unlike earlier local foragers, that points to newcomers bringing farming with them. Village size, older tools, and crop yields don't show who the farmers were.",
+   "review_note": null
+  },
+  {
+   "id": "t2-rw-m2-hard-12",
+   "number": 12,
+   "domain": "Information and Ideas",
+   "skill": "Command of Evidence (Quantitative)",
+   "difficulty": "hard",
+   "type": "mcq",
+   "passage": "A botanist studied whether a species of wildflower produces more seeds when pollinated by bees or by flies. She recorded the average number of seeds per flower at three sites. The botanist concluded that bees are more effective pollinators of the wildflower than flies are, regardless of site.",
+   "table": {
+    "title": "Average Seeds per Flower by Pollinator",
+    "headers": [
+     "Site",
+     "Bee-pollinated",
+     "Fly-pollinated"
+    ],
+    "rows": [
+     [
+      "Site 1",
+      "34",
+      "21"
+     ],
+     [
+      "Site 2",
+      "29",
+      "24"
+     ],
+     [
+      "Site 3",
+      "41",
+      "18"
+     ]
+    ]
+   },
+   "stem": "Which choice best describes data from the table that support the botanist's conclusion?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "Flowers pollinated by bees at Site 3 produced more seeds on average than flowers pollinated by flies at Site 1."
+    },
+    {
+     "id": "B",
+     "text": "Flowers pollinated by flies produced the most seeds on average at Site 2."
+    },
+    {
+     "id": "C",
+     "text": "At each of the three sites, flowers pollinated by bees produced more seeds on average than flowers pollinated by flies."
+    },
+    {
+     "id": "D",
+     "text": "The average number of seeds produced by bee-pollinated flowers was highest at Site 3."
+    }
+   ],
+   "answer": "C",
+   "explanation": "The conclusion says bees are better “regardless of site,” so the data must show bees ahead at every site: 34 vs. 21, 29 vs. 24, and 41 vs. 18. Comparing different sites (the second choice) mixes the effect of site with the effect of pollinator, and the other choices describe only one group.",
+   "review_note": null
+  },
+  {
+   "id": "t2-rw-m2-hard-13",
+   "number": 13,
+   "domain": "Information and Ideas",
+   "skill": "Command of Evidence (Quantitative)",
+   "difficulty": "hard",
+   "type": "mcq",
+   "passage": "Researchers surveyed library visitors about why they came. A city planner argues that the library's role as a place to use free internet service and computers has grown more important over time, while its role as a place to borrow books has become less central. ______",
+   "table": {
+    "title": "Main Reason for Visiting the Library (percent of visitors)",
+    "headers": [
+     "Reason",
+     "2010",
+     "2025"
+    ],
+    "rows": [
+     [
+      "Borrow books",
+      "61",
+      "39"
+     ],
+     [
+      "Use computers or internet",
+      "18",
+      "37"
+     ],
+     [
+      "Attend events",
+      "21",
+      "24"
+     ]
+    ]
+   },
+   "stem": "Which choice most effectively uses data from the table to complete the text?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "From 2010 to 2025, the percentage of visitors who came mainly to use computers or internet service rose from 18% to 37%, while the percentage who came mainly to borrow books fell from 61% to 39%."
+    },
+    {
+     "id": "B",
+     "text": "In 2025, 39% of visitors came mainly to borrow books."
+    },
+    {
+     "id": "C",
+     "text": "In both 2010 and 2025, some visitors came mainly to attend events."
+    },
+    {
+     "id": "D",
+     "text": "From 2010 to 2025, the percentage of visitors who came mainly to attend events rose from 21% to 24%."
+    }
+   ],
+   "answer": "A",
+   "explanation": "The planner makes two claims: internet and computer use grew, and book borrowing became less central. Only the first choice shows both trends with the right numbers. The others describe one year or the events category, which the planner's argument does not concern.",
+   "review_note": null
+  },
+  {
+   "id": "t2-rw-m2-hard-14",
+   "number": 14,
+   "domain": "Information and Ideas",
+   "skill": "Inferences",
+   "difficulty": "hard",
+   "type": "mcq",
+   "passage": "Bowerbirds of Australia and New Guinea build elaborate structures, called bowers, and decorate them with colorful objects to attract mates. Researchers studying one species found that males arrange the objects in front of their bowers from smallest to largest, moving away from the bower's entrance. To a female standing in the entrance, this arrangement makes the court look smaller and more uniform than it really is, an effect similar to a technique called forced perspective. Males whose courts showed the most consistent size gradient mated more often, suggesting that ______",
+   "table": null,
+   "stem": "Which choice most logically completes the text?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "females may favor males that create a particular visual effect with their arrangements."
+    },
+    {
+     "id": "B",
+     "text": "females choose mates based mainly on the number of objects in a bower."
+    },
+    {
+     "id": "C",
+     "text": "males learn the arrangement technique by watching other males."
+    },
+    {
+     "id": "D",
+     "text": "the size of a male's bower is the most important factor in attracting females."
+    }
+   ],
+   "answer": "A",
+   "explanation": "Males with the most consistent gradients, the ones producing the strongest illusion, mated more often, which suggests that females respond to that visual effect. The text says nothing about the number of objects, how males learn, or the size of the bower itself.",
+   "review_note": null
+  },
+  {
+   "id": "t2-rw-m2-hard-15",
+   "number": 15,
+   "domain": "Information and Ideas",
+   "skill": "Inferences",
+   "difficulty": "hard",
+   "type": "mcq",
+   "passage": "A historian examining shipping records from a seventeenth-century port noticed that cargoes of a particular dye, imported from overseas, were recorded at high prices until 1652, after which the recorded prices fell by more than half within two years. Other imported goods showed no similar change. Letters from the period mention that, in 1651, chemists in a nearby city had begun producing a cheaper substitute for the dye from a local plant. These records most strongly suggest that ______",
+   "table": null,
+   "stem": "Which choice most logically completes the text?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "the port stopped importing goods from overseas after 1652."
+    },
+    {
+     "id": "B",
+     "text": "the price of all imported goods fell sharply after 1652."
+    },
+    {
+     "id": "C",
+     "text": "the locally produced substitute was more expensive than the imported dye."
+    },
+    {
+     "id": "D",
+     "text": "competition from the locally produced substitute may have driven down the price of the imported dye."
+    }
+   ],
+   "answer": "D",
+   "explanation": "The price of only this dye dropped, and the drop followed soon after a cheaper substitute appeared nearby. That timing suggests the substitute pushed the price down. Other goods did not change, imports continued (prices were still recorded), and the substitute is described as cheaper.",
+   "review_note": null
+  },
+  {
+   "id": "t2-rw-m2-hard-16",
+   "number": 16,
+   "domain": "Standard English Conventions",
+   "skill": "Boundaries",
+   "difficulty": "hard",
+   "type": "mcq",
+   "passage": "In 1936, photographer Dorothea Lange took a picture of a mother and her children in a California pea pickers' ______ known as Migrant Mother, the image became one of the most famous photographs of the Great Depression.",
+   "table": null,
+   "stem": "Which choice completes the text so that it conforms to the conventions of Standard English?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "camp, now"
+    },
+    {
+     "id": "B",
+     "text": "camp. Now"
+    },
+    {
+     "id": "C",
+     "text": "camp now"
+    },
+    {
+     "id": "D",
+     "text": "camp; and now"
+    }
+   ],
+   "answer": "B",
+   "explanation": "“Now known as Migrant Mother, the image became ...” is a separate sentence, so a period is needed after “camp.” A comma creates a comma splice, no punctuation creates a run-on, and a semicolon followed by “and” is not standard.",
+   "review_note": null
+  },
+  {
+   "id": "t2-rw-m2-hard-17",
+   "number": 17,
+   "domain": "Standard English Conventions",
+   "skill": "Boundaries",
+   "difficulty": "hard",
+   "type": "mcq",
+   "passage": "Volcanologists monitor several warning signs before an eruption: swarms of small ______ which can indicate that magma is moving underground; changes in the shape of the ground surface; and increases in the release of gases such as sulfur dioxide.",
+   "table": null,
+   "stem": "Which choice completes the text so that it conforms to the conventions of Standard English?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "earthquakes,"
+    },
+    {
+     "id": "B",
+     "text": "earthquakes;"
+    },
+    {
+     "id": "C",
+     "text": "earthquakes:"
+    },
+    {
+     "id": "D",
+     "text": "earthquakes"
+    }
+   ],
+   "answer": "A",
+   "explanation": "This is a list whose items are separated by semicolons because the items contain commas. Within the first item, “which can indicate ...” is a nonrestrictive clause and is set off by a comma. A semicolon here would end the first item too early, a colon cannot introduce the clause, and no comma runs the clause into “earthquakes.”",
+   "review_note": null
+  },
+  {
+   "id": "t2-rw-m2-hard-18",
+   "number": 18,
+   "domain": "Standard English Conventions",
+   "skill": "Boundaries",
+   "difficulty": "hard",
+   "type": "mcq",
+   "passage": "Mathematician Katherine Johnson's calculations were so trusted ______ before his 1962 orbital flight, astronaut John Glenn reportedly asked that she personally check the numbers produced by NASA's new electronic computers.",
+   "table": null,
+   "stem": "Which choice completes the text so that it conforms to the conventions of Standard English?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "that,"
+    },
+    {
+     "id": "B",
+     "text": "that:"
+    },
+    {
+     "id": "C",
+     "text": "that;"
+    },
+    {
+     "id": "D",
+     "text": "that"
+    }
+   ],
+   "answer": "D",
+   "explanation": "“So trusted that” forms a single construction: the “that” clause completes “so trusted.” Punctuation directly after “that” would separate it from the clause it introduces. (“Before his 1962 orbital flight” is an introductory phrase inside the “that” clause, and it is followed by its own comma.)",
+   "review_note": null
+  },
+  {
+   "id": "t2-rw-m2-hard-19",
+   "number": 19,
+   "domain": "Standard English Conventions",
+   "skill": "Boundaries",
+   "difficulty": "hard",
+   "type": "mcq",
+   "passage": "The cosmic microwave ______ faint radiation left over from the early universe—has been mapped in remarkable detail by satellites such as the European Space Agency's Planck.",
+   "table": null,
+   "stem": "Which choice completes the text so that it conforms to the conventions of Standard English?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "background—"
+    },
+    {
+     "id": "B",
+     "text": "background,"
+    },
+    {
+     "id": "C",
+     "text": "background:"
+    },
+    {
+     "id": "D",
+     "text": "background"
+    }
+   ],
+   "answer": "A",
+   "explanation": "“Faint radiation left over from the early universe” is extra information about the subject, and it ends with a dash. A supplementary element must begin and end with the same punctuation, so a dash is needed before it too. A comma would not match the closing dash, a colon cannot interrupt a subject and its verb, and no punctuation runs the description into the subject.",
+   "review_note": null
+  },
+  {
+   "id": "t2-rw-m2-hard-20",
+   "number": 20,
+   "domain": "Standard English Conventions",
+   "skill": "Form, Structure, and Sense",
+   "difficulty": "hard",
+   "type": "mcq",
+   "passage": "The results of the survey, which was conducted over three months and included responses from more than 4,000 households in twelve ______ that most families now get local news primarily from social media.",
+   "table": null,
+   "stem": "Which choice completes the text so that it conforms to the conventions of Standard English?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "counties, suggests"
+    },
+    {
+     "id": "B",
+     "text": "counties suggest"
+    },
+    {
+     "id": "C",
+     "text": "counties, suggest"
+    },
+    {
+     "id": "D",
+     "text": "counties, suggesting"
+    }
+   ],
+   "answer": "C",
+   "explanation": "The subject is “results” (plural), so the verb is the plural “suggest.” The clause “which was ... counties” begins with a comma, so it must also end with one. “Suggests” is singular, and “suggesting” leaves the sentence with no main verb.",
+   "review_note": null
+  },
+  {
+   "id": "t2-rw-m2-hard-21",
+   "number": 21,
+   "domain": "Standard English Conventions",
+   "skill": "Form, Structure, and Sense",
+   "difficulty": "medium",
+   "type": "mcq",
+   "passage": "Neither the coach nor the players ______ expected the rain delay to last more than an hour.",
+   "table": null,
+   "stem": "Which choice completes the text so that it conforms to the conventions of Standard English?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "has"
+    },
+    {
+     "id": "B",
+     "text": "had"
+    },
+    {
+     "id": "C",
+     "text": "was"
+    },
+    {
+     "id": "D",
+     "text": "is"
+    }
+   ],
+   "answer": "B",
+   "explanation": "With “neither ... nor,” the verb agrees with the nearer subject, “players,” which is plural. “Had” works with a plural subject. “Has,” “was,” and “is” are singular, and “was” or “is” also would not form a grammatical verb with “expected.”",
+   "review_note": null
+  },
+  {
+   "id": "t2-rw-m2-hard-22",
+   "number": 22,
+   "domain": "Standard English Conventions",
+   "skill": "Form, Structure, and Sense",
+   "difficulty": "hard",
+   "type": "mcq",
+   "passage": "Among the earliest known writing systems is cuneiform, which scribes in ancient Mesopotamia pressed into wet clay tablets with a reed. Thousands of these tablets survive, and scholars reading ______ have learned about everything from grain taxes to medical remedies.",
+   "table": null,
+   "stem": "Which choice completes the text so that it conforms to the conventions of Standard English?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "them"
+    },
+    {
+     "id": "B",
+     "text": "it"
+    },
+    {
+     "id": "C",
+     "text": "this"
+    },
+    {
+     "id": "D",
+     "text": "that"
+    }
+   ],
+   "answer": "A",
+   "explanation": "The pronoun refers to “tablets,” which is plural, so the plural pronoun “them” is needed. “It,” “this,” and “that” are singular and would point vaguely to “cuneiform” or the clay instead.",
+   "review_note": null
+  },
+  {
+   "id": "t2-rw-m2-hard-23",
+   "number": 23,
+   "domain": "Expression of Ideas",
+   "skill": "Transitions",
+   "difficulty": "hard",
+   "type": "mcq",
+   "passage": "Early critics praised the poet's first collection for its vivid descriptions of rural life. Her later work, by contrast, received little attention during her lifetime. ______ it is this later work, with its spare language and its focus on loss, that most scholars today consider her finest achievement.",
+   "table": null,
+   "stem": "Which choice completes the text with the most logical transition?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "Yet"
+    },
+    {
+     "id": "B",
+     "text": "Thus,"
+    },
+    {
+     "id": "C",
+     "text": "Moreover,"
+    },
+    {
+     "id": "D",
+     "text": "Likewise,"
+    }
+   ],
+   "answer": "A",
+   "explanation": "The later work was ignored at first but is now considered her finest, which is a surprising reversal. “Yet” signals that contrast. “Thus” signals a result, “Moreover” adds a similar point, and “Likewise” signals a similarity.",
+   "review_note": null
+  },
+  {
+   "id": "t2-rw-m2-hard-24",
+   "number": 24,
+   "domain": "Expression of Ideas",
+   "skill": "Transitions",
+   "difficulty": "hard",
+   "type": "mcq",
+   "passage": "Many coastal cities have built seawalls to protect against flooding. Seawalls can block storm surges, but they often cause beaches in front of them to wash away and can redirect waves toward neighboring areas. ______ some cities have begun restoring salt marshes and oyster reefs, which absorb wave energy while preserving the shoreline.",
+   "table": null,
+   "stem": "Which choice completes the text with the most logical transition?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "Similarly,"
+    },
+    {
+     "id": "B",
+     "text": "In other words,"
+    },
+    {
+     "id": "C",
+     "text": "For this reason,"
+    },
+    {
+     "id": "D",
+     "text": "For example,"
+    }
+   ],
+   "answer": "C",
+   "explanation": "The drawbacks of seawalls described in the second sentence explain why cities would try another approach, so the third sentence is a result: “For this reason.” Restoring marshes is not similar to, a restatement of, or an example of seawalls' drawbacks.",
+   "review_note": null
+  },
+  {
+   "id": "t2-rw-m2-hard-25",
+   "number": 25,
+   "domain": "Expression of Ideas",
+   "skill": "Rhetorical Synthesis",
+   "difficulty": "hard",
+   "type": "mcq",
+   "passage": "While researching a topic, a student has taken the following notes:\n• Most plants make food through photosynthesis, using green chlorophyll.\n• Dodder is a parasitic plant with almost no chlorophyll.\n• A dodder seedling must find a host plant within a few days or it dies.\n• In a 2006 study, researchers found that dodder seedlings grow toward chemicals released by tomato plants.\n• Seedlings grew toward tomato plants more often than toward wheat plants, which suggests they can tell potential hosts apart.",
+   "table": null,
+   "stem": "The student wants to present the significance of the 2006 study's findings to an audience unfamiliar with dodder. Which choice most effectively uses relevant information from the notes to accomplish this goal?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "In a 2006 study, dodder seedlings grew toward tomato plants more often than toward wheat plants."
+    },
+    {
+     "id": "B",
+     "text": "Dodder, a parasitic plant that must find a host within days, appears to locate hosts by sensing chemicals: a 2006 study found that its seedlings grow toward tomato plants and even favor them over wheat."
+    },
+    {
+     "id": "C",
+     "text": "Dodder is a parasitic plant that has almost no chlorophyll, unlike most plants."
+    },
+    {
+     "id": "D",
+     "text": "Most plants make food using chlorophyll, but dodder has almost none and must find a host plant."
+    }
+   ],
+   "answer": "B",
+   "explanation": "An unfamiliar audience needs to know what dodder is and why finding a host matters; the significance is that the seedlings sense chemicals and can tell hosts apart. The first choice gives all of that. The second gives results without explaining dodder or why they matter, and the last two never mention the study.",
+   "review_note": null
+  },
+  {
+   "id": "t2-rw-m2-hard-26",
+   "number": 26,
+   "domain": "Expression of Ideas",
+   "skill": "Rhetorical Synthesis",
+   "difficulty": "hard",
+   "type": "mcq",
+   "passage": "While researching a topic, a student has taken the following notes:\n• Zora Neale Hurston was an American writer and anthropologist.\n• She studied anthropology at Barnard College with Franz Boas.\n• In the late 1920s and 1930s, she traveled through the American South and the Caribbean collecting folktales, songs, and other traditions.\n• Her 1935 book Mules and Men presents folklore she collected in Florida and Louisiana.\n• Her novel Their Eyes Were Watching God (1937) draws on the speech patterns she recorded during this research.",
+   "table": null,
+   "stem": "The student wants to emphasize how Hurston's anthropological research shaped her fiction. Which choice most effectively uses relevant information from the notes to accomplish this goal?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "Hurston, who studied anthropology with Franz Boas, published Mules and Men in 1935."
+    },
+    {
+     "id": "B",
+     "text": "Hurston's novel Their Eyes Were Watching God (1937) draws on the speech patterns she recorded while collecting folklore in the American South."
+    },
+    {
+     "id": "C",
+     "text": "In the late 1920s and 1930s, Hurston traveled through the South and the Caribbean collecting folktales and songs."
+    },
+    {
+     "id": "D",
+     "text": "Mules and Men presents folklore that Hurston collected in Florida and Louisiana."
+    }
+   ],
+   "answer": "B",
+   "explanation": "The goal links research to fiction. Only the first choice names a novel and explains what it took from her research. The others describe her training, travels, or a nonfiction book without connecting them to her fiction.",
+   "review_note": null
+  },
+  {
+   "id": "t2-rw-m2-hard-27",
+   "number": 27,
+   "domain": "Expression of Ideas",
+   "skill": "Rhetorical Synthesis",
+   "difficulty": "hard",
+   "type": "mcq",
+   "passage": "While researching a topic, a student has taken the following notes:\n• Traditional concrete is made with Portland cement.\n• Producing Portland cement releases large amounts of carbon dioxide.\n• Cement production accounts for roughly 8 percent of global carbon dioxide emissions.\n• Some engineers are testing concrete that replaces part of the cement with fly ash, a by-product of burning coal.\n• Replacing cement with fly ash can lower the carbon dioxide emissions of producing concrete.",
+   "table": null,
+   "stem": "The student wants to explain why engineers are testing alternatives to traditional concrete. Which choice most effectively uses relevant information from the notes to accomplish this goal?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "Fly ash is a by-product of burning coal that some engineers are adding to concrete."
+    },
+    {
+     "id": "B",
+     "text": "Because producing the Portland cement in traditional concrete releases so much carbon dioxide, about 8 percent of global emissions, engineers are testing mixes that replace some cement with materials such as fly ash."
+    },
+    {
+     "id": "C",
+     "text": "Traditional concrete is made with Portland cement, which is used around the world."
+    },
+    {
+     "id": "D",
+     "text": "Cement production accounts for roughly 8 percent of global carbon dioxide emissions."
+    }
+   ],
+   "answer": "B",
+   "explanation": "To explain why engineers test alternatives, the sentence must give the problem (high emissions from cement) and connect it to the response (replacing cement with fly ash). Only the first choice does both. The others give one fact without the reason.",
+   "review_note": null
+  }
+ ]
+}
