@@ -1,4 +1,3 @@
-<!doctype html><html><head><meta charset=utf8><meta name=viewport content="width=device-width,initial-scale=1,viewport-fit=cover"><style>:root{color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}html{scroll-padding-top:env(safe-area-inset-top,0px)}body{margin:0;padding:0;font:14px -apple-system,BlinkMacSystemFont,sans-serif;background:#fff;color:#000}img{max-width:100%}[hidden]:not([hidden=until-found i]){display:none!important}</style></head><body>
 <title>Nathan's SAT Practice</title>
 <meta name="claude:viewport-fit-sides" content="cover">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -316,17 +315,30 @@ const LS = {
 const K_RUN="satp-run-v1", K_HIST="satp-history-v1";
 
 /* ---------- Bank loading ---------- */
-let BANK=null, BANK_SOURCE="sample";
+/* Each practice test is a folder of question files published beside the page. */
+const TESTS=[{id:"1",name:"Practice Test 1",dir:"questions/"},{id:"2",name:"Practice Test 2",dir:"questions/test2/"}];
+const K_TEST="satp-test-v1";
+let BANKS={}, BANK=null, BANK_SOURCE="sample", TEST_ID="1";
+async function loadOne(dir){
+  const get=async p=>{const r=await fetch(dir+p+".json",{cache:"no-store"});if(!r.ok)throw new Error(p);return r.json();};
+  const out={};
+  out.manifest=await get("manifest").catch(()=>({}));
+  const mods=await Promise.all(MODULE_FILES.map(get));
+  MODULE_FILES.forEach((f,i)=>{out[f]=mods[i];});
+  for(const f of MODULE_FILES){if(!out[f]||!Array.isArray(out[f].questions)||!out[f].questions.length)throw new Error("empty "+f);}
+  return out;
+}
 async function loadBank(){
-  try{
-    const get=async p=>{const r=await fetch("questions/"+p+".json",{cache:"no-store"});if(!r.ok)throw new Error(p);return r.json();};
-    const out={};
-    out.manifest=await get("manifest").catch(()=>({}));
-    const mods=await Promise.all(MODULE_FILES.map(get));
-    MODULE_FILES.forEach((f,i)=>{out[f]=mods[i];});
-    for(const f of MODULE_FILES){if(!out[f]||!Array.isArray(out[f].questions)||!out[f].questions.length)throw new Error("empty "+f);}
-    BANK=out;BANK_SOURCE="full";
-  }catch(e){BANK=SAMPLE;BANK_SOURCE="sample";}
+  const res=await Promise.all(TESTS.map(t=>loadOne(t.dir).catch(()=>null)));
+  TESTS.forEach((t,i)=>{if(res[i])BANKS[t.id]=res[i];});
+  const pref=LS.get(K_TEST,"1");
+  selectTest(BANKS[pref]?pref:(Object.keys(BANKS)[0]||"1"));
+}
+function availableTests(){return TESTS.filter(t=>BANKS[t.id]);}
+function testName(id){const t=TESTS.find(t=>t.id===id);return t?t.name:"Practice Test "+id;}
+function selectTest(id){
+  if(BANKS[id]){BANK=BANKS[id];BANK_SOURCE="full";TEST_ID=id;}
+  else{BANK=SAMPLE;BANK_SOURCE="sample";TEST_ID=id;}
 }
 function routeThreshold(){
   const m=BANK.manifest||{};
@@ -376,7 +388,7 @@ let tickH=null;
 
 function newRun(mode,timed){
   const secs=mode==="full"?["rw","math"]:[mode];
-  return {mode,timed,secs,secIdx:0,modIdx:0,phase:"intro",route:{},mods:{},cur:0,startedAt:Date.now(),breakEndAt:null,bankSource:BANK_SOURCE};
+  return {mode,timed,secs,secIdx:0,modIdx:0,phase:"intro",route:{},mods:{},cur:0,startedAt:Date.now(),breakEndAt:null,bankSource:BANK_SOURCE,testId:TEST_ID};
 }
 function curSec(){return run.secs[run.secIdx];}
 function curModKey(){const s=curSec();return run.modIdx===0?s+"-m1":s+"-"+run.route[s];}
@@ -413,7 +425,7 @@ function finishRun(){
   run.phase="results"; run.finishedAt=Date.now();
   const res=computeResults();
   const hist=LS.get(K_HIST,[]);
-  hist.unshift({at:run.finishedAt,mode:run.mode,total:res.total,rw:res.sec.rw&&res.sec.rw.score,math:res.sec.math&&res.sec.math.score,sample:run.bankSource!=="full"});
+  hist.unshift({at:run.finishedAt,mode:run.mode,total:res.total,rw:res.sec.rw&&res.sec.rw.score,math:res.sec.math&&res.sec.math.score,sample:run.bankSource!=="full",test:run.testId||"1"});
   LS.set(K_HIST,hist.slice(0,20));
   save(); render();
 }
@@ -491,10 +503,13 @@ function viewHome(){
   return `<div class="wrap">
   <header class="hero">
     <div class="eyebrow">Digital SAT practice</div>
-    <h1>Nathan's SAT practice test</h1>
+    <h1>Nathan's SAT practice tests</h1>
     <p>Two sections, each split into two timed modules. How you do on the first module decides whether the second module is easier or harder, just like the real test. You get a scaled score from 200 to 800 for each section at the end, plus every answer explained.</p>
   </header>
   ${sample?`<div class="banner"><b>Sample questions loaded.</b> The full question set (27 per Reading and Writing module, 22 per Math module) is still being written. For now each module has ${counts[0]} to ${Math.max(...counts)} questions and the timer is shortened to match.</div>`:""}
+  ${availableTests().length>1?`<section class="panel" style="display:flex;flex-direction:column;gap:10px"><h2 style="font-size:18px">Choose a practice test</h2>
+    <div class="filters" role="group" aria-label="Practice test">${availableTests().map(t=>`<button class="btn" data-test="${t.id}" aria-pressed="${t.id===TEST_ID}">${esc(t.name)}${hist.some(h=>(h.test||"1")===t.id&&!h.sample)?' <span class="tag good" style="margin-left:4px">taken</span>':""}</button>`).join("")}</div>
+    <p class="note" style="margin:0">Each test has its own questions, so taking a different one gives a fresh measure of where you stand.</p></section>`:""}
   <div class="choices">
     <button class="choice-card" data-start="full"><span class="eyebrow">Full test</span><h3>Both sections</h3><span class="meta">Reading and Writing, 10-minute break, then Math</span></button>
     <button class="choice-card" data-start="rw"><span class="eyebrow">One section</span><h3>Reading and Writing</h3><span class="meta">2 modules, 32 minutes each</span></button>
@@ -506,11 +521,12 @@ function viewHome(){
     ${structureTable()}
     <p class="note" style="margin:0">Source: College Board's SAT structure page. Module 1 of each section mixes easy, medium, and hard questions; module 2 is easier or harder depending on module 1. A calculator is allowed for all of Math.</p>
   </section>
-  ${hist.length?`<section class="panel"><h2 style="font-size:18px;margin-bottom:8px">Your recent scores</h2><ul class="history">${hist.map(h=>`<li><span>${new Date(h.at).toLocaleDateString(undefined,{month:"short",day:"numeric"})} · ${h.mode==="full"?"Full test":h.mode==="rw"?"Reading and Writing":"Math"}${h.sample?' <span class="tag flag">sample</span>':""}</span><span class="num">${h.total!=null?"<b>"+h.total+"</b> · ":""}${h.rw!=null?"R&W "+h.rw:""}${h.rw!=null&&h.math!=null?" · ":""}${h.math!=null?"Math "+h.math:""}</span></li>`).join("")}</ul><p class="note" style="margin:8px 0 0">Saved only in this browser.</p></section>`:""}
+  ${hist.length?`<section class="panel"><h2 style="font-size:18px;margin-bottom:8px">Your recent scores</h2><ul class="history">${hist.map(h=>`<li><span>${new Date(h.at).toLocaleDateString(undefined,{month:"short",day:"numeric"})} · ${h.sample?"":esc(testName(h.test||"1"))+" · "}${h.mode==="full"?"Full test":h.mode==="rw"?"Reading and Writing":"Math"}${h.sample?' <span class="tag flag">sample</span>':""}</span><span class="num">${h.total!=null?"<b>"+h.total+"</b> · ":""}${h.rw!=null?"R&W "+h.rw:""}${h.rw!=null&&h.math!=null?" · ":""}${h.math!=null?"Math "+h.math:""}</span></li>`).join("")}</ul><p class="note" style="margin:8px 0 0">Saved only in this browser.</p></section>`:""}
   <p class="note">Scores here are estimates. The real SAT uses a scoring model College Board doesn't publish, so treat these as a guide to progress, not a prediction.</p>
   </div>`;
 }
 function bindHome(){
+  document.querySelectorAll("[data-test]").forEach(b=>b.onclick=()=>{selectTest(b.dataset.test);LS.set(K_TEST,TEST_ID);render();});
   document.querySelectorAll("[data-start]").forEach(b=>b.onclick=()=>{
     const timed=$("#opt-timed").checked;
     run=newRun(b.dataset.start,timed);save();render();window.scrollTo(0,0);
@@ -761,7 +777,7 @@ function viewResults(){
       </tbody></table></div></section>`;
   }).join("");
   return `<div class="wrap">
-    <div><div class="eyebrow">${run.bankSource!=="full"?"Sample set · ":""}${new Date(run.finishedAt||Date.now()).toLocaleDateString(undefined,{weekday:"long",month:"long",day:"numeric"})}</div><h1 style="font-size:28px;margin-top:4px">Your results</h1></div>
+    <div><div class="eyebrow">${run.bankSource!=="full"?"Sample set · ":esc(testName(run.testId||"1"))+" · "}${new Date(run.finishedAt||Date.now()).toLocaleDateString(undefined,{weekday:"long",month:"long",day:"numeric"})}</div><h1 style="font-size:28px;margin-top:4px">Your results</h1></div>
     <div class="bigscore">${boxes.join("")}</div>
     <p class="note" style="margin:0">Estimated score. Each correct answer earns points by difficulty (easy 1, medium 2, hard 3), scaled so a perfect run through the harder module 2 gives 800. College Board's real model isn't public.</p>
     ${detail}
@@ -904,7 +920,11 @@ function snapshot(){return {run,calc};}
 async function start(data){
   await loadBank();
   const saved=(data&&data.run)||LS.get(K_RUN,null);
-  if(saved&&saved.bankSource===BANK_SOURCE&&saved.phase){run=saved;}
+  if(saved&&saved.phase){
+    const tid=saved.testId||"1";
+    const src=BANKS[tid]?"full":"sample";
+    if(saved.bankSource===src){selectTest(tid);run=saved;}
+  }
   if(data&&data.calc)calc=data.calc;
   // If a timed module expired while the page was closed, submit it now.
   if(run&&run.phase==="test"&&run.timed){const ms=modState(curModKey());if(ms.endAt&&ms.endAt<Date.now()){submitModule();return;}}
@@ -914,5 +934,3 @@ window.claude?.hot?.snapshot?.(snapshot);
 window.claude?.hot?.ready ? window.claude.hot.ready(start) : start(window.claude?.hot?.data ?? {});
 })();
 </script>
-
-</body></html>
