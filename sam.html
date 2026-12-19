@@ -330,7 +330,7 @@
   @keyframes slide-in { from { transform: translateX(32px); } to { transform: none; } }
   @keyframes slide-up { from { transform: translateY(32px); } to { transform: none; } }
   @keyframes pop-in { from { opacity: 0; transform: translateY(14px) scale(0.985); } to { opacity: 1; transform: none; } }
-  .sheet { width: min(1080px, 100%); max-height: 100%; background: var(--paper); border: 1px solid var(--line); border-radius: 8px; box-shadow: 0 24px 64px rgba(29, 35, 43, 0.28); overflow: hidden; display: flex; flex-direction: column; animation: pop-in .25s cubic-bezier(0.22, 1, 0.36, 1); }
+  .sheet { width: min(1240px, 100%); max-height: 100%; background: var(--paper); border: 1px solid var(--line); border-radius: 8px; box-shadow: 0 24px 64px rgba(29, 35, 43, 0.28); overflow: hidden; display: flex; flex-direction: column; animation: pop-in .25s cubic-bezier(0.22, 1, 0.36, 1); }
   .sheet-head { display: flex; align-items: flex-start; justify-content: space-between; gap: 20px; padding: 28px 44px 22px; border-bottom: 1px solid var(--line); }
   .sheet-head .label { display: block; margin-bottom: 6px; }
   .sheet-head h3 { margin: 0; font: 600 var(--fs-l)/1.08 var(--display); font-stretch: 85%; }
@@ -352,11 +352,12 @@
   a.file:hover .go { background: var(--ink); color: var(--paper); }
   .thumb-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 22px 18px; padding-top: 18px; }
   /* LARGE FIGURES in a panel: whole image shown (no crop), 2 or 3 across; add class="wide" to a thumb to span the row */
-  .fig-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 26px 22px; padding-top: 20px; align-items: start; }
+  .fig-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 22px 18px; padding-top: 20px; align-items: start; }
   .fig-grid.three { grid-template-columns: repeat(3, minmax(0, 1fr)); }
   .fig-grid .thumb.wide { grid-column: 1 / -1; }
-  .fig-grid .thumb img { aspect-ratio: auto; height: auto; object-fit: contain; background: #fff; border: 1px solid var(--line); }
-  .fig-grid .thumb.wide img { max-height: 560px; }
+  .fig-grid .thumb img { aspect-ratio: 4 / 3; height: auto; object-fit: contain; background: #fff; border: 1px solid var(--line); }
+  .fig-grid .thumb.wide img { aspect-ratio: auto; }
+  .fig-grid .thumb.wide img { max-height: 480px; }
   /* PDF shown as a picture inside a panel (first page), with a button to open it */
   .pdf-figure { padding-top: 20px; }
   .pdf-view { display: block; background: #fff; border: 1px solid var(--line); border-radius: var(--radius); overflow: hidden; min-height: 160px; cursor: zoom-in; }
@@ -454,8 +455,7 @@
     .sheet { max-height: 100%; }
     .sheet-head { padding: 18px 18px 16px; }
     .sheet-body { padding: 22px 18px 36px; }
-    .fig-grid { grid-template-columns: 1fr; gap: 20px; }
-    .fig-grid.three { grid-template-columns: 1fr 1fr; gap: 18px 12px; }
+    .fig-grid, .fig-grid.three { grid-template-columns: 1fr 1fr; gap: 18px 12px; }
     .file { grid-template-columns: 1fr; }
     .file .go { justify-self: start; }
     .thumb-grid { grid-template-columns: 1fr 1fr; gap: 18px 12px; }
@@ -511,9 +511,8 @@
          <h4>Documents</h4> <div class="file-list"> ... </div>
 
      LARGE IMAGES AND PDF PREVIEWS IN A PANEL (see the UAV panel)
-       <div class="fig-grid"> shows thumbs large and uncropped, two across
-       (add class "three" for three across; add class "wide" to one thumb to
-       span the row). A PDF drawn as a picture:
+       <div class="fig-grid"> shows thumbs uncropped, three across on a computer and two on a phone
+       (add class "wide" to one thumb to span the row). A PDF drawn as a picture:
          <a class="pdf-view" href="images/X.pdf" target="_blank" rel="noopener" data-pdf-view="images/X.pdf"></a>
 
      ADD A REPORT TO TECHNICAL REPORTS
@@ -759,7 +758,7 @@
 
       <h4>Mechanical design</h4>
       <div class="fig-grid">
-        <a class="thumb wide" href="images/12-18.png" target="_blank" rel="noopener"><img loading="lazy" src="images/12-18.png" alt=""><span>Current CAD assembly in Autodesk Fusion, Dec 2026.</span></a>
+        <a class="thumb" href="images/12-18.png" target="_blank" rel="noopener"><img loading="lazy" src="images/12-18.png" alt=""><span>Current CAD assembly in Autodesk Fusion, Dec 2026.</span></a>
         <a class="thumb" href="images/IMG_9552.jpeg" target="_blank" rel="noopener"><img loading="lazy" src="images/IMG_9552.jpeg" alt=""><span>Folded foamboard NACA&nbsp;2412 wings with printed wingtips.</span></a>
         <a class="thumb" href="images/12-3.png" target="_blank" rel="noopener"><img loading="lazy" src="images/12-3.png" alt=""><span>Earlier CAD iteration, early Dec 2026.</span></a>
       </div>
