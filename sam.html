@@ -266,6 +266,8 @@
   .media-frame { position: relative; display: block; aspect-ratio: 4 / 3; overflow: hidden; background: var(--paper); border-radius: var(--radius); color: inherit; text-decoration: none; }
   .media-frame > img { width: 100%; height: 100%; object-fit: cover; cursor: zoom-in; }
   .media-frame > img.contain { object-fit: contain; padding: 14px; }
+  .media-frame.natural { aspect-ratio: auto; }   /* whole photo at its own shape, no crop */
+  .media-frame.natural > img { height: auto; }
   .media-frame > img:focus-visible { outline: 2px solid var(--accent); outline-offset: -4px; }
   .media-frame canvas { position: absolute; top: 0; left: 0; width: 100%; height: auto; }
   a.media-frame { cursor: zoom-in; border: 1px solid var(--line); background: #fff; }
@@ -322,21 +324,24 @@
   .cc-mail .btn { flex: none; }
 
   /* ---------- DETAILS PANEL (drawer on desktop, bottom sheet on phones) ---------- */
-  .overlay { position: fixed; inset: 0; z-index: 500; display: none; justify-content: flex-end; background: rgba(29, 35, 43, 0.45); }
+  .overlay { position: fixed; inset: 0; z-index: 500; display: none; justify-content: center; align-items: center; padding: 32px; background: rgba(29, 35, 43, 0.45); }
   .overlay.open { display: flex; animation: fade .2s ease; }
   @keyframes fade { from { opacity: 0; } to { opacity: 1; } }
   @keyframes slide-in { from { transform: translateX(32px); } to { transform: none; } }
   @keyframes slide-up { from { transform: translateY(32px); } to { transform: none; } }
-  .sheet { width: min(760px, 100%); height: 100%; background: var(--paper); border-left: 1px solid var(--line); display: flex; flex-direction: column; animation: slide-in .25s cubic-bezier(0.22, 1, 0.36, 1); }
-  .sheet-head { display: flex; align-items: flex-start; justify-content: space-between; gap: 20px; padding: 24px 30px 20px; border-bottom: 1px solid var(--line); }
+  @keyframes pop-in { from { opacity: 0; transform: translateY(14px) scale(0.985); } to { opacity: 1; transform: none; } }
+  .sheet { width: min(1080px, 100%); max-height: 100%; background: var(--paper); border: 1px solid var(--line); border-radius: 8px; box-shadow: 0 24px 64px rgba(29, 35, 43, 0.28); overflow: hidden; display: flex; flex-direction: column; animation: pop-in .25s cubic-bezier(0.22, 1, 0.36, 1); }
+  .sheet-head { display: flex; align-items: flex-start; justify-content: space-between; gap: 20px; padding: 28px 44px 22px; border-bottom: 1px solid var(--line); }
   .sheet-head .label { display: block; margin-bottom: 6px; }
   .sheet-head h3 { margin: 0; font: 600 var(--fs-l)/1.08 var(--display); font-stretch: 85%; }
-  .sheet-body { flex: 1 1 auto; min-height: 0; padding: 28px 30px 48px; overflow-y: auto; -webkit-overflow-scrolling: touch; overscroll-behavior: contain; touch-action: pan-y; }
+  .sheet-body { flex: 1 1 auto; min-height: 0; padding: 32px 44px 56px; overflow-y: auto; -webkit-overflow-scrolling: touch; overscroll-behavior: contain; touch-action: pan-y; }
   .sheet-body:focus-visible { outline: 2px solid var(--accent); outline-offset: -3px; }
-  .sheet-body p { margin: 0 0 16px; line-height: 1.65; max-width: 64ch; }
+  .sheet-body p { margin: 0 0 16px; line-height: 1.65; max-width: 84ch; }
+  .sheet-body ul.detail-list { max-width: 84ch; }
   .sheet-body h5 { margin: 28px 0 6px; font: 600 var(--fs-m)/1.4 var(--sans); }
   .sheet-body h5:first-child { margin-top: 0; }
-  .sheet-body h4 { margin: 36px 0 0; padding-bottom: 10px; border-bottom: 1px solid var(--ink); font: 600 var(--fs-m)/1.4 var(--display); }
+  .sheet-body h4 { margin: 44px 0 0; padding-bottom: 10px; border-bottom: 1px solid var(--ink); font: 600 var(--fs-m)/1.4 var(--display); }
+  .sheet-body h4 + p, .sheet-body .fig-grid + p, .sheet-body .pdf-figure + p { margin-top: 18px; }
   .sheet-body ul.detail-list { margin: 0 0 18px; padding-left: 20px; line-height: 1.6; }
   .sheet-body ul.detail-list li { margin-bottom: 6px; }
   .sheet-body ul.detail-list li::marker { color: var(--accent); }
@@ -345,7 +350,19 @@
   .file small { display: block; font-size: var(--fs-s); line-height: 1.5; color: var(--muted); }
   .file .go { display: inline-flex; align-items: center; gap: 8px; padding: 8px 14px; border: 1px solid var(--ink); border-radius: var(--radius); font-size: var(--fs-s); font-weight: 500; white-space: nowrap; transition: background-color .15s, color .15s; }
   a.file:hover .go { background: var(--ink); color: var(--paper); }
-  .thumb-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(200px, 1fr)); gap: 22px 18px; padding-top: 18px; }
+  .thumb-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 22px 18px; padding-top: 18px; }
+  /* LARGE FIGURES in a panel: whole image shown (no crop), 2 or 3 across; add class="wide" to a thumb to span the row */
+  .fig-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 26px 22px; padding-top: 20px; align-items: start; }
+  .fig-grid.three { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+  .fig-grid .thumb.wide { grid-column: 1 / -1; }
+  .fig-grid .thumb img { aspect-ratio: auto; height: auto; object-fit: contain; background: #fff; border: 1px solid var(--line); }
+  .fig-grid .thumb.wide img { max-height: 560px; }
+  /* PDF shown as a picture inside a panel (first page), with a button to open it */
+  .pdf-figure { padding-top: 20px; }
+  .pdf-view { display: block; background: #fff; border: 1px solid var(--line); border-radius: var(--radius); overflow: hidden; min-height: 160px; cursor: zoom-in; }
+  .pdf-view canvas { display: block; width: 100%; height: auto; }
+  .pdf-view .resume-msg { padding: 60px 24px; }
+  .pdf-figure .btn-row { margin-top: 14px; }
   .thumb { display: block; text-decoration: none; }
   .thumb img { width: 100%; aspect-ratio: 4 / 3; object-fit: cover; border-radius: var(--radius); }
   .thumb span { display: block; padding-top: 8px; font-size: var(--fs-s); line-height: 1.45; color: var(--muted); }
@@ -433,10 +450,12 @@
     .slide img { height: 190px; }
     .carousel { min-height: 226px; }
     .carousel-track { gap: 14px; }
-    .overlay { align-items: flex-end; }
-    .sheet { height: auto; max-height: 94vh; max-height: 94dvh; border-left: 0; border-top: 1px solid var(--line); border-radius: var(--radius) var(--radius) 0 0; animation-name: slide-up; }
+    .overlay { padding: 12px; }
+    .sheet { max-height: 100%; }
     .sheet-head { padding: 18px 18px 16px; }
     .sheet-body { padding: 22px 18px 36px; }
+    .fig-grid { grid-template-columns: 1fr; gap: 20px; }
+    .fig-grid.three { grid-template-columns: 1fr 1fr; gap: 18px 12px; }
     .file { grid-template-columns: 1fr; }
     .file .go { justify-self: start; }
     .thumb-grid { grid-template-columns: 1fr 1fr; gap: 18px 12px; }
@@ -490,6 +509,12 @@
          </a>
        If a panel has no <div class="file-list"> yet, add
          <h4>Documents</h4> <div class="file-list"> ... </div>
+
+     LARGE IMAGES AND PDF PREVIEWS IN A PANEL (see the UAV panel)
+       <div class="fig-grid"> shows thumbs large and uncropped, two across
+       (add class "three" for three across; add class "wide" to one thumb to
+       span the row). A PDF drawn as a picture:
+         <a class="pdf-view" href="images/X.pdf" target="_blank" rel="noopener" data-pdf-view="images/X.pdf"></a>
 
      ADD A REPORT TO TECHNICAL REPORTS
        Copy one <li> ... </li> inside <ul class="doc-list"> and change it.
@@ -692,7 +717,7 @@
         </div>
         <!-- MAIN PHOTO (add class="contain" to the img to show the whole photo uncropped) -->
         <figure class="media">
-          <div class="media-frame">
+          <div class="media-frame natural">
             <img src="images/12-18.png" alt="CAD assembly of the pusher V-tail UAV in Autodesk Fusion" onerror="this.closest('.section').classList.add('no-media')">
           </div>
           <figcaption class="label">Full CAD assembly in Autodesk Fusion, Dec 2026</figcaption>
@@ -708,21 +733,10 @@
         <a class="btn btn-solid" href="images/UAS1_Portfolio_OnePager.pdf" target="_blank" rel="noopener">One-page summary (PDF) <i class="ico ico-ne" aria-hidden="true"></i></a>
         <a class="btn" href="https://crabbendam.net/uas" target="_blank" rel="noopener">Flight analysis tool <i class="ico ico-ne" aria-hidden="true"></i></a>
       </div>
-      <p style="margin-top: 16px;">Not yet flown. Every performance figure below is a prediction from hand calculations, Flow5 or the flight analysis tool, and will be checked against flight data.</p>
 
       <h4>Aerodynamics</h4>
-      <p style="margin-top: 16px;">The wing and the full aircraft were analyzed in Flow5, a 3D panel method, at the two points that matter for a hand-launched aircraft, the 10&nbsp;m/s launch and the 13&nbsp;m/s cruise. Each result was checked against a hand calculation before it was used for a design decision.</p>
-      <ul class="detail-list">
-        <li>Hand calculation and Flow5 agree within 0.4% in lift coefficient at both speeds, so the panel model was trusted to set the design.</li>
-        <li>Level flight at the 17.9&nbsp;N predicted weight needs a lift coefficient of 0.455 at cruise and 0.77 at launch. Wing incidence was fixed at 3.5&deg; from these runs.</li>
-        <li>Full aircraft with fuselage and V-tail at 13&nbsp;m/s cruise gives CL 0.459 and a predicted L/D of 16.2, right at the peak of the L/D curve.</li>
-        <li>Launch at 10&nbsp;m/s needs about 4.5&deg; of body angle. With an assumed CLmax of 1.2 the predicted stall is about 7.9&nbsp;m/s, so launch sits at 1.27 times stall, inside the usual 1.2 times margin.</li>
-        <li>The custom flight analysis tool shares the same mass model and is backed by 79 automated checks against exact solutions and hand calculations.</li>
-      </ul>
-      <h5>Caught problem: pitch stability</h5>
-      <p>The full-aircraft Flow5 model shows a positive pitching moment slope, which would mean the aircraft is not stable in pitch, and its neutral point shifts by about 50&nbsp;mm between model versions. This was flagged instead of accepted. The likely cause is the fuselage box and boom being modeled larger than the real parts, and they are being resized before the result is trusted. The first flight is planned around this question, with trim from the radio transmitter to correct pitch, so the trim the aircraft actually needs becomes the measurement that checks the model.</p>
-      <div class="thumb-grid">
-        <a class="thumb" href="images/10m_s 5 deg AOA (takeoff) Cp.png" target="_blank" rel="noopener"><img loading="lazy" src="images/10m_s 5 deg AOA (takeoff) Cp.png" alt=""><span>Full aircraft pressure map at the 10&nbsp;m/s launch, 5&deg;. Suction along the wing leading edge carries most of the lift.</span></a>
+      <div class="fig-grid">
+        <a class="thumb wide" href="images/10m_s 5 deg AOA (takeoff) Cp.png" target="_blank" rel="noopener"><img loading="lazy" src="images/10m_s 5 deg AOA (takeoff) Cp.png" alt=""><span>Full aircraft pressure map at the 10&nbsp;m/s launch, 5&deg;. Suction along the wing leading edge carries most of the lift.</span></a>
         <a class="thumb" href="images/Wing Cp at 7.5 deg, 10 m-s.png" target="_blank" rel="noopener"><img loading="lazy" src="images/Wing Cp at 7.5 deg, 10 m-s.png" alt=""><span>Wing alone at 7.5&deg; and 10&nbsp;m/s. Lift matches the predicted weight at launch speed.</span></a>
         <a class="thumb" href="images/Wing Cp at 3.5 deg, 13 m-s.png" target="_blank" rel="noopener"><img loading="lazy" src="images/Wing Cp at 3.5 deg, 13 m-s.png" alt=""><span>Wing alone at 3.5&deg; and 13&nbsp;m/s cruise. CL 0.450 agrees with the hand calculation and set the 3.5&deg; incidence.</span></a>
         <a class="thumb" href="images/13m_s 1deg AOA (cruise) polars.png" target="_blank" rel="noopener"><img loading="lazy" src="images/13m_s 1deg AOA (cruise) polars.png" alt=""><span>Full aircraft polars at 13&nbsp;m/s. Cruise at 1&deg; body angle gives CL 0.459 and L/D 16.2.</span></a>
@@ -732,9 +746,24 @@
         <a class="thumb" href="images/10m_s spanwise curves.png" target="_blank" rel="noopener"><img loading="lazy" src="images/10m_s spanwise curves.png" alt=""><span>Spanwise loading across the angle sweep at 10&nbsp;m/s.</span></a>
         <a class="thumb" href="images/13m_s spanwise curves.png" target="_blank" rel="noopener"><img loading="lazy" src="images/13m_s spanwise curves.png" alt=""><span>Spanwise loading across the angle sweep at 13&nbsp;m/s.</span></a>
       </div>
+      <p>The wing and the full aircraft were analyzed in Flow5, a 3D panel method, at the two points that matter for a hand-launched aircraft, the 10&nbsp;m/s launch and the 13&nbsp;m/s cruise. Each result was checked against a hand calculation before it was used for a design decision.</p>
+      <ul class="detail-list">
+        <li>Hand calculation and Flow5 agree within 0.4% in lift coefficient at both speeds, so the panel model was trusted to set the design.</li>
+        <li>Level flight at the 17.9&nbsp;N predicted weight needs a lift coefficient of 0.455 at cruise and 0.77 at launch. Wing incidence was fixed at 3.5&deg; from these runs.</li>
+        <li>Full aircraft with fuselage and V-tail at 13&nbsp;m/s cruise gives CL 0.459 and a predicted L/D of 16.2, right at the peak of the L/D curve.</li>
+        <li>Launch at 10&nbsp;m/s needs about 4.5&deg; of body angle. With an assumed CLmax of 1.2 the predicted stall is about 7.9&nbsp;m/s, so launch sits at 1.27 times stall, inside the usual 1.2 times margin.</li>
+        <li>The custom flight analysis tool shares the same mass model and is backed by 79 automated checks against exact solutions and hand calculations.</li>
+      </ul>
+      <h5>Caught problem: pitch stability</h5>
+      <p>The full-aircraft Flow5 model shows a positive pitching moment slope, which would mean the aircraft is not stable in pitch, and its neutral point shifts by about 50&nbsp;mm between model versions. This was flagged instead of accepted. The likely cause is the fuselage box and boom being modeled larger than the real parts, and they are being resized before the result is trusted. The first flight is planned around this question, with trim from the radio transmitter to correct pitch, so the trim the aircraft actually needs becomes the measurement that checks the model.</p>
 
       <h4>Mechanical design</h4>
-      <p style="margin-top: 16px;">The airframe is hollow folded foamboard on 10&nbsp;mm carbon tube spars, held in shape by 3D printed ribs, wing-root shoulders, wingtips and trailing-edge clamps. Parts are joined mechanically with minimal adhesive, so a damaged part can be swapped out instead of re-glued.</p>
+      <div class="fig-grid">
+        <a class="thumb wide" href="images/12-18.png" target="_blank" rel="noopener"><img loading="lazy" src="images/12-18.png" alt=""><span>Current CAD assembly in Autodesk Fusion, Dec 2026.</span></a>
+        <a class="thumb" href="images/IMG_9552.jpeg" target="_blank" rel="noopener"><img loading="lazy" src="images/IMG_9552.jpeg" alt=""><span>Folded foamboard NACA&nbsp;2412 wings with printed wingtips.</span></a>
+        <a class="thumb" href="images/12-3.png" target="_blank" rel="noopener"><img loading="lazy" src="images/12-3.png" alt=""><span>Earlier CAD iteration, early Dec 2026.</span></a>
+      </div>
+      <p>The airframe is hollow folded foamboard on 10&nbsp;mm carbon tube spars, held in shape by 3D printed ribs, wing-root shoulders, wingtips and trailing-edge clamps. Parts are joined mechanically with minimal adhesive, so a damaged part can be swapped out instead of re-glued.</p>
       <ul class="detail-list">
         <li>A 35-component mass and balance model, shared with the flight analysis tool, predicts 1.83&nbsp;kg, under the 2&nbsp;kg goal.</li>
         <li>A pusher puts the motor at the tail, and the first parts list put the CG at 57% MAC, which is not flyable. Moving the wing aft, lengthening the nose and lightening the tail moved it to a predicted 28% MAC. Each gram at the tail costs about 4&nbsp;g of nose weight.</li>
@@ -743,14 +772,15 @@
         <li>The printed tail mount dropped from 73&nbsp;g to 55&nbsp;g by tuning wall loops in the slicer, since walls made up about 97% of the print.</li>
         <li>The tail assembly, which holds the motor and the V-tail, took 8 print iterations. Early versions failed on the build plate, so walls and sections were thickened until it printed reliably and came out stronger.</li>
       </ul>
-      <div class="thumb-grid">
-        <a class="thumb" href="images/12-18.png" target="_blank" rel="noopener"><img loading="lazy" src="images/12-18.png" alt=""><span>Current CAD assembly in Autodesk Fusion, Dec 2026.</span></a>
-        <a class="thumb" href="images/12-3.png" target="_blank" rel="noopener"><img loading="lazy" src="images/12-3.png" alt=""><span>Earlier CAD iteration, early Dec 2026.</span></a>
-        <a class="thumb" href="images/IMG_9552.jpeg" target="_blank" rel="noopener"><img loading="lazy" src="images/IMG_9552.jpeg" alt=""><span>Folded foamboard NACA&nbsp;2412 wings with printed wingtips.</span></a>
-      </div>
 
       <h4>Electrical</h4>
-      <p style="margin-top: 16px;">The electrical system was designed and drawn as a schematic in Fusion Electronics (Rev&nbsp;A, 0 ERC errors). It has not been built or bench tested yet. Power and signals flow through it in this order.</p>
+      <div class="pdf-figure">
+        <a class="pdf-view" href="images/UAS1 Electrical Wiring Schematic Rev_A.pdf" target="_blank" rel="noopener" aria-label="Electrical wiring schematic Rev A (opens PDF)" data-pdf-view="images/UAS1 Electrical Wiring Schematic Rev_A.pdf"><div class="resume-msg">Loading schematic&hellip;</div></a>
+        <div class="btn-row">
+          <a class="btn btn-sm" href="images/UAS1 Electrical Wiring Schematic Rev_A.pdf" target="_blank" rel="noopener">Open schematic full size (PDF) <i class="ico ico-ne" aria-hidden="true"></i></a>
+        </div>
+      </div>
+      <p>The electrical system was designed and drawn as a schematic in Fusion Electronics (Rev&nbsp;A, 0 ERC errors). It has not been built or bench tested yet. Power and signals flow through it in this order.</p>
       <ul class="detail-list">
         <li>A 6S 2200&nbsp;mAh LiPo (22.2&nbsp;V) supplies all power and connects to the 50&nbsp;A ESC through an XT60 plug.</li>
         <li>The ESC drives the EMAX 2807 1300&nbsp;KV motor through three 3.5&nbsp;mm bullet connectors. Swapping any two of them reverses the spin, so the connection stays adjustable.</li>
@@ -758,28 +788,22 @@
         <li>The receiver takes commands from the RadioMaster Pocket transmitter, sends throttle back to the ESC, and drives four servos, one per aileron and one per V-tail ruddervator. The transmitter will mix pitch and yaw for the V-tail.</li>
         <li>Predicted motor current peaks around 52&nbsp;A, which was checked against the ESC&rsquo;s 50&nbsp;A continuous and 60&nbsp;A peak rating.</li>
       </ul>
-      <div class="file-list">
-        <a class="file" href="images/UAS1 Electrical Wiring Schematic Rev_A.pdf" target="_blank" rel="noopener">
-          <span><strong>Electrical wiring schematic, Rev A</strong><small>Battery, ESC, motor, receiver and four servos, drawn in Fusion Electronics.</small></span>
-          <span class="go">Open <i class="ico ico-ne"></i></span>
-        </a>
-      </div>
 
       <h4>Structures</h4>
-      <p style="margin-top: 16px;">The printed spar attachment holds both carbon spars at the dihedral angle inside the fuselage. The original part tore at the top of the cylinder around the spar, so it was redesigned for strength.</p>
+      <div class="fig-grid three">
+        <a class="thumb" href="images/sparclampold.png" target="_blank" rel="noopener"><img loading="lazy" src="images/sparclampold.png" alt=""><span>Original spar attachment (CAD).</span></a>
+        <a class="thumb" href="images/sparclampnew.png" target="_blank" rel="noopener"><img loading="lazy" src="images/sparclampnew.png" alt=""><span>Redesigned spar attachment (CAD).</span></a>
+        <a class="thumb" href="images/sparclampirl.png" target="_blank" rel="noopener"><img loading="lazy" src="images/sparclampirl.png" alt=""><span>The real failure. The original part tore at the top of the spar cylinder.</span></a>
+      </div>
+      <p>The printed spar attachment holds both carbon spars at the dihedral angle inside the fuselage. The original part tore at the top of the cylinder around the spar, so it was redesigned for strength.</p>
       <ul class="detail-list">
         <li>The new part is set up to print with the bore vertical, so layers wrap around the tube instead of splitting between layers.</li>
         <li>It moves to PETG with six or more wall loops, a longer bore, at least 4&nbsp;mm of wall around the tube and a fillet at the base.</li>
         <li>The redesign has not been printed or load tested yet. A wing tip-load test and a tail mount load test are planned before first flight.</li>
       </ul>
-      <div class="thumb-grid">
-        <a class="thumb" href="images/sparclampold.png" target="_blank" rel="noopener"><img loading="lazy" src="images/sparclampold.png" alt=""><span>Original spar attachment (CAD).</span></a>
-        <a class="thumb" href="images/sparclampnew.png" target="_blank" rel="noopener"><img loading="lazy" src="images/sparclampnew.png" alt=""><span>Redesigned spar attachment (CAD).</span></a>
-        <a class="thumb" href="images/sparclampirl.png" target="_blank" rel="noopener"><img loading="lazy" src="images/sparclampirl.png" alt=""><span>The real failure. The original part tore at the top of the spar cylinder.</span></a>
-      </div>
 
       <h4>Next steps</h4>
-      <p style="margin-top: 16px;">Solder and bench test the electronics, print the wing slot and the new spar attachment, weigh the aircraft and check its balance, hand glide it, then fly. PX4 and ROS2 autonomy come in a later iteration.</p>
+      <p>Solder and bench test the electronics, print the wing slot and the new spar attachment, weigh the aircraft and check its balance, hand glide it, then fly. PX4 and ROS2 autonomy come in a later iteration.</p>
     </template>
 
     <!-- =================================================================
@@ -1965,12 +1989,26 @@
     sheetBody.innerHTML = '';
     sheetBody.appendChild(tpl.content.cloneNode(true));
     sheetBody.scrollTop = 0;
+    renderPanelPdfs();
     overlay.classList.add('open');
     overlay.setAttribute('aria-hidden', 'false');
     root.classList.add('modal-open');
     setPageInert(true);
     pushLayer('details');
     document.getElementById('close-btn').focus();
+  }
+  /* PDFs inside a panel (<a class="pdf-view" data-pdf-view="images/x.pdf">) draw page 1 at the panel width */
+  function renderPanelPdfs() {
+    Array.prototype.forEach.call(sheetBody.querySelectorAll('[data-pdf-view]'), function (box) {
+      var url = box.getAttribute('data-pdf-view');
+      openPdf(url).then(function (doc) {
+        var cssW = Math.max(box.clientWidth, 320);
+        var dpr = Math.min(window.devicePixelRatio || 1, 2.5);
+        return renderPage(doc, 1, cssW, dpr).then(function (c) { box.innerHTML = ''; box.appendChild(c); });
+      }).catch(function () {
+        box.innerHTML = '<div class="resume-msg">The preview could not be loaded. Use the button below to open the PDF.</div>';
+      });
+    });
   }
   function hideDetails() {
     overlay.classList.remove('open');
