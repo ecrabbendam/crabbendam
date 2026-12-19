@@ -624,7 +624,7 @@
           <span class="ov-title">Fixed-wing UAV</span>
           <span class="ov-role">Independent project</span>
           <span class="ov-date label">Jul 2026 &ndash; Present</span>
-          <span class="ov-fig label"><b>40%</b>airframe mass cut</span>
+          <span class="ov-fig label"><b>40%</b>predicted mass cut</span>
           <i class="ico ico-down" aria-hidden="true"></i>
         </a></li>
         <li><a class="ov-row" href="#rocketry">
@@ -676,58 +676,110 @@
         <div class="sec-main">
           <p class="kind label"><span>Independent project</span><span>Jul 2026 &ndash; Present</span></p>
           <h2>Fixed-Wing UAV: Design, Build &amp; Flight Analysis</h2>
-          <p class="summary">A 5&nbsp;ft wingspan pusher V-tail UAV with a NACA&nbsp;2412 wing, designed in Fusion360 with GD&amp;T drawings and now heading into assembly. A custom flight analysis tool predicts how it will fly before the first flight.</p>
+          <p class="summary">A 5&nbsp;ft span, hand-launched pusher UAV with a V-tail, designed from scratch as a solo project. The foamboard airframe on carbon spars, with 3D printed joints and a NACA&nbsp;2412 wing, was designed in Autodesk Fusion and analyzed in Flow5 and a custom flight analysis tool. Predicted mass is 1.83&nbsp;kg, under the 2&nbsp;kg goal. In assembly and not yet flown, so all performance figures are predictions.</p>
           <!-- KEY NUMBERS: <dd> is the big number, <dt> the text under it -->
           <dl class="figures f4">
-            <div><dt>Airframe mass cut (2.5 &rarr; 1.5&nbsp;kg)</dt><dd>40%</dd></div>
-            <div><dt>Spar limit load, sized by hand calculation</dt><dd>3&nbsp;g</dd></div>
-            <div><dt>Predicted spar tip deflection</dt><dd>7.4&nbsp;mm</dd></div>
-            <div><dt>Automated checks on the analysis code</dt><dd>79</dd></div>
+            <div><dt>Predicted CG, moved forward from 57% MAC to fix a tail-heavy pusher layout</dt><dd>28% MAC</dd></div>
+            <div><dt>Wing-root shoulder mass cut, 149&nbsp;g to 43&nbsp;g in 3 iterations</dt><dd>71%</dd></div>
+            <div><dt>Predicted mass cut from switching the fuselage from printed PLA to foamboard</dt><dd>40%</dd></div>
+            <div><dt>Predicted full-aircraft lift-to-drag ratio at 13&nbsp;m/s cruise (Flow5)</dt><dd>16.2</dd></div>
           </dl>
           <div class="btn-row">
-            <button class="btn btn-solid" data-details="uas">Details &amp; files <i class="ico ico-right" aria-hidden="true"></i></button>
+            <a class="btn btn-solid" href="images/UAS1_Portfolio_OnePager.pdf" target="_blank" rel="noopener">One-page summary (PDF) <i class="ico ico-ne" aria-hidden="true"></i></a>
+            <button class="btn" data-details="uas">Details &amp; files <i class="ico ico-right" aria-hidden="true"></i></button>
             <a class="btn" href="https://crabbendam.net/uas" target="_blank" rel="noopener">Flight analysis tool <i class="ico ico-ne" aria-hidden="true"></i></a>
           </div>
         </div>
         <!-- MAIN PHOTO (add class="contain" to the img to show the whole photo uncropped) -->
         <figure class="media">
           <div class="media-frame">
-            <img src="images/12-3.png" alt="Fixed-wing UAV build progress" onerror="this.closest('.section').classList.add('no-media')">
+            <img src="images/12-18.png" alt="CAD assembly of the pusher V-tail UAV in Autodesk Fusion" onerror="this.closest('.section').classList.add('no-media')">
           </div>
-          <figcaption class="label">Airframe build progress</figcaption>
+          <figcaption class="label">Full CAD assembly in Autodesk Fusion, Dec 2026</figcaption>
         </figure>
       </div>
     </section>
 
-    <!-- PANEL 01: opened by "Details & files" in Section 01 -->
+    <!-- PANEL 01: opened by "Details & files" in Section 01.
+         The general overview lives in the section above; this panel opens on the results.
+         Blocks: Aerodynamics, Mechanical design, Electrical, Structures, then files. -->
     <template id="details-uas" data-kicker="Independent project, Jul 2026 &ndash; Present" data-title="Fixed-Wing UAV: Design, Build &amp; Flight Analysis">
-      <h5>Overview</h5>
-      <p>A 5&nbsp;ft wingspan pusher V-tail UAV with a NACA&nbsp;2412 wing, hollow folded foamboard wings and tail, and an EMAX 2807 motor on 6S. It was designed in Fusion360 with GD&amp;T drawings (ASME Y14.5), using mechanical joints with minimal adhesive so the foam skin is never pierced.</p>
-      <h5>Mass reduction</h5>
-      <p>A material trade study moved the fuselage from PLA to foamboard, cutting predicted airframe mass by 40%, from 2.5 to 1.5&nbsp;kg. The lighter design was checked in Flow5 (3D panel method) to confirm the wing still produces enough lift at the 13&nbsp;m/s design airspeed. The printed wing-root shoulder, which sets incidence and resists root twist, went through 3 iterations and dropped from 149&nbsp;g to 43&nbsp;g.</p>
-      <h5>Wing structure</h5>
-      <p>The carbon fiber tube spars (8&nbsp;mm ID, 10&nbsp;mm OD) were sized by hand calculation for a 3&nbsp;g limit load, about 120&nbsp;MPa of bending stress, with a predicted tip deflection of 7.4&nbsp;mm. FEA in ANSYS is planned to verify the spar and its printed clamp once the real mass and thrust are measured.</p>
-      <h5>Flight analysis tool</h5>
-      <p>The tool covers lifting-line aerodynamics, drag buildup, stability and trim, and 6-DOF dynamics. Propulsion and performance models built from motor bench data predict thrust, climb, top speed and battery endurance.</p>
+      <div class="btn-row">
+        <a class="btn btn-solid" href="images/UAS1_Portfolio_OnePager.pdf" target="_blank" rel="noopener">One-page summary (PDF) <i class="ico ico-ne" aria-hidden="true"></i></a>
+        <a class="btn" href="https://crabbendam.net/uas" target="_blank" rel="noopener">Flight analysis tool <i class="ico ico-ne" aria-hidden="true"></i></a>
+      </div>
+      <p style="margin-top: 16px;">Not yet flown. Every performance figure below is a prediction from hand calculations, Flow5 or the flight analysis tool, and will be checked against flight data.</p>
+
+      <h4>Aerodynamics</h4>
+      <p style="margin-top: 16px;">The wing and the full aircraft were analyzed in Flow5, a 3D panel method, at the two points that matter for a hand-launched aircraft, the 10&nbsp;m/s launch and the 13&nbsp;m/s cruise. Each result was checked against a hand calculation before it was used for a design decision.</p>
       <ul class="detail-list">
-        <li>79 automated checks compare the models against exact solutions and hand calculations.</li>
-        <li>Monte Carlo analysis puts uncertainty bounds on the predictions.</li>
-        <li>Predicted design point: cruise lift coefficient about 0.37, stall near 7.3&nbsp;m/s, L/D about 6.3 and 30 to 40&nbsp;minutes of endurance. These are predictions until flight data exists.</li>
+        <li>Hand calculation and Flow5 agree within 0.4% in lift coefficient at both speeds, so the panel model was trusted to set the design.</li>
+        <li>Level flight at the 17.9&nbsp;N predicted weight needs a lift coefficient of 0.455 at cruise and 0.77 at launch. Wing incidence was fixed at 3.5&deg; from these runs.</li>
+        <li>Full aircraft with fuselage and V-tail at 13&nbsp;m/s cruise gives CL 0.459 and a predicted L/D of 16.2, right at the peak of the L/D curve.</li>
+        <li>Launch at 10&nbsp;m/s needs about 4.5&deg; of body angle. With an assumed CLmax of 1.2 the predicted stall is about 7.9&nbsp;m/s, so launch sits at 1.27 times stall, inside the usual 1.2 times margin.</li>
+        <li>The custom flight analysis tool shares the same mass model and is backed by 79 automated checks against exact solutions and hand calculations.</li>
       </ul>
-      <h5>Status</h5>
-      <p>The aircraft has not flown yet. Mechanical assembly, wiring, soldering and a wiring schematic are planned for December 2026, followed by bench checks of static thrust and servo travel. PX4 is the planned autopilot, and flight logs will be used to correct the drag model.</p>
-      <h4>Links &amp; files</h4>
+      <h5>Caught problem: pitch stability</h5>
+      <p>The full-aircraft Flow5 model shows a positive pitching moment slope, which would mean the aircraft is not stable in pitch, and its neutral point shifts by about 50&nbsp;mm between model versions. This was flagged instead of accepted. The likely cause is the fuselage box and boom being modeled larger than the real parts, and they are being resized before the result is trusted. The first flight is planned around this question, with trim from the radio transmitter to correct pitch, so the trim the aircraft actually needs becomes the measurement that checks the model.</p>
+      <div class="thumb-grid">
+        <a class="thumb" href="images/10m_s 5 deg AOA (takeoff) Cp.png" target="_blank" rel="noopener"><img loading="lazy" src="images/10m_s 5 deg AOA (takeoff) Cp.png" alt=""><span>Full aircraft pressure map at the 10&nbsp;m/s launch, 5&deg;. Suction along the wing leading edge carries most of the lift.</span></a>
+        <a class="thumb" href="images/Wing Cp at 7.5 deg, 10 m-s.png" target="_blank" rel="noopener"><img loading="lazy" src="images/Wing Cp at 7.5 deg, 10 m-s.png" alt=""><span>Wing alone at 7.5&deg; and 10&nbsp;m/s. Lift matches the predicted weight at launch speed.</span></a>
+        <a class="thumb" href="images/Wing Cp at 3.5 deg, 13 m-s.png" target="_blank" rel="noopener"><img loading="lazy" src="images/Wing Cp at 3.5 deg, 13 m-s.png" alt=""><span>Wing alone at 3.5&deg; and 13&nbsp;m/s cruise. CL 0.450 agrees with the hand calculation and set the 3.5&deg; incidence.</span></a>
+        <a class="thumb" href="images/13m_s 1deg AOA (cruise) polars.png" target="_blank" rel="noopener"><img loading="lazy" src="images/13m_s 1deg AOA (cruise) polars.png" alt=""><span>Full aircraft polars at 13&nbsp;m/s. Cruise at 1&deg; body angle gives CL 0.459 and L/D 16.2.</span></a>
+        <a class="thumb" href="images/10m_s 5deg AOA (takeoff) polars.png" target="_blank" rel="noopener"><img loading="lazy" src="images/10m_s 5deg AOA (takeoff) polars.png" alt=""><span>Full aircraft polars at 10&nbsp;m/s. Lift meets weight near 4.5&deg;, and the moment curve shows the pitch problem being tracked.</span></a>
+        <a class="thumb" href="images/10m_s 5deg AOA (takeoff) spanwise polars.png" target="_blank" rel="noopener"><img loading="lazy" src="images/10m_s 5deg AOA (takeoff) spanwise polars.png" alt=""><span>Spanwise lift and drag at launch. Smooth loading across the span, with a root spike from the fuselage junction in the model.</span></a>
+        <a class="thumb" href="images/13m_s 1 deg AOA (cruise) spanwise polars.png" target="_blank" rel="noopener"><img loading="lazy" src="images/13m_s 1 deg AOA (cruise) spanwise polars.png" alt=""><span>Spanwise lift and drag at cruise.</span></a>
+        <a class="thumb" href="images/10m_s spanwise curves.png" target="_blank" rel="noopener"><img loading="lazy" src="images/10m_s spanwise curves.png" alt=""><span>Spanwise loading across the angle sweep at 10&nbsp;m/s.</span></a>
+        <a class="thumb" href="images/13m_s spanwise curves.png" target="_blank" rel="noopener"><img loading="lazy" src="images/13m_s spanwise curves.png" alt=""><span>Spanwise loading across the angle sweep at 13&nbsp;m/s.</span></a>
+      </div>
+
+      <h4>Mechanical design</h4>
+      <p style="margin-top: 16px;">The airframe is hollow folded foamboard on 10&nbsp;mm carbon tube spars, held in shape by 3D printed ribs, wing-root shoulders, wingtips and trailing-edge clamps. Parts are joined mechanically with minimal adhesive, so a damaged part can be swapped out instead of re-glued.</p>
+      <ul class="detail-list">
+        <li>A 35-component mass and balance model, shared with the flight analysis tool, predicts 1.83&nbsp;kg, under the 2&nbsp;kg goal.</li>
+        <li>A pusher puts the motor at the tail, and the first parts list put the CG at 57% MAC, which is not flyable. Moving the wing aft, lengthening the nose and lightening the tail moved it to a predicted 28% MAC. Each gram at the tail costs about 4&nbsp;g of nose weight.</li>
+        <li>A material trade study moved the fuselage from 3D printed PLA to foamboard, cutting the predicted mass by 40% at that stage of the design.</li>
+        <li>The wing-root shoulder, which sets incidence and resists root twist, went from 149&nbsp;g to 43&nbsp;g in 3 iterations by thinning the band and adding arched lightening windows while keeping its full height for leverage.</li>
+        <li>The printed tail mount dropped from 73&nbsp;g to 55&nbsp;g by tuning wall loops in the slicer, since walls made up about 97% of the print.</li>
+        <li>The tail assembly, which holds the motor and the V-tail, took 8 print iterations. Early versions failed on the build plate, so walls and sections were thickened until it printed reliably and came out stronger.</li>
+      </ul>
+      <div class="thumb-grid">
+        <a class="thumb" href="images/12-18.png" target="_blank" rel="noopener"><img loading="lazy" src="images/12-18.png" alt=""><span>Current CAD assembly in Autodesk Fusion, Dec 2026.</span></a>
+        <a class="thumb" href="images/12-3.png" target="_blank" rel="noopener"><img loading="lazy" src="images/12-3.png" alt=""><span>Earlier CAD iteration, early Dec 2026.</span></a>
+        <a class="thumb" href="images/IMG_9552.jpeg" target="_blank" rel="noopener"><img loading="lazy" src="images/IMG_9552.jpeg" alt=""><span>Folded foamboard NACA&nbsp;2412 wings with printed wingtips.</span></a>
+      </div>
+
+      <h4>Electrical</h4>
+      <p style="margin-top: 16px;">The electrical system was designed and drawn as a schematic in Fusion Electronics (Rev&nbsp;A, 0 ERC errors). It has not been built or bench tested yet. Power and signals flow through it in this order.</p>
+      <ul class="detail-list">
+        <li>A 6S 2200&nbsp;mAh LiPo (22.2&nbsp;V) supplies all power and connects to the 50&nbsp;A ESC through an XT60 plug.</li>
+        <li>The ESC drives the EMAX 2807 1300&nbsp;KV motor through three 3.5&nbsp;mm bullet connectors. Swapping any two of them reverses the spin, so the connection stays adjustable.</li>
+        <li>The ESC&rsquo;s built-in 5&nbsp;V, 4&nbsp;A BEC steps battery voltage down to power the ER6 receiver, so no separate receiver battery is needed.</li>
+        <li>The receiver takes commands from the RadioMaster Pocket transmitter, sends throttle back to the ESC, and drives four servos, one per aileron and one per V-tail ruddervator. The transmitter will mix pitch and yaw for the V-tail.</li>
+        <li>Predicted motor current peaks around 52&nbsp;A, which was checked against the ESC&rsquo;s 50&nbsp;A continuous and 60&nbsp;A peak rating.</li>
+      </ul>
       <div class="file-list">
-        <a class="file" href="https://crabbendam.net/uas" target="_blank" rel="noopener">
-          <span><strong>Flight analysis tool</strong><small>Aerodynamics, stability, 6-DOF dynamics and performance, in the browser.</small></span>
+        <a class="file" href="images/UAS1 Electrical Wiring Schematic Rev_A.pdf" target="_blank" rel="noopener">
+          <span><strong>Electrical wiring schematic, Rev A</strong><small>Battery, ESC, motor, receiver and four servos, drawn in Fusion Electronics.</small></span>
           <span class="go">Open <i class="ico ico-ne"></i></span>
         </a>
       </div>
-      <h4>Images</h4>
+
+      <h4>Structures</h4>
+      <p style="margin-top: 16px;">The printed spar attachment holds both carbon spars at the dihedral angle inside the fuselage. The original part tore at the top of the cylinder around the spar, so it was redesigned for strength.</p>
+      <ul class="detail-list">
+        <li>The new part is set up to print with the bore vertical, so layers wrap around the tube instead of splitting between layers.</li>
+        <li>It moves to PETG with six or more wall loops, a longer bore, at least 4&nbsp;mm of wall around the tube and a fillet at the base.</li>
+        <li>The redesign has not been printed or load tested yet. A wing tip-load test and a tail mount load test are planned before first flight.</li>
+      </ul>
       <div class="thumb-grid">
-        <a class="thumb" href="images/UAS General Model.png" target="_blank" rel="noopener"><img loading="lazy" src="images/UAS General Model.png" alt=""><span>Preliminary design model</span></a>
-        <a class="thumb" href="images/IMG_9552.jpeg" target="_blank" rel="noopener"><img loading="lazy" src="images/IMG_9552.jpeg" alt=""><span>NACA 2412 formed wings with wingtips</span></a>
+        <a class="thumb" href="images/sparclampold.png" target="_blank" rel="noopener"><img loading="lazy" src="images/sparclampold.png" alt=""><span>Original spar attachment (CAD).</span></a>
+        <a class="thumb" href="images/sparclampnew.png" target="_blank" rel="noopener"><img loading="lazy" src="images/sparclampnew.png" alt=""><span>Redesigned spar attachment (CAD).</span></a>
+        <a class="thumb" href="images/sparclampirl.png" target="_blank" rel="noopener"><img loading="lazy" src="images/sparclampirl.png" alt=""><span>The real failure. The original part tore at the top of the spar cylinder.</span></a>
       </div>
+
+      <h4>Next steps</h4>
+      <p style="margin-top: 16px;">Solder and bench test the electronics, print the wing slot and the new spar attachment, weigh the aircraft and check its balance, hand glide it, then fly. PX4 and ROS2 autonomy come in a later iteration.</p>
     </template>
 
     <!-- =================================================================
